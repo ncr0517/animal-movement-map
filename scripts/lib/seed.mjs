@@ -523,9 +523,18 @@ export function seedSql(result, now) {
     ].map(q).join(',')});`);
     for (const eid of ev.entity_ids) sql.push(`INSERT OR IGNORE INTO event_entities (event_id,entity_id) VALUES (${q(ev.id)},${q(eid)});`);
   }
+  // The sources table outlives a reseed. Every row is set aside, each source in this build is matched to its old
+  // row by URL (which keeps when it was last checked, its etag and its failures), and rows nobody claimed go.
+  // Setting ids aside first means an entry whose website changed can reuse its source id.
+  sql.push("UPDATE sources SET visibility='gone', id='gone:' || url WHERE visibility='public';");
   for (const s of result.sources) {
-    sql.push(`INSERT INTO sources (id,entity_id,url,kind,cadence,visibility,reuse) VALUES (${[s.id, s.entity_id, s.url, s.kind, s.cadence, 'public', s.reuse].map(q).join(',')});`);
+    sql.push(`INSERT INTO sources (id,entity_id,url,kind,cadence,visibility,reuse) VALUES (${[s.id, s.entity_id, s.url, s.kind, s.cadence, 'public', s.reuse].map(q).join(',')}) ` +
+      'ON CONFLICT(url) DO UPDATE SET id=excluded.id,entity_id=excluded.entity_id,kind=excluded.kind,cadence=excluded.cadence,visibility=excluded.visibility,reuse=excluded.reuse;');
   }
+  sql.push("DELETE FROM sources WHERE visibility='gone';");
+  // An entry's homepage may have answered since it was researched: keep the later date.
+  sql.push("UPDATE entities SET last_checked=h.at FROM (SELECT entity_id, MAX(last_success) AS at FROM sources WHERE kind='homepage' GROUP BY entity_id) h " +
+    "WHERE h.entity_id=entities.id AND h.at > COALESCE(entities.last_checked,'');");
   return sql.join('\n') + '\n';
 }
 

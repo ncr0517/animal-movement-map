@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { createD1 } from './helpers/d1.js';
 import { ROOT, rootOf, readInputs, buildSeed, seedSql, staticSnapshot, seedCounts, shrinkProblems } from '../scripts/lib/seed.mjs';
 
 // ---- Minimal fixtures --------------------------------------------------------------------------------
@@ -259,4 +260,24 @@ test('the research data builds without losing the second Shrimp Welfare Project 
   assert.equal(r.events.get('ace-movement-grants-round-11-2026').event_date, '2026-06');
   assert.deepEqual(r.sources.filter((s) => s.reuse === 'headline').map((s) => s.entity_id).sort(), ['animal-charity-evaluators', 'faunalytics', 'sentient-media']);
   assert.deepEqual(r.warnings.filter((w) => !/^alias "AAA"/.test(w)), [], 'no new warnings in the research data');
+});
+
+test('a reseed keeps what the refresher knows about each source', () => {
+  const site = (id, website, feeds = []) => ent(id, { website, feeds });
+  const feed = (url) => [{ url, type: 'rss', verified: true }];
+  const seed = (entities) => seedSql(build([], { entities }), '2026-12-30T00:00:00.000Z');
+  const db = createD1().load('db/schema.sql');
+  const rows = () => Object.fromEntries(db.sqlite.prepare('SELECT * FROM sources').all().map((r) => [r.id, r]));
+  db.sqlite.exec(seed([site('kept-group', 'https://kept.example', feed('https://kept.example/feed')), site('moved-group', 'https://old.example'), site('dropped-group', 'https://dropped.example')]));
+  db.sqlite.exec("UPDATE sources SET last_checked='2026-12-20T00:00:00.000Z', last_success='2026-12-20T00:00:00.000Z', etag='\"x\"', consecutive_failures=2");
+
+  db.load('db/schema.sql');
+  db.sqlite.exec(seed([site('kept-group', 'https://kept.example', feed('https://kept.example/feed')), site('moved-group', 'https://new.example'), site('new-group', 'https://brand-new.example')]));
+  const s = rows();
+  assert.deepEqual(Object.keys(s).sort(), ['kept-group-feed', 'kept-group-home', 'moved-group-home', 'new-group-home'], 'sources of dropped entries go');
+  for (const id of ['kept-group-feed', 'kept-group-home']) assert.deepEqual([s[id].last_checked, s[id].etag, s[id].consecutive_failures, s[id].visibility], ['2026-12-20T00:00:00.000Z', '"x"', 2, 'public'], id);
+  for (const id of ['moved-group-home', 'new-group-home']) assert.equal(s[id].last_checked, null, `${id}: a new address has not been checked`);
+  const checked = Object.fromEntries(db.sqlite.prepare('SELECT id, last_checked FROM entities').all().map((r) => [r.id, r.last_checked]));
+  assert.equal(checked['kept-group'], '2026-12-20T00:00:00.000Z', 'the homepage answered after the research date');
+  assert.equal(checked['moved-group'], '2026-11-05', 'an unchecked address leaves the research date');
 });

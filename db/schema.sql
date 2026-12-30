@@ -14,7 +14,6 @@ DROP TABLE IF EXISTS entities;
 DROP TABLE IF EXISTS aliases;
 DROP TABLE IF EXISTS events;
 DROP TABLE IF EXISTS event_entities;
-DROP TABLE IF EXISTS sources;
 
 -- corrections are user-submitted: never dropped by a re-seed
 CREATE TABLE IF NOT EXISTS corrections (
@@ -108,7 +107,8 @@ CREATE TABLE event_entities (
   PRIMARY KEY (event_id, entity_id)
 );
 
-CREATE TABLE sources (
+-- Kept across reseeds: the seed updates each source by its URL, so its check history and etag survive.
+CREATE TABLE IF NOT EXISTS sources (
   id TEXT PRIMARY KEY,
   entity_id TEXT,
   url TEXT NOT NULL UNIQUE,
