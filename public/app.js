@@ -363,9 +363,10 @@ function layoutBlocks() {
   const least = sizes.reduce((a, b) => a + b, 0) * 0.036;
   const rects = stacked ? [] : treemap(sizes.map((n) => Math.max(n, least)), box.clientWidth + gap, box.clientHeight + gap);
   blocks.forEach((b, k) => {
-    b.classList.remove('tight', 'narrow');
+    b.classList.remove('tight', 'narrow', 'small');
     b.style.cssText = stacked ? '' : `left:${rects[k][0].toFixed(1)}px;top:${rects[k][1].toFixed(1)}px;width:${(rects[k][2] - gap).toFixed(1)}px;height:${(rects[k][3] - gap).toFixed(1)}px`;
-    // Narrow: the count goes under the name. Tight: the description goes.
+    // Small: no large heading, whatever the count. Narrow: the count goes under the name. Tight: the description goes.
+    if (!stacked && rects[k][2] < 270) b.classList.add('small');
     if (!stacked && rects[k][2] < 230) b.classList.add('narrow');
     if (b.scrollHeight > b.clientHeight + 1) b.classList.add('tight');
   });

@@ -1,0 +1,3803 @@
+[
+ {
+  "id": "derecho-animal-en-peru",
+  "name": "Derecho Animal en Perú",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "PE"
+  ],
+  "interventions": [
+   "education",
+   "legislation-policy",
+   "capacity-building"
+  ],
+  "approach": "unclear",
+  "summary": "Peruvian animal-law organisation working with law students, lawyers, professors, judges, prosecutors and police on the legal protection of animals. It helps university law faculties set up their own animal-law courses.",
+  "website": "https://derechoanimalenperu.org/",
+  "hq": "Peru",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://derechoanimalenperu.org/nosotros",
+    "title": "Nosotros | Protege a los animales, actúa ahora — Derecho Animal En Peru",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://derechoanimalenperu.org/",
+    "title": "Derecho Animal En Peru | Impulsa los derechos animales ahora",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "sintientes-argentina",
+  "name": "Sintientes",
+  "aliases": [
+   "Ley Sintientes"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "AR"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Argentine group behind the Sintientes bill, introduced in the National Congress in November 2022, which would recognise all animals as subjects of rights and prohibit their exploitation and cruel treatment.",
+  "website": "https://sintientes.ong/",
+  "hq": "Argentina",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://sintientes.ong/",
+    "title": "Inicio - Sintientes",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "amedea-mexico",
+  "name": "AMEDEA",
+  "aliases": [
+   "Asociación Mexicana por los Derechos de los Animales"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "MX"
+  ],
+  "interventions": [
+   "litigation",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Mexican association for animal rights, working since 1996 on the legal defence of animals through strategic litigation, law reform and campaigns. It says it runs no shelters or sanctuaries.",
+  "website": "https://amedea.com.mx/",
+  "hq": "Mexico",
+  "founded": "1996",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://amedea.com.mx/",
+    "title": "Derechos Animales | Amedea | Asociación Méxicana por los Derechos Animales",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://amedea.com.mx/quienes-somos",
+    "title": "Defensa de los Derechos de los Animales en México",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "proyecto-arpa-mexico",
+  "name": "Proyecto ARPA",
+  "aliases": [
+   "ARPA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "MX"
+  ],
+  "interventions": [
+   "education",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Mexican group that has promoted respect for animals and their protection for more than three decades, through education, legislation and work with communities.",
+  "website": "https://www.proyectoarpa.com/",
+  "hq": "Mexico",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://proyectoarpa.com/nosotros",
+    "title": "Nosotros | Proyectoarpa",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://proyectoarpa.com/",
+    "title": "ProyectoArpa",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "aproa-venezuela",
+  "name": "APROA",
+  "aliases": [
+   "Asociación Pro-Defensa de los Animales"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "VE"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Venezuelan animal-protection association founded in 1982. It counts among its results the animal-protection ordinance of the Libertador municipality of Caracas and an airline's commitment not to carry wild animals.",
+  "website": "https://aproa.org.ve/",
+  "hq": "Venezuela",
+  "founded": "1982",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://aproa.org.ve/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://aproa.org.ve/quienes-somos",
+    "title": "¿Quiénes somos?",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://aproa.org.ve/",
+    "title": "Aproa",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "fepa-puerto-rico",
+  "name": "FePA Puerto Rico",
+  "aliases": [
+   "Federación Protectora de Animales de Puerto Rico",
+   "Animal Protection Federation of Puerto Rico"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "movement-infrastructure"
+  ],
+  "species": [
+   "all-animals",
+   "companion-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "PR"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "education",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Federation of animal-protection organisations in Puerto Rico, active for four decades. It supports member groups, runs education and promotes legislation, including a bill to create a government division for animal protection and welfare.",
+  "website": "https://fepapr.org/",
+  "hq": "Puerto Rico",
+  "founded": "1983",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://fepapr.org/sobre",
+    "title": "Sobre FePA – FePA Puerto Rico",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://fepapr.org/",
+    "title": "FePA Puerto Rico – Somos su voz. Desde 1983, defendiendo los derechos de los animales en Puerto Rico.",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "A founding member of Red LAPA."
+ },
+ {
+  "id": "loa-ecuador",
+  "name": "LOA Ecuador",
+  "aliases": [
+   "Colectivo LOA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "EC"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "protest",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Ecuadorian collective formed after the Constitutional Court's 2022 ruling recognising animals as subjects of rights. It campaigns for an organic law on animal rights.",
+  "website": "https://loaecuador.com/",
+  "hq": "Ecuador",
+  "founded": "2022",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://loaecuador.com/colectivo-loa",
+    "title": "Colectivo Loa - Ley Organica Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://loaecuador.com/",
+    "title": "ArchivaTuLODA - Ley Organica Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Ecuador's National Assembly shelved the animal-law bill in June 2025; no later activity by the collective was found."
+ },
+ {
+  "id": "instituto-de-derecho-animal-aidca",
+  "name": "Instituto de Derecho Animal (AIDCA)",
+  "aliases": [
+   "Asociación Iberoamericana de Derecho, Cultura y Ambiente"
+  ],
+  "kind": "programme",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "AR"
+  ],
+  "interventions": [
+   "research",
+   "education",
+   "legislation-policy"
+  ],
+  "approach": "unclear",
+  "summary": "Animal-law institute of the Ibero-American association AIDCA. Lawyers and scholars from several countries meet in person and online to study and develop animal law.",
+  "website": "https://aidca.org/",
+  "hq": "Argentina",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://aidca.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://aidca.org/instituto-animal",
+    "title": "Instituto de Derecho Animal. Asociación Iberoamericana de Derecho, Cultura y Ambiente - AIDCA -",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://aidca.org/",
+    "title": "Asociación Iberoamericana de Derecho, Cultura y Ambiente - AIDCA -",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "The feed covers the whole association, not only the animal-law institute."
+ },
+ {
+  "id": "aleyda-latinoamerica",
+  "name": "ALEYDA",
+  "aliases": [
+   "Asociación Latinoamericana de Emergencias y Desastres con Animales"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "CO"
+  ],
+  "interventions": [
+   "capacity-building",
+   "education",
+   "research"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Latin American association for animals in emergencies and disasters. It links professionals, institutions, governments and civil society so that animals are included in disaster-risk plans.",
+  "website": "https://aleyda.org/",
+  "hq": "Colombia",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://aleyda.org/",
+    "title": "Asociación Latinoamericana de Emergencias y Desastres para Animales",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "ileca",
+  "name": "ILECA",
+  "aliases": [
+   "Instituto Latinoamericano de Estudios Críticos Animales"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [],
+  "interventions": [
+   "research",
+   "education"
+  ],
+  "approach": "abolitionist",
+  "summary": "Latin American node of the Institute for Critical Animal Studies. It promotes the abolition of what it calls animal slavery through education, academic debate, congresses and research spaces in universities.",
+  "website": "https://www.institutoleca.org/",
+  "hq": null,
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://institutoleca.org/",
+    "title": "ILECA |",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://institutoleca.org/sobre-el-ileca",
+    "title": "ILECA | ILECA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Linked to the journal Revista Latinoamericana de Estudios Críticos Animales, which published in December 2026."
+ },
+ {
+  "id": "international-anti-bullfighting-network",
+  "name": "International Anti-Bullfighting Network",
+  "aliases": [],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "cows"
+  ],
+  "regions": [
+   "global",
+   "latin-america",
+   "europe"
+  ],
+  "countries": [],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Partnership of more than 60 non-profit organisations working to abolish bullfighting and festivals using bulls. It tracks the countries where bullfights still take place, five of them in Latin America.",
+  "website": "https://www.antibullfighting.org/",
+  "hq": null,
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://antibullfighting.org/es/manifiesto",
+    "title": "Manifiesto contra la tauromaquia - International Network against bullfighting",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://antibullfighting.org/",
+    "title": "Home - International Network against bullfighting",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Its contact point is CAS International in the Netherlands."
+ },
+ {
+  "id": "fundacion-arrieros-colombia",
+  "name": "Fundación Arrieros Colombia",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "CO"
+  ],
+  "interventions": [
+   "farm-practices",
+   "education",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Colombian non-profit working since 2018 with World Horse Welfare to improve the lives of working horses, mules and donkeys and their owners. It runs an 'arrieros' school on equine welfare for children and young people.",
+  "website": "https://fundarrieroscol.org/",
+  "hq": "Colombia",
+  "founded": "2018",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://fundarrieroscol.org/",
+    "title": "Bienestar y protección de Équidos y sus familias en Colombia",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "namigni-animal-sanctuary",
+  "name": "Namigni Animal Sanctuary",
+  "aliases": [
+   "Reserva del Toro Bravo"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "cows",
+   "farmed-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "CO",
+   "US"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Sanctuary in the Colombian Andes, run by a US non-profit, that cares for more than 200 rescued animals. Its Reserva del Toro Bravo houses almost 30 rescued Spanish fighting bulls, cows and calves.",
+  "website": "https://www.santuarioanimalnamigni.org/",
+  "hq": "Colombia",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://santuarioanimalnamigni.org/",
+    "title": "Rescued Fighting Bulls Sanctuary in Colombia | Namigni Animal Sanctuary",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "el-paraiso-de-los-animales",
+  "name": "El Paraíso de los Animales",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "AR"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Argentine animal sanctuary that takes in animals rescued from farms and mistreatment and speaks out against the effects of animal farming.",
+  "website": "https://elparaisoanimal.org/",
+  "hq": "Argentina",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://elparaisoanimal.org/",
+    "title": "El Paraíso de los Animales | Santuario Animal en Buenos Aires",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "tierra-de-animales",
+  "name": "Tierra de Animales",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "MX"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "Mexican animal sanctuary near Cancún. It gives talks in schools, companies and events on sterilisation, responsible adoption, animal welfare and veganism.",
+  "website": "https://tierradeanimales.org/",
+  "hq": "Cancún, Mexico",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://tierradeanimales.org/",
+    "title": "Tierra de Animales | Actúa Hoy: Ayuda a Animales",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://tierradeanimales.org/santuario",
+    "title": "Santuario | Únete y ayuda a salvar animales — Tierra de Animales",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "bienestar-animal-cuba",
+  "name": "Bienestar Animal Cuba",
+  "aliases": [
+   "BAC"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "CU"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness",
+   "legislation-policy"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Cuban animal-protection network of volunteers, known as BAC, that rescues and rehomes street animals. It was part of the independent campaign that preceded Cuba's animal-welfare decree-law of 2021.",
+  "website": "https://bienestaranimalcuba.org/",
+  "hq": "Cuba",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://bienestaranimalcuba.org/ley-proteccion-animal-cuba-decreto-ley-31",
+    "title": "Ley de protección animal en Cuba: qué establece el Decreto-Ley 31",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://56aniversario.cubahora.cu/sociedad/bac-juntos-por-el-bienestar-animal",
+    "title": "BAC: un proyecto que defiende a quienes no pueden hacerlo por sí mismos",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "ttspca",
+  "name": "Trinidad and Tobago SPCA",
+  "aliases": [
+   "TTSPCA",
+   "Trinidad and Tobago Society for the Prevention of Cruelty to Animals"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "TT"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Charity for the prevention of cruelty to animals in Trinidad and Tobago. Set up in 1895 as a branch of the RSPCA and incorporated in 1946, it runs shelters and depends mainly on fund-raising and donations.",
+  "website": "https://www.ttspca.org/",
+  "hq": "Trinidad and Tobago",
+  "founded": "1895",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://ttspca.org/about-us",
+    "title": "About Us | TTSPCA - Trinidad & Tobago Society for the Prevention of Cruelty to Animals",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://ttspca.org/",
+    "title": "Trinidad & Tobago Society for the Prevention of Cruelty to Animals",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "awag-jamaica",
+  "name": "Animal Welfare Advocacy Group (Jamaica)",
+  "aliases": [
+   "AWAG"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "JM"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Jamaican group that brings together non-profits, government bodies, companies and individuals. It drafts a framework for a national animal-welfare plan and lobbies for stronger animal-welfare legislation.",
+  "website": "https://animaladvocacyja.com/",
+  "hq": "Jamaica",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animaladvocacyja.com/",
+    "title": "Home - Animal Welfare Advocacy Group",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animaladvocacyja.com/about-us",
+    "title": "About Us - Animal Welfare Advocacy Group",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "instituto-ampara-animal",
+  "name": "Instituto Ampara Animal",
+  "aliases": [
+   "Ampara Animal"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "wild-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Brazilian non-profit founded in 2010 and led by women. It supports animals in need and runs adoption and education campaigns, petitions and joint relief actions.",
+  "website": "https://institutoamparanimal.org.br/",
+  "hq": "Brazil",
+  "founded": "2010",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://institutoamparanimal.org.br/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://institutoamparanimal.org.br/",
+    "title": "Início – Instituto Ampara Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "principio-animal",
+  "name": "Princípio Animal",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "litigation",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Brazilian association that presses state and federal institutions for animal-protection laws and runs campaigns on institutionalised animal exploitation, from the food industry to rodeos and shows.",
+  "website": "https://www.principioanimal.org/",
+  "hq": "Rio Grande do Sul, Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://principioanimal.org/sobre",
+    "title": "Sobre | ONG Princípio Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://principioanimal.org/",
+    "title": "Início | ONG Princípio Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "In 2026 a court ordered an elephant moved from a former theme-park zoo to a sanctuary after a case it brought."
+ },
+ {
+  "id": "os-animais-importam",
+  "name": "Os Animais Importam",
+  "aliases": [
+   "Associação Filantrópica Os Animais Importam"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "litigation",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Brazilian association set up in 2021 that seeks justice and redress for animals through public policy, court action and awareness campaigns on animal rights and veganism.",
+  "website": "https://osanimaisimportam.org.br/",
+  "hq": "Brazil",
+  "founded": "2021",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://osanimaisimportam.org.br/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://osanimaisimportam.org.br/",
+    "title": "Animais Importam - Quem somos",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "gaia-libertas",
+  "name": "Gaia Libertas",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "litigation",
+   "legislation-policy",
+   "capacity-building"
+  ],
+  "approach": "mixed",
+  "summary": "Brazilian legal organisation working for the rights of animals and nature through strategic litigation, legislative advocacy and legal training.",
+  "website": "https://gaialibertas.org/",
+  "hq": "Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://gaialibertas.org/",
+    "title": "Gaia Libertas | Direito Animal e da Natureza no Brasil",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://gaialibertas.org/quem-somos",
+    "title": "Gaia Libertas | Direito Animal e da Natureza no Brasil",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "instituto-abolicionista-animal",
+  "name": "Instituto Abolicionista Animal",
+  "aliases": [
+   "Animal Abolitionist Institute"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "research",
+   "education"
+  ],
+  "approach": "abolitionist",
+  "summary": "Brazilian association founded in 2006 by a group of jurists. It seeks to abolish all forms of what it calls animal slavery by promoting study and debate on animal law and the philosophy of animal rights.",
+  "website": "https://www.abolicionismoanimal.com.br/",
+  "hq": "Brazil",
+  "founded": "2006",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://abolicionismoanimal.com.br/instituto",
+    "title": "Instituto - IAA - Instituto Abolicionista Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://abolicionismoanimal.com.br/",
+    "title": "IAA - Instituto Abolicionista Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "jus-animalis",
+  "name": "Jus Animalis",
+  "aliases": [],
+  "kind": "resource",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "education",
+   "research"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Brazilian legal portal on animal law for lawyers, teachers and students. It publishes news, articles, legislation, case law and interviews.",
+  "website": "https://jusanimalis.com.br/",
+  "hq": "Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://jusanimalis.com.br/sobre",
+    "title": "Direito Animal — jus animalis",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://jusanimalis.com.br/",
+    "title": "Jus Animalis - Direito Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "ufpr-animal-law-programme",
+  "name": "UFPR Animal Law Programme",
+  "aliases": [
+   "Zoopolis",
+   "Programa de Direito Animal da UFPR"
+  ],
+  "kind": "programme",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "research",
+   "education"
+  ],
+  "approach": "research",
+  "summary": "Animal-law programme of the Federal University of Paraná, also known as Zoopolis. It grew out of a law-school course on legal protection for animals approved in 2018.",
+  "website": "https://animaiscomdireitos.ufpr.br/",
+  "hq": "Curitiba, Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animaiscomdireitos.ufpr.br/institucional",
+    "title": "Institucional – ZOOPOLIS – Programa de Direito Animal da Universidade Federal do Paraná",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "santuario-das-fadas",
+  "name": "Santuário das Fadas",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Animal sanctuary founded in 2008 in the hills of Rio de Janeiro state. Rescued animals live there permanently, and it promotes veganism.",
+  "website": "https://santuariodasfadas.org/",
+  "hq": "Rio de Janeiro state, Brazil",
+  "founded": "2008",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://santuariodasfadas.org/",
+    "title": "Santuário das Fadas",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "rancho-dos-gnomos",
+  "name": "Rancho dos Gnomos",
+  "aliases": [
+   "Santuário Rancho dos Gnomos"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "all-animals",
+   "wild-animals",
+   "farmed-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Brazilian sanctuary founded in 1991 that takes in domestic, wild and exotic animals, many of them seized by the authorities. It has offered homes to buffaloes at risk of slaughter.",
+  "website": "https://ranchodosgnomos.org.br/",
+  "hq": "São Paulo state, Brazil",
+  "founded": "1991",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://ranchodosgnomos.org.br/",
+    "title": "Santuário Rancho dos Gnomos - Rancho dos Gnomos",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://santuario.ranchodosgnomos.org.br",
+    "title": "Santuário Rancho dos Gnomos - Rancho dos Gnomos",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "santuario-vale-da-rainha",
+  "name": "Santuário Vale da Rainha",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Brazilian sanctuary begun in 2011 that houses more than 1,000 animals rescued from mistreatment and tells their stories to raise awareness.",
+  "website": "https://svr.org.br/",
+  "hq": "Brazil",
+  "founded": "2011",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://svr.org.br",
+    "title": "Início",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://giftaid.com.br/site-svr",
+    "title": "Quem Somos - Santuário Vale da Rainha",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animalpain-unesp",
+  "name": "AnimalPain (UNESP)",
+  "aliases": [
+   "Dor e Qualidade de Vida em Animais"
+  ],
+  "kind": "resource",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "research",
+   "data-tools",
+   "education"
+  ],
+  "approach": "research",
+  "summary": "Project of a research group at São Paulo State University's veterinary school in Botucatu that studies pain and quality of life in animals and shares its pain-assessment work online.",
+  "website": "https://animalpain.org/",
+  "hq": "Botucatu, Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animalpain.org/sobre",
+    "title": "Sobre nós",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animalpain.org/",
+    "title": "Animal Pain",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "olhar-animal",
+  "name": "Olhar Animal",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "community-media"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Brazilian news site on animals. It reports on legislation, court cases and animal use, including rodeos and vaquejadas.",
+  "website": "https://olharanimal.org/",
+  "hq": "Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://olharanimal.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://olharanimal.org/ministerio-volta-atras-e-revoga-regra-sobre-bem-estar-animal-na-vaquejada",
+    "title": "Ministério volta atrás e revoga regra sobre bem-estar animal na vaquejada",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://olharanimal.org/",
+    "title": "Olhar Animal || Home - ONG Olhar Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "instituto-nina-rosa",
+  "name": "Instituto Nina Rosa",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "community-media"
+  ],
+  "species": [
+   "wild-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Brazilian animal-protection institute. Its current work includes a private nature reserve in the Atlantic Forest and the release of wild animals that were seized, rescued or handed in.",
+  "website": "https://institutoninarosa.org.br/",
+  "hq": "Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://institutoninarosa.org.br/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://institutoninarosa.org.br/",
+    "title": "Instituto Nina Rosa - Projetos por amor à vida",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "projeto-gap",
+  "name": "Projeto GAP",
+  "aliases": [
+   "Great Ape Project",
+   "Projeto dos Grandes Primatas"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Brazilian branch of the Great Ape Project, a movement created in 1994 to secure basic rights to life, liberty and freedom from torture for great apes. It is linked to the great-ape sanctuary in Sorocaba.",
+  "website": "https://www.projetogap.org/",
+  "hq": "Sorocaba, Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://projetogap.org/br/o-projeto",
+    "title": "O Projeto - Projeto GAP",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://projetogap.org/",
+    "title": "%%sitename%%",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "febraca",
+  "name": "FEBRACA",
+  "aliases": [
+   "Federação Brasileira da Causa Animal"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure",
+   "policy-law"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "capacity-building",
+   "legislation-policy",
+   "data-tools"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Brazilian federation that strengthens animal-protection non-profits, collects data and works on public policy. Its network lists 155 organisations in 22 states.",
+  "website": "https://febraca.org.br/",
+  "hq": "Brazil",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://febraca.org.br",
+    "title": "FEBRACA | Federação Brasileira da Causa Animal",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://febraca.org.br/rede",
+    "title": "ONGs da Rede FEBRACA | FEBRACA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://febraca.org.br/feed",
+    "title": "Diário de Bordo | FEBRACA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "anda-animal-rights-news",
+  "name": "ANDA – Agência de Notícias de Direitos Animais",
+  "aliases": [
+   "ANDA Brazil"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "community-media"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Brazilian news agency devoted to animal rights, founded in 2008.",
+  "website": "https://anda.jor.br/",
+  "hq": "Brazil",
+  "founded": "2008",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://anda.jor.br/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://anda.jor.br/anda-18-anos-uma-historia-de-coragem-que-mudou-o-lugar-dos-animais-no-jornalismo-e-na-sociedade",
+    "title": "ANDA 18 anos: uma história de coragem que mudou o lugar dos animais no jornalismo e na sociedade",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://anda.jor.br/sobre-a-anda",
+    "title": "Sobre a ANDA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "uniao-vegana-de-ativismo",
+  "name": "União Vegana de Ativismo",
+  "aliases": [
+   "Vegan Union of Activism"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education"
+  ],
+  "approach": "abolitionist",
+  "summary": "Brazilian vegan activist union founded in October 2018. It presents veganism as a social movement and links the animal cause with other struggles under the name 'popular veganism'.",
+  "website": "https://uniaovegana.org/",
+  "hq": "Brazil",
+  "founded": "2018",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://uniaovegana.org/uva-carta-de-recife",
+    "title": "UVA e a carta de Recife",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "daq-quebec",
+  "name": "Communauté Droit animalier Québec",
+  "aliases": [
+   "DAQ"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "interventions": [
+   "litigation",
+   "legislation-policy",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Quebec charity for the advancement of animal law. It works for enforcement of existing laws, advises the community and trains people in animal law.",
+  "website": "https://daq.quebec/",
+  "hq": "Quebec, Canada",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://daq.quebec/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://daq.quebec/a-propos",
+    "title": "À propos | DAQ",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://daq.quebec/",
+    "title": "DAQ | DAQ",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "safe-sanctuary-quebec",
+  "name": "SAFE Refuge",
+  "aliases": [
+   "SAFE sanctuaire"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "pigs",
+   "farmed-animals"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Farmed-animal sanctuary in Quebec started in 2016. Among its first residents were pigs that had escaped on the way to a slaughterhouse.",
+  "website": "https://safe-refuge.org/",
+  "hq": "Quebec, Canada",
+  "founded": "2016",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://safe-refuge.org/about-the-sanctuary",
+    "title": "About SAFE | Sanctuaire pour animaux de ferme de l'Estrie",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "afrovegan-fest-montreal",
+  "name": "Afrovegan Fest Montréal",
+  "aliases": [
+   "Festival afro-végane de Montréal"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "community-media",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "Montreal non-profit that organises an Afro-vegan festival, informs the public about Afro-veganism and promotes food sovereignty in Black and Indigenous communities.",
+  "website": "https://afroveganmontreal.com/",
+  "hq": "Montreal, Canada",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://afroveganmontreal.com/en/a-propos",
+    "title": "À propos – Festival afro-végane de Montréal",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "the-fur-bearers",
+  "name": "The Fur-Bearers",
+  "aliases": [
+   "Association for the Protection of Fur-Bearing Animals",
+   "APFA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "fur-animals",
+   "wild-animals"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "mixed",
+  "summary": "Canadian charity for the protection of fur-bearing animals and wildlife. It was founded in 1944 and incorporated in 1953 as the Association for the Protection of Fur-Bearing Animals.",
+  "website": "https://thefurbearers.com/",
+  "hq": "Canada",
+  "founded": "1944",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://thefurbearers.com/about/history",
+    "title": "Our History - The Fur-Bearers",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "apex-advocacy",
+  "name": "APEX Advocacy",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "US"
+  ],
+  "interventions": [
+   "capacity-building",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Black-led US non-profit that builds the leadership of people of colour in animal justice through political education, organising skills and its own media. It treats animal liberation as part of collective liberation.",
+  "website": "https://www.apexadvocacy.org/",
+  "hq": "United States",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://apexadvocacy.org/",
+    "title": "APEX ADVOCACY",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://apexadvocacy.org/about",
+    "title": "Team + Mission — APEX ADVOCACY",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "vegan-advocacy-initiative",
+  "name": "Vegan Advocacy Initiative",
+  "aliases": [
+   "VAI"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "US"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "diet-change"
+  ],
+  "approach": "abolitionist",
+  "summary": "US animal-advocacy and food-justice organisation of people of colour. It supports a shift to food systems that exclude cruelty to and exploitation of animals.",
+  "website": "https://www.veganai.org/",
+  "hq": "United States",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://veganai.org/",
+    "title": "Home - Vegan Advocacy Initiative",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "http://veganai.org",
+    "title": "Home - Vegan Advocacy Initiative",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "liberate-in-mind",
+  "name": "Liberate In Mind",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "US"
+  ],
+  "interventions": [
+   "education",
+   "capacity-building"
+  ],
+  "approach": "abolitionist",
+  "summary": "US group that supports educators and advocates interested in veganism, animal liberation and racial and social justice, and builds communities of practice among them.",
+  "website": "https://www.liberateinmind.org/",
+  "hq": "United States",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://liberateinmind.org/",
+    "title": "Liberate In Mind | Join the Movement for Justice",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://liberateinmind.org/home",
+    "title": "Liberate In Mind | Join the Movement for Justice",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "raoul-wallenberg-vegan-international",
+  "name": "Vegan International",
+  "aliases": [
+   "Raoul Wallenberg Vegan International"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "global",
+   "north-america"
+  ],
+  "countries": [
+   "US"
+  ],
+  "interventions": [
+   "education",
+   "legislation-policy",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "US non-profit with consultative status at the UN Economic and Social Council. It informs governments, other organisations and individuals about vegan living, with material in several languages.",
+  "website": "https://veganinternational.org/",
+  "hq": "United States",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://veganinternational.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://veganinternational.org/",
+    "title": "Vegan International",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://veganinternational.org/arba/",
+    "title": "Vegan International Arabic",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "amis-des-animaux-algerie",
+  "name": "Association Amis des Animaux",
+  "aliases": [
+   "جمعية أصدقاء الحيوانات"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "DZ"
+  ],
+  "interventions": [
+   "education",
+   "public-awareness",
+   "sanctuary"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Algerian association created in 2023. It teaches the public about responsible ownership and ethical treatment of animals, helps with adoptions and rescue, and speaks up for animals.",
+  "website": "https://amisdesanimaux.dz/",
+  "hq": "Algeria",
+  "founded": "2023",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://amisdesanimaux.dz/fr",
+    "title": "Association Amis des Animaux",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://amisdesanimaux.dz/",
+    "title": "جمعية أصدقاء الحيوانات",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "mawa-morocco",
+  "name": "Association Marocaine pour le Bien-être Animal",
+  "aliases": [
+   "MAWA",
+   "الجمعية المغربية لرفاه الحيوان"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "companion-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "MA"
+  ],
+  "interventions": [
+   "research",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Association started in 2026 by Moroccan researchers and vets at the Hassan II Institute of Agronomy and Veterinary Medicine in Rabat. It promotes animal-welfare research, training and African partnerships.",
+  "website": "https://mawaassociation.org/",
+  "hq": "Rabat, Morocco",
+  "founded": "2026",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://mujaz.ma/a/0SqDGQRiiW",
+    "title": "Founding of a new Moroccan association for animal welfare (in Arabic) | Mujaz",
+    "accessed": "2026-12-31",
+    "published": "2026-10"
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "fadpe-goma",
+  "name": "FADPE",
+  "aliases": [
+   "Forum of Friends of Development and Protection of the Environment"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "CD"
+  ],
+  "interventions": [
+   "education",
+   "diet-change",
+   "capacity-building"
+  ],
+  "approach": "mixed",
+  "summary": "Congolese non-profit founded in 2018 and based in Goma. It teaches vegan living in schools and villages around Virunga National Park, with school-lunch campaigns and vegetable gardens.",
+  "website": "https://fadpe.org/",
+  "hq": "Goma, DR Congo",
+  "founded": "2018",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://fadpe.org/about-us",
+    "title": "About Us | Support Sustainable Development Today — FADPE",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://fadpe.org/",
+    "title": "FADPE | Support Conservation & Care Today",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "mauritius-society-for-animal-welfare",
+  "name": "Mauritius Society for Animal Welfare",
+  "aliases": [
+   "MSAW"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "MU"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Public body for the protection of animals in Mauritius. It was set up under the Animal Welfare Act 2013 to replace the Mauritius SPCA, which dated from 1958.",
+  "website": "https://msaw-mu.org/",
+  "hq": "Mauritius",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://msaw-mu.org/en/about_us.php?id=14",
+    "title": "Mauritius Society for Animal Welfare",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://msaw-mu.org/",
+    "title": "Mauritius Society for Animal Welfare",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "saws-eswatini",
+  "name": "SAWS Animal Rescue",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "policy-law"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "SZ"
+  ],
+  "interventions": [
+   "sanctuary",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Self-funded animal shelter and rescue in Eswatini. It also promotes compliance with the country's animal-protection laws and pushes for stronger legislation.",
+  "website": "https://sawsanimalwelfare.org/",
+  "hq": "Eswatini",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://sawsanimalwelfare.org/about.html",
+    "title": "About SAWS Animal Rescue",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://sawsanimalwelfare.org/",
+    "title": "SAWS Animal Rescue | Protecting Cats & Dogs in Eswatini",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "zambezi-working-donkey-project",
+  "name": "Zambezi Working Donkey Project",
+  "aliases": [
+   "ZWDP"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "ZM",
+   "GB"
+  ],
+  "interventions": [
+   "farm-practices",
+   "education",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Non-profit based in Livingstone, Zambia, that has worked since 2019 to improve the lives of working donkeys through veterinary care, better harnesses and owner education.",
+  "website": "https://www.zwdp.org/",
+  "hq": "Livingstone, Zambia",
+  "founded": "2019",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://zwdp.org/",
+    "title": "Home | Zambezi Working Donkey Project ZWDP",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://zwdp.org/aboutus",
+    "title": "About Us | Zambezi Working Donkey Project ZWDP",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "east-african-vegan-society",
+  "name": "East African Vegan Society",
+  "aliases": [],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "Vegan network for East Africa, part of the community initiative Umoja Greenlands. It aims to ease the move to vegan living with local guidance and access to vitamin B12.",
+  "website": "https://www.eastafricavegansociety.org/",
+  "hq": null,
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://eastafricavegansociety.org/",
+    "title": "East African Vegan Society - East Africa Vegan Society",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "south-african-vegan-society",
+  "name": "South African Vegan Society",
+  "aliases": [
+   "SA Vegan Society"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "ZA"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "Volunteer organisation formed in 2007 that promotes veganism in South Africa through online awareness, public outreach, printed resources and endorsement of products and services.",
+  "website": "https://vegansociety.org.za/",
+  "hq": "South Africa",
+  "founded": "2007",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://vegansociety.org.za/",
+    "title": "Welcome to South African Vegan Society",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://vegansociety.org.za/about",
+    "title": "About",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "animal-welfare-alliance-uganda",
+  "name": "Animal Welfare Alliance Uganda",
+  "aliases": [
+   "AWAU"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "UG"
+  ],
+  "interventions": [
+   "capacity-building",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Alliance of Ugandan animal-welfare advocates, local groups, international organisations and donors that works to raise the standard of animal welfare in the country.",
+  "website": "https://www.animalwelfareuganda.org/",
+  "hq": "Uganda",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animalwelfareuganda.org/",
+    "title": "Animal Welfare Alliance Uganda",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "help-african-animals",
+  "name": "Help African Animals",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "wild-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "UG"
+  ],
+  "interventions": [
+   "education",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Uganda-based organisation that raises awareness of animal law, especially wildlife crime and other crimes against animals. It holds workshops for judges, prosecutors and law-enforcement officers and calls for stronger laws.",
+  "website": "https://www.helpafricananimals.org/",
+  "hq": "Uganda",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.helpafricananimals.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://helpafricananimals.org/about-us",
+    "title": "About Us | Help African Animals",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://helpafricananimals.org/",
+    "title": "Help African Animals | Speak out for them",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "farm-sanctuary-sa",
+  "name": "Farm Sanctuary SA",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "pigs",
+   "farmed-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "ZA"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Sanctuary for rescued farmed animals in Franschhoek, South Africa, with guest rooms and a plant-based café. It was the home of the painting pig Pigcasso.",
+  "website": "https://www.farmsanctuarysa.org/",
+  "hq": "Franschhoek, South Africa",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://farmsanctuarysa.org/",
+    "title": "Farm Sanctuary | For a Kinder More Sustainable World",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "fynbos-farm-animal-sanctuary",
+  "name": "Fynbos Farm Animal Sanctuary",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "ZA"
+  ],
+  "interventions": [
+   "sanctuary"
+  ],
+  "approach": "unclear",
+  "summary": "South African sanctuary for abandoned farm animals, founded in 2007 on a guest farm.",
+  "website": "https://fynbosfarmanimalsanctuary.com/",
+  "hq": "South Africa",
+  "founded": "2007",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://fynbosfarmanimalsanctuary.com/",
+    "title": "Fynbos Farm Animal Sanctuary",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "stop-live-export-south-africa",
+  "name": "Stop Live Export South Africa",
+  "aliases": [
+   "SLESA",
+   "Stop Live Export SA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "cows"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "ZA"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "protest"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Members' association that seeks to end the export of live animals from South Africa by sea. It lobbies government to uphold the Animals Protection Act and ban the trade.",
+  "website": "https://stopliveexport.co.za/",
+  "hq": "South Africa",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://stopliveexport.co.za/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://stopliveexport.co.za/about-us",
+    "title": "ABOUT US - Stop Live Exports",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "torch-initiatives",
+  "name": "Torch Initiatives",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "KE"
+  ],
+  "interventions": [
+   "diet-change",
+   "education",
+   "capacity-building"
+  ],
+  "approach": "mixed",
+  "summary": "Kenyan non-profit that works with schools and communities to make plant-based eating practical. It teaches young people and women to grow food and promotes compassion for animals.",
+  "website": "https://www.torchinitiatives.org/",
+  "hq": "Kenya",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://torchinitiatives.org/",
+    "title": "Torch Initiatives | Join the Movement Today",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.torchinitiatives.org/about",
+    "title": "About Us | Join the Sustainability Movement — Torch Initiatives",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-defenders-league-tanzania",
+  "name": "Animal Defenders League (Tanzania)",
+  "aliases": [
+   "ADEL"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "chickens",
+   "farmed-fish",
+   "companion-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [
+   "TZ"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "legislation-policy"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Non-governmental organisation in Dar es Salaam, registered in 2020. Its programmes cover chicken welfare, farmed-fish welfare, plant-based products and pets.",
+  "website": "https://adel.or.tz/",
+  "hq": "Dar es Salaam, Tanzania",
+  "founded": "2020",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://adel.or.tz",
+    "title": "Animal Defenders league",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://adel.or.tz/about",
+    "title": "WHO WE ARE",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "voices-for-animal-welfare",
+  "name": "Voices for Animal Welfare",
+  "aliases": [
+   "VFAW"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "chickens",
+   "all-animals"
+  ],
+  "regions": [
+   "africa",
+   "europe"
+  ],
+  "countries": [
+   "TZ"
+  ],
+  "interventions": [
+   "education",
+   "capacity-building",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Organisation linking Europe and Africa to improve animal welfare through education, training and storytelling. Its Voices for Chickens project works with livestock-training students in Arusha, Tanzania.",
+  "website": "https://vfaw-ngo.org/",
+  "hq": null,
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://vfaw-ngo.org/programs",
+    "title": "Our Programs | Voices for Animal Welfare",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://vfaw-ngo.org",
+    "title": "Voices for Animal Welfare | Global Animal Protection Nonprofit",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "refq-saudi-arabia",
+  "name": "Refq Saudi Society for Animal Welfare",
+  "aliases": [
+   "رفق",
+   "الجمعية السعودية للرفق بالحيوان"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "SA"
+  ],
+  "interventions": [
+   "education",
+   "public-awareness",
+   "sanctuary"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Saudi association based in Riyadh and licensed for the whole country. It teaches kindness to animals, seeks humane solutions for strays and provides care and adoption.",
+  "website": "https://refq.org/",
+  "hq": "Riyadh, Saudi Arabia",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://refq.org/",
+    "title": "رفق – الجمعية السعودية للرفق بالحيوان",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://refq.org/targets",
+    "title": "الأهداف",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Arabic. No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "kuwait-society-for-compassion-to-animals",
+  "name": "Kuwaiti Society for Compassion to Animals",
+  "aliases": [
+   "الجمعية الكويتية للرأفة بالحيوان"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "KW"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Kuwaiti association approved by the Ministry of Social Affairs in 2024, with 54 founding members and a five-person board.",
+  "website": null,
+  "hq": "Kuwait",
+  "founded": "2024",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.alanba.com.kw/1268658",
+    "title": "Kuwaiti society for compassion to animals officially approved (in Arabic) | Al-Anba",
+    "accessed": "2026-12-31",
+    "published": "2024-08"
+   }
+  ],
+  "notes": "English name translated from Arabic. The older group K'S PATH closed in 2017."
+ },
+ {
+  "id": "oman-animal-welfare-association",
+  "name": "Oman Animal Welfare Association",
+  "aliases": [
+   "OAWA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns",
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "OM"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "sanctuary"
+  ],
+  "approach": "welfare-reform",
+  "summary": "First officially registered animal-welfare organisation in Oman, approved in May 2025. It runs awareness and training programmes, supports care for stray and injured animals and speaks up for native breeds and wildlife.",
+  "website": null,
+  "hq": "Muscat, Oman",
+  "founded": "2025",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://omanobserver.om/article/1194643/oman/animal-welfare-association-to-advocate-love-for-animals-among-communities",
+    "title": "Animal welfare association to advocate love for animals among communities | Oman Observer",
+    "accessed": "2026-12-31",
+    "published": "2026-08"
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "bahrain-spca",
+  "name": "Bahrain SPCA",
+  "aliases": [
+   "Bahrain Society for the Prevention of Cruelty to Animals"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "BH"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Bahraini animal-protection society begun by six people in 1979. It has run an animal shelter since the 1980s and has an education programme.",
+  "website": "https://www.bspca.org/",
+  "hq": "Bahrain",
+  "founded": "1979",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://bspca.org/about-bspca",
+    "title": "About Us",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "lebanese-vegans",
+  "name": "Lebanese Vegans",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "LB"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "protest"
+  ],
+  "approach": "abolitionist",
+  "summary": "Lebanese animal-rights group that runs street activism, campaigns and education. Its social hub, opened after the 2020 Beirut explosion, offers free workshops and weekly food distribution.",
+  "website": "https://www.lebanesevegans.org/",
+  "hq": "Lebanon",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://lb.lebanesevegans.org/center",
+    "title": "General 2 — Lebanese Vegans (LB)",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://lebanesevegans.org/",
+    "title": "Lebanese Vegans | Join the Movement Today",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-rights-watch-iran",
+  "name": "Animal Rights Watch Iran",
+  "aliases": [
+   "دیده‌بان حقوق حیوانات"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "community-media"
+  ],
+  "species": [
+   "wild-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IR"
+  ],
+  "interventions": [
+   "public-awareness"
+  ],
+  "approach": "unclear",
+  "summary": "Iranian news site on animal rights and wildlife. It covers poaching, wildlife trafficking, park rangers, fisheries and media reports on animals.",
+  "website": "https://arw.ir/",
+  "hq": "Iran",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://arw.ir/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://arw.ir/",
+    "title": "دیده‌بان حقوق حیوانات - پایگاه خبری حقوق حیوانات و حیات‌وحش",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Persian. Not connected with Animal Rights Watch in Germany."
+ },
+ {
+  "id": "iranian-anti-vivisection-association",
+  "name": "Iranian Anti-Vivisection Association",
+  "aliases": [
+   "IAVA",
+   "No Animal Testing Iran"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "animals-in-research"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IR"
+  ],
+  "interventions": [
+   "education",
+   "public-awareness",
+   "research"
+  ],
+  "approach": "abolitionist",
+  "summary": "Iranian organisation against animal testing, founded in 2009 by graduate students in medical sciences and animal-rights advocates. It promotes alternatives in teaching and research and won a Lush Prize in 2016.",
+  "website": "https://noanimaltesting.ir/",
+  "hq": "Iran",
+  "founded": "2009",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://noanimaltesting.ir/",
+    "title": "No Animal Testing – مخالفان آزمایش روی حیوانات",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Iranian_Anti-Vivisection_Association",
+    "title": "Iranian Anti-Vivisection Association",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "The founding year comes from Wikipedia. No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "iran-vegetarian-society",
+  "name": "Iran Vegetarian Society",
+  "aliases": [
+   "انجمن گیاه‌خواران ایران"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IR"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "Iranian non-profit started in 1999 that promotes vegetarian and vegan living as a healthier way of life. It publishes an online vegetarian magazine.",
+  "website": "https://giyahkhari.com/",
+  "hq": "Iran",
+  "founded": "1999",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://giyahkhari.com/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://giyahkhari.com/ivegs",
+    "title": "صفحه رسمی انجمن گیاه‌خواران ایران​ - مجله گیاه‌خواری ایران",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://giyahkhari.com/",
+    "title": "مجله گیاه‌خواری ایران",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Persian. Its site gives the founding year as 1378 in the Iranian calendar."
+ },
+ {
+  "id": "vegan-in-palestine",
+  "name": "Vegan in Palestine",
+  "aliases": [
+   "Baladi – Palestine Animal Rescue Team"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "PS"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "Palestinian vegan community started by the animal rescuers of the Baladi – Palestine Animal Rescue Team. It began with monthly vegan events and brings vegans in Palestine together.",
+  "website": "https://veganinpalestine.com/",
+  "hq": "Palestine",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://veganinpalestine.com",
+    "title": "Vegan in Palestine – Baladi Rescue Team",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "israeli-society-against-animal-experiments",
+  "name": "Israeli Society Against Animal Experiments",
+  "aliases": [
+   "ISAV",
+   "האגודה הישראלית נגד ניסויים בבעלי חיים"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "animals-in-research"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "abolitionist",
+  "summary": "Israeli animal-rights association active since 1983. It seeks a complete end to the use of animals in experiments in Israel.",
+  "website": "https://www.isav.org.il/",
+  "hq": "Israel",
+  "founded": "1983",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://isav.org.il/",
+    "title": "האגודה הישראלית נגד ניסויים בבעלי חיים",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "http://isav.org.il",
+    "title": "האגודה הישראלית נגד ניסויים בבעלי חיים",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Hebrew. No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "noah-israel",
+  "name": "Noah (Israel)",
+  "aliases": [
+   "נח",
+   "Noah – Israeli Federation of Animal Protection Organisations"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "litigation",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Israeli federation founded in 1993 by several animal-protection associations. The animal-welfare law gives it standing to help enforce the law, and it can bring private criminal complaints.",
+  "website": "https://www.noah.org.il/",
+  "hq": "Israel",
+  "founded": "1993",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://noah.org.il/",
+    "title": "עמותת נח למען בעלי חיים",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://noah.org.il/about",
+    "title": "עמותת נח למען בעלי החיים",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "ptroa-israel",
+  "name": "PTROA",
+  "aliases": [
+   "פטרואה",
+   "הארגון לשמירה על זכויות בעלי חיים"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "interventions": [
+   "investigations",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Israeli organisation for protecting the rights of animals. It concentrates on gathering intelligence and information about abuse, using the experience of former military and intelligence personnel.",
+  "website": "https://ptroa.org.il/",
+  "hq": "Israel",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://ptroa.org.il/",
+    "title": "הארגון לשמירה על זכויות בעלי חיים",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "behemla",
+  "name": "Behemla",
+  "aliases": [
+   "בחמלה"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education"
+  ],
+  "approach": "mixed",
+  "summary": "Israeli group of ultra-Orthodox Jewish volunteers for animals. It promotes animal rights within religious life and the Jewish-law ban on causing suffering to animals, with attention to animal industries.",
+  "website": "https://www.behemla.org.il/",
+  "hq": "Israel",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://behemla.org.il/",
+    "title": "דף הבית - בחמלה - ארגון \"בחמלה\"",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "starting-over-sanctuary",
+  "name": "Starting Over Sanctuary",
+  "aliases": [
+   "להתחיל מחדש"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Israeli non-profit founded in 2017 that rescues and rehabilitates animals, mainly donkeys and horses, and works with police and local authorities to remove donkeys from abuse.",
+  "website": "https://startingover.org.il/",
+  "hq": "Israel",
+  "founded": "2017",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://startingover.org.il/%D7%A7%D7%9E%D7%A4%D7%99%D7%99%D7%9F%D7%94%D7%98%D7%A1%D7%9411",
+    "title": "קמפיין הטסה 11",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://startingover.org.il/",
+    "title": "עמותה להצלת בעלי חיים במושב חרות",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "chai-israel",
+  "name": "CHAI",
+  "aliases": [
+   "Concern for Helping Animals in Israel",
+   "חי"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IL",
+   "US"
+  ],
+  "interventions": [
+   "education",
+   "legislation-policy"
+  ],
+  "approach": "welfare-reform",
+  "summary": "US non-profit set up in 1984 to improve the lives of animals in Israel and attitudes to them. It has run humane-education programmes with Israel's education ministry and supplied model laws to lawmakers.",
+  "website": "https://www.chai.org.il/",
+  "hq": "Israel",
+  "founded": "1984",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://chai.org.il/he/about/h_about_accomplishments.htm",
+    "title": "CHAI - Our Accomplishments",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "pan-israel",
+  "name": "PAN Israel",
+  "aliases": [
+   "Physicians Association for Nutrition Israel"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "interventions": [
+   "education",
+   "diet-change"
+  ],
+  "approach": "research",
+  "summary": "Israeli physicians' association for nutrition. It works to bring evidence-based nutrition with more whole plant foods into health services through training, webinars and advice for clinics.",
+  "website": "https://pan-il.org/",
+  "hq": "Israel",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://pan-il.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://pan-il.org/about",
+    "title": "אודות - ארגון רופאים לתזונה - PAN ישראל",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://pan-il.org/",
+    "title": "הכלי הבריא שנמצא מתחת לאף - ארגון רופאים לתזונה",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "safe-haven-for-donkeys",
+  "name": "Safe Haven for Donkeys in the Holy Land",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "middle-east",
+   "uk"
+  ],
+  "countries": [
+   "IL",
+   "PS",
+   "EG",
+   "GB"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education",
+   "farm-practices"
+  ],
+  "approach": "welfare-reform",
+  "summary": "UK-registered charity set up in 2000 to help working and abandoned donkeys in Israel, the Palestinian territories and Egypt. It runs a donkey sanctuary and free veterinary clinics.",
+  "website": "https://safehaven4donkeys.org/",
+  "hq": "Israel",
+  "founded": "2000",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://safehaven4donkeys.co.il/",
+    "title": "דף הבית - Safe Haven for Donkeys",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://safehaven4donkeys.co.il/about-us",
+    "title": "אודותינו - Safe Haven for Donkeys",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Safe_Haven_for_Donkeys_in_the_Holy_Land",
+    "title": "Safe Haven for Donkeys in the Holy Land - Wikipedia",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "pegasus-israel",
+  "name": "Pegasus Israel",
+  "aliases": [
+   "עמותת פגסוס"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "interventions": [
+   "sanctuary",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Israeli association that rescues horses and donkeys from abuse and campaigned against the use of animals harnessed to carts.",
+  "website": "https://pegasus-israel.org/",
+  "hq": "Israel",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://pegasus-israel.org/",
+    "title": "עמותת פגסוס - ראשי",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "http://pegasus-israel.org/About-Us.html",
+    "title": "אודות",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "dort-ayakli-sehir",
+  "name": "Dört Ayaklı Şehir",
+  "aliases": [
+   "Four-Legged City",
+   "Kent, Doğa, Hayvan Çalışmaları Derneği"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "companion-animals",
+   "wild-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "TR"
+  ],
+  "interventions": [
+   "research",
+   "legislation-policy",
+   "education"
+  ],
+  "approach": "mixed",
+  "summary": "Turkish research-based organisation on the relations between people, animals and nature in cities. It supports ethical, legal and social approaches centred on animals' right to live.",
+  "website": "https://dortayaklisehir.org/",
+  "hq": "Turkey",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://dortayaklisehir.org/",
+    "title": "Kent, Doğa, Hayvan Çalışmaları Derneği",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://dortayaklisehir.org/hakkimizda",
+    "title": "Dört Ayaklı Şehir: Kent, Doğa, Hayvan Çalışmaları Derneği",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "haykonfed",
+  "name": "HAYKONFED",
+  "aliases": [
+   "Hayvanların Yaşam Hakları Konfederasyonu"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure",
+   "policy-law"
+  ],
+  "species": [
+   "all-animals",
+   "companion-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "TR"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "capacity-building"
+  ],
+  "approach": "mixed",
+  "summary": "Turkish confederation of three regional animal-rights federations: Marmara, Anatolia and Aegean. It presses municipalities and public bodies to apply the animal-protection law and follows changes in parliament.",
+  "website": "https://haykonfed.org/",
+  "hq": "Turkey",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://haykonfed.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://haykonfed.org/biz-kimiz",
+    "title": "Biz Kimiz? - Haykonfed - Hayvanların Yaşam Hakları Konfederasyonu",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://haykonfed.org/",
+    "title": "HayKonfed - Haykonfed - Hayvanların Yaşam Hakları Konfederasyonu",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "yasamdan-yana",
+  "name": "Yaşamdan Yana",
+  "aliases": [
+   "Yaşamdan Yana Derneği"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "TR"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education"
+  ],
+  "approach": "abolitionist",
+  "summary": "Ankara association that defends the right of all living beings to live freely. Its work covers animal rights, vegan living and environmental sustainability.",
+  "website": "https://www.yasamdanyana.org/",
+  "hq": "Ankara, Turkey",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://yasamdanyana.org/",
+    "title": "Anasayfa - Yaşamdan Yana Derneği",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "hakim-animal-rights-monitoring",
+  "name": "HAKİM Animal Rights Monitoring Committee",
+  "aliases": [
+   "Hayvan Hakları İzleme Komitesi",
+   "HAKİM"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "TR"
+  ],
+  "interventions": [
+   "research",
+   "investigations",
+   "data-tools",
+   "legislation-policy"
+  ],
+  "approach": "mixed",
+  "summary": "Turkish committee that monitors and reports on violations of animal rights. It publishes yearly reports and, with Yaşamdan Yana, a national report on municipal animal shelters based on freedom-of-information requests.",
+  "website": "https://hakimkomite.org/",
+  "hq": "Turkey",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://hakimkomite.org/",
+    "title": "Hayvan Hakları İzleme Komitesi – HAKİM",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ }
+]

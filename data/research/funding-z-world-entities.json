@@ -1,0 +1,103 @@
+[
+ {
+  "id": "animal-kind-international",
+  "name": "Animal-Kind International",
+  "aliases": [
+   "AKI"
+  ],
+  "kind": "funder",
+  "parent_id": null,
+  "categories": [
+   "funding"
+  ],
+  "species": [
+   "all-animals",
+   "companion-animals"
+  ],
+  "regions": [
+   "global",
+   "africa",
+   "latin-america"
+  ],
+  "countries": [
+   "US"
+  ],
+  "interventions": [
+   "grantmaking",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "US charity that has raised funds since 2007 for local animal-welfare organisations in places with few resources. Its grant programme covers Africa and, more recently, Latin America and the Caribbean.",
+  "website": "https://www.animal-kind.org/",
+  "hq": "United States",
+  "founded": "2007",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.animal-kind.org/blog-feed.xml",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://animal-kind.org/about",
+    "title": "About | Animal-Kind International | Global Animal Protection",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animal-kind.org/post/july-2026-announcing-africa-latin-america-caribbean-grant-winners-special-projects",
+    "title": "July 2026: Announcing Africa & Latin America-Caribbean grant winners, Special Projects, a personal message",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "vegans-africa-fund",
+  "name": "Vegans Africa Fund",
+  "aliases": [
+   "Vegan AF"
+  ],
+  "kind": "funder",
+  "parent_id": null,
+  "categories": [
+   "funding"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "africa"
+  ],
+  "countries": [],
+  "interventions": [
+   "grantmaking",
+   "capacity-building"
+  ],
+  "approach": "mixed",
+  "summary": "Community fund, also called Vegan AF, that raises money for vegan activists, entrepreneurs and projects in Africa. Groups it has supported include the vegan societies of Uganda and Kenya.",
+  "website": "https://www.veganafricafund.com/",
+  "hq": null,
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://veganafricafund.com/donate",
+    "title": "Donate | Vegan AF",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://veganafricafund.com/",
+    "title": "Scaling plant-based ventures in Africa | Vegan AF",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ }
+]

@@ -20,8 +20,8 @@
 - **On demand:** open calls before their deadlines. A call whose deadline is more than a day past is shown as closed,
   even if an override says otherwise.
 
-The cron runs **every 20 minutes** and checks at most 6 due sources per run: up to 432 checks a day, for about 230 daily
-feeds and 620 monthly homepages. (It ran hourly, 144 checks a day, until there were more daily feeds than that.) The small
+The cron runs **every 20 minutes** and checks at most 6 due sources per run: up to 432 checks a day, for about 280 daily
+feeds and 855 monthly homepages. (It ran hourly, 144 checks a day, until there were more daily feeds than that.) The small
 batch keeps every invocation inside Cloudflare's free-tier CPU and subrequest limits. A source that fails is retried with exponential backoff (×2 per failure, capped
 at ×16). Conditional requests (`ETag` / `If-Modified-Since`) avoid re-downloading unchanged feeds.
 

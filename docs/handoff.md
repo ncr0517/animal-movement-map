@@ -1,14 +1,34 @@
 # Handoff: Animal Movement Map
 
 Start here. Written for the owner and the next agent. Last updated 31 December 2026, after the redesign, the
-second search for missing organisations and the check of its leftover leads.
+second search for missing organisations, the check of its leftover leads and a search outside Europe.
+
+## Update: 31 December 2026 (search outside Europe)
+
+The owner asked for another search for groups outside Europe, in more languages. 575 queries in about 45 languages went
+through Keenable, about 560 pages were read, and 164 groups were added. The map now has 884 entries in 131 countries. New files in
+`data/research/`: `movement-z-world-a` (Americas, Africa, Middle East), `movement-z-world-b` (Asia, Oceania),
+`aquatic-z-world` and `funding-z-world`.
+
+- 20 countries and territories have their first entry: Afghanistan, Algeria, Armenia, Bahrain, Bhutan, Cuba, Eswatini, Fiji,
+  Georgia, Iran, Jamaica, Kuwait, Macau, Mauritius, Oman, Papua New Guinea, Puerto Rico, Samoa, Saudi Arabia, and Trinidad and Tobago.
+- Local shelters were left out unless they also do policy, education or national work, or the country had nothing. What
+  was left out is in `docs/known-gaps.md`.
+- 37 of the new entries are "status unclear": no page dated 2025 or 2026 was found. Names written only in another script
+  have an English translation, and the note says so. The original name is an alias, so searching for it works.
+- Every summary was read against the saved page before the build.
+- 36 of the new sites have a news feed, so there are about 280 daily feeds. With the monthly homepage checks that is about
+  310 checks a day, of the 432 the cron can do.
+- Front page: a block's large heading now depends on its width, not only on its count. Movement infrastructure had passed
+  30 groups in a small block and its text was cut off.
+- `GENERIC_MENTIONS` has 25 more phrase-like names, for example "Where Pigs Fly", "Vive" and "SPAR".
 
 ## Update: 31 December 2026 (leftover leads)
 
 The 40 names left over from the second search were read. 37 are now on the map; the other three (ICCAW's fish work, Defra,
 Builders Vision) are covered by entries that were already there. New files in `data/research/`:
-`movement-z-leads-entities`, `aquatic-z-leads-entities`, `funding-z-leads-entities` and `funding-z-leads-events`. The map now
-has 720 entries in 111 countries.
+`movement-z-leads-entities`, `aquatic-z-leads-entities`, `funding-z-leads-entities` and `funding-z-leads-events`. That brought
+the map to 720 entries in 111 countries.
 
 - 10 grants to these groups were added. 3 are in the funder's own archive file; 7 come from Manifund Trace, a third-party
   tracker, and show as "reported".

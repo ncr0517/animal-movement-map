@@ -1,21 +1,21 @@
-# Seed build report (2026-12-31T14:29:44.676Z)
+# Seed build report (2026-12-31T16:10:22.914Z)
 
-- Entities: 720 (0 stubs)
+- Entities: 884 (0 stubs)
 - Events: 259
-- Sources: 940 (246 feeds, 3 headline-only)
+- Sources: 1137 (282 feeds, 3 headline-only)
 
 ## Entities by primary category
-- advocacy-campaigns: 320
-- movement-infrastructure: 28
-- welfare-science: 77
+- advocacy-campaigns: 380
+- movement-infrastructure: 36
+- welfare-science: 86
 - welfare-technology: 15
-- policy-law: 99
+- policy-law: 134
 - incubation-careers: 6
-- funding: 73
+- funding: 75
 - direct-action: 16
-- community-media: 15
-- alt-protein: 21
-- sanctuary-rescue: 50
+- community-media: 20
+- alt-protein: 24
+- sanctuary-rescue: 92
 
 ## Events by type
 - legal_development: 16
@@ -80,6 +80,7 @@
 - sociedade-vegetariana-brasileira (movement) → sociedade-vegetariana-brasileira (movement)
 - philippine-animal-welfare-society (movement) → philippine-animal-welfare-society (movement)
 - animal-nepal (movement) → animal-nepal (movement)
+- mawa-morocco (movement) → mawa-morocco (movement)
 - event fwi-open-call-india-2026 → call-fish-welfare-initiative-india-2026 (same_as)
 - event call-movement-infrastructure-lab-kickstarting-for-good-2026 → call-movement-infrastructure-lab-rfp-2026-primary (same_as)
 - event call-blueperch-expressions-of-interest → call-blueperch-expressions-of-interest-primary (same_as)

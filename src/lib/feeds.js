@@ -294,6 +294,12 @@ const GENERIC_MENTIONS = new Set([
   'lucky paws', 'off the table', 'planet for all', 'rethink animals', 'rethink fish', 'stop humane washing', 'swiss animal protection',
   'trato etico animal', 'vegan friendly', 'welfare matters', 'let the animals live',
   'animal rights', 'animal rights watch', 'freedom for animals', 'protect the wild', 'keep the ban', 'replacing animal research', 'frame',
+  // From the search outside Europe, December 2026: ordinary phrases in English, Spanish, Portuguese and Turkish, and
+  // single words that are also a shop, a film, a city, a book or a word in another language.
+  'where pigs fly', 'vegan international', 'vegan in palestine', 'help african animals', 'voices for animal welfare', 'animal defense team',
+  'animal liberator', 'society for the protection of animal rights', 'derecho animal en peru', 'el paraiso de los animales',
+  'tierra de animales', 'os animais importam', 'principio animal', 'olhar animal', 'yasamdan yana',
+  'sintientes', 'alive', 'vive', 'spar', 'chai', 'kalyani', 'ribu', 'jaws', 'zoopolis', 'arpa',
 ]);
 
 const stripAccents = (s) => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '');

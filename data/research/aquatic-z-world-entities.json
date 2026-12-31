@@ -1,0 +1,338 @@
+[
+ {
+  "id": "kalyani",
+  "name": "Kalyani",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-fish"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "CL"
+  ],
+  "interventions": [
+   "research",
+   "producer-engagement",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Chilean consultancy for animal welfare in aquaculture. It assesses fish welfare across the production cycle, trains staff and helps companies put better practices in place.",
+  "website": "https://kalyani.cl/",
+  "hq": "Chile",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://kalyani.cl/",
+    "title": "Kalyani | Bienestar Animal Acuícola",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "china-cetacean-alliance",
+  "name": "China Cetacean Alliance",
+  "aliases": [
+   "中国鲸类保护联盟"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "interventions": [
+   "research",
+   "investigations",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Coalition of international animal-protection and conservation groups concerned with whales and dolphins kept in China's ocean theme parks. It has published reports on the industry since 2015.",
+  "website": "https://chinacetaceanalliance.org/",
+  "hq": null,
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://chinacetaceanalliance.org/",
+    "title": "China Cetacean Alliance",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://chinacetaceanalliance.org/wp-content/uploads/2025/02/24-CCA-Report-CN.pdf",
+    "title": "chinacetaceanalliance.org",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "hong-kong-shark-foundation",
+  "name": "Hong Kong Shark Foundation",
+  "aliases": [
+   "香港護鯊會",
+   "HKSF"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-fish"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "HK"
+  ],
+  "interventions": [
+   "public-awareness",
+   "corporate-campaigns",
+   "education"
+  ],
+  "approach": "mixed",
+  "summary": "Hong Kong group that raises awareness of shark conservation and works to stop unsustainable consumption of shark products, above all shark fin, for example by promoting weddings without it.",
+  "website": "https://www.hksharkfoundation.org/",
+  "hq": "Hong Kong",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://hksharkfoundation.org/",
+    "title": "Home - Hong Kong Shark Foundation",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://hksharkfoundation.org/zh-hant/campaign-shark-free-weddings",
+    "title": "無翅婚宴 - Hong Kong Shark Foundation",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "hot-pink-dolphins",
+  "name": "Hot Pink Dolphins",
+  "aliases": [
+   "핫핑크돌핀스"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "interventions": [
+   "public-awareness",
+   "legislation-policy",
+   "research"
+  ],
+  "approach": "abolitionist",
+  "summary": "South Korean marine group that calls for captive dolphins and belugas to be moved to the sea or sea sanctuaries, and speaks up for wild dolphins around Jeju.",
+  "website": "https://hotpinkdolphins.org/",
+  "hq": "South Korea",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://hotpinkdolphins.org/?p=27415",
+    "title": "[자료집] 수족관 고래류 보호·관리 방안 국회토론회",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://hotpinkdolphins.org/?cat=1",
+    "title": "활동소식 – hotpinkdolphins.org",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "ikan-japan",
+  "name": "IKAN",
+  "aliases": [
+   "Iruka & Kujira Action Network",
+   "イルカ＆クジラ・アクション・ネットワーク"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "public-awareness",
+   "legislation-policy"
+  ],
+  "approach": "mixed",
+  "summary": "Japanese network for dolphins and whales. It questions treating them only as a resource and protests against commercial whaling, including the addition of fin whales to the hunt.",
+  "website": "https://ika-net.jp/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://ika-net.jp/",
+    "title": "Home",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://ika-net.jp/ja/about-us",
+    "title": "IKANとは？",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "yunuslara-ozgurluk",
+  "name": "Yunuslara Özgürlük Platformu",
+  "aliases": [
+   "Freedom to Dolphins Platform"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "middle-east"
+  ],
+  "countries": [
+   "TR"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "corporate-campaigns",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Independent Turkish animal-rights group focused on wild animals and marine mammals. It says that since 2010 its work has closed three dolphin parks in Turkey and stopped two from opening.",
+  "website": "https://yunuslaraozgurluk.com/",
+  "hq": "Turkey",
+  "founded": "2010",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://yunuslaraozgurluk.com/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://yunuslaraozgurluk.com/hakkimizda",
+    "title": "Hakkımızda - Yunuslara Özgürlük Platformu",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://yunuslaraozgurluk.com/",
+    "title": "Ana sayfa - Yunuslara Özgürlük Platformu",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "biodiversity-foundation-korea",
+  "name": "Biodiversity Foundation (Korea)",
+  "aliases": [
+   "생명다양성재단"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-fish",
+   "wild-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "interventions": [
+   "research",
+   "public-awareness",
+   "protest"
+  ],
+  "approach": "mixed",
+  "summary": "South Korean foundation that studies and protects wild animals. In 2019 it set up a campaign with other groups against the Hwacheon ice festival, where trout are brought in for visitors to catch.",
+  "website": "https://diversityinlife.org/",
+  "hq": "South Korea",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://diversityinlife.org/issuefight/1",
+    "title": "생명다양성재단 | 이슈 대응 | 화천 산천어축제 관련 대응",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://diversityinlife.org/",
+    "title": "생명다양성재단",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ }
+]

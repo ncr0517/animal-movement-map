@@ -760,6 +760,11 @@
       "notes": "Its page now says the policy paper is out of date and will be updated in late 2026. Run by the Department for Environment, Food and Rural Affairs (Defra), which is not on the map, so no parent is set. Funding goes to farmers and vets, not to charities or researchers; it also aims to stimulate market demand for higher-welfare products. The page was last updated 10 September 2026 and applies to England only. The review launched in February 2023 and capital grants in March 2023; the Pathway's own start year was not read. Separately, Defra co-funds welfare research with BBSRC.",
       "last_checked": "2026-12-31",
       "_why": "GOV.UK page read 2026-12-31."
+    },
+    "mawa-morocco": {
+      "founded": "2026",
+      "notes": "The Moroccan press reported its founding at the Hassan II Institute of Agronomy and Veterinary Medicine in Rabat in October 2026. \"Moroccan Animal Welfare Association\" is a translation of the Arabic and French names.",
+      "_why": "The earlier entry said the founding date was not found. Mujaz (October 2026) reports the founding of the association under its Arabic name, and 7news.ma gives that name with the acronym MAWA."
     }
   }
 }

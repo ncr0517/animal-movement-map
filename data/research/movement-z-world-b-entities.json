@@ -1,0 +1,3600 @@
+[
+ {
+  "id": "yerkratsiner",
+  "name": "Yerkratsiner",
+  "aliases": [
+   "Երկրացիներ"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "countries": [
+   "AM"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education"
+  ],
+  "approach": "mixed",
+  "summary": "Registered Armenian organisation that opposes the exploitation of animals, including those in farming. It holds educational events and festivals and co-organised the first Animal Advocacy Conference in the Caucasus in December 2026.",
+  "website": "https://yerkratsiner.am/",
+  "hq": "Armenia",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://yerkratsiner.am/",
+    "title": "Yerkratsiner — կենդանիների իրավունքների պաշտպանությունը Հայաստանում",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://yerkratsiner.am/about",
+    "title": "Մեր մասին",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://newsroom.aua.am/event/the-first-animal-advocacy-conference-in-the-caucasus",
+    "title": "The First Animal Advocacy Conference in the Caucasus - AUA Newsroom",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "gspsa-georgia",
+  "name": "Georgian Society for the Protection and Safety of Animals",
+  "aliases": [
+   "GSPSA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "countries": [
+   "GE"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Georgian association founded in 2006. It works for animal-protection legislation in Georgia and the ratification of international agreements, and runs a shelter for stray dogs.",
+  "website": "https://gspsa.org.ge/",
+  "hq": "Georgia",
+  "founded": "2006",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://gspsa.org.ge/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "http://gspsa.org.ge/en/about-us",
+    "title": "About Us - GSPSA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://gspsa.org.ge/",
+    "title": "GSPSA - Georgian Society for the Protection and Safety of Animals",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "kare-zabota",
+  "name": "KARE-Zabota",
+  "aliases": [
+   "КАРЕ-Забота",
+   "KARE-Забота",
+   "Kazakhstan Animal Rescue and Education"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "countries": [
+   "KZ"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Kazakhstan's first animal-protection organisation, founded in 2008. It works for legal protection against cruelty and takes part in ÖmirConf, the Central Asian animal-protection forum held in Almaty.",
+  "website": "https://omirconf.com/",
+  "hq": "Kazakhstan",
+  "founded": "2008",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://omirconf.com/",
+    "title": "Основная страница | ÖmirConf 2026",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://link.interfax.kz/ru/interviews/239",
+    "title": "Kazakhstan needs a law protecting animals from cruelty (in Russian) | Interfax-Kazakhstan",
+    "accessed": "2026-12-31",
+    "published": "2026-11"
+   }
+  ],
+  "notes": "The website listed is that of the ÖmirConf forum."
+ },
+ {
+  "id": "veg-challenge-thailand",
+  "name": "Veg Challenge Thailand",
+  "aliases": [
+   "ท้าลอง 22 วัน"
+  ],
+  "kind": "programme",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "TH"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Thai version of Challenge 22, the free programme from Israel that helps people try a vegan diet for 22 days.",
+  "website": "https://www.thaichallenge22.org/",
+  "hq": "Thailand",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://thaichallenge22.org/",
+    "title": "หน้าหลัก | Veg Challenge Thai",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://thaichallenge22.org/about-us",
+    "title": "เกี่ยวกับเรา | Veg Challenge Thai",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "thai-animal-guardians-association",
+  "name": "Thai Animal Guardians Association",
+  "aliases": [
+   "สมาคมพิทักษ์สัตว์ไทย",
+   "สมาคมพิทักษ์สัตว์(ไทย)",
+   "Thai AGA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns",
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "wild-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "TH"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Registered Thai association for the protection and welfare of animals and the environment. It helps pets, wild animals and other species and works to build public responsibility for them.",
+  "website": "https://www.thai-aga.org/",
+  "hq": "Thailand",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://thai-aga.org/",
+    "title": "สมาคมพิทักษ์สัตว์(ไทย) – องค์กรด้านการอนุรักษ์และคุ้มครองสวัสดิภาพสัตว์",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "tspca-thailand",
+  "name": "Thai Society for the Prevention of Cruelty to Animals",
+  "aliases": [
+   "TSPCA",
+   "สมาคมป้องกันการทารุณสัตว์แห่งประเทศไทย"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "TH"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Thai animal-protection association, which marked its 33rd year in 2026. It led civil-society groups in the campaign for Thailand's 2014 law against animal cruelty and for animal welfare.",
+  "website": "https://www.thaispca.org/",
+  "hq": "Bangkok, Thailand",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://dailynews.co.th/news/6364476",
+    "title": "ครบรอบ 33 ปี TSPCA กับการผลักดัน กฎหมายป้องกันการทารุณสัตว์ กฎหมายภาคเอกชนเพียงฉบับเดียวที่ได้รับรองจากสภา",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://thaipost.net/public-relations-news/1119252",
+    "title": "12 ปี กฎหมายป้องกันการทารุณสัตว์ จุดเริ่มต้นจาก พ.ร.บ. ป้องกันการทารุณกรรมและการจัดสวัสดิภาพสัตว์ พ.ศ. 2557 ใน",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "vive-vietnam",
+  "name": "Vive",
+  "aliases": [
+   "Sống Thuần Chay"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "VN"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "mixed",
+  "summary": "Vietnamese community organisation set up in March 2018, formerly called Sống Thuần Chay. It gives information about vegan living.",
+  "website": "https://vive.org.vn/",
+  "hq": "Vietnam",
+  "founded": "2018",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://vive.org.vn/about-us",
+    "title": "Về chúng tôi",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://vive.org.vn/",
+    "title": "Vì một thế giới nhân đạo hơn",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "vietnam-animal-eyes",
+  "name": "Vietnam Animal Eyes",
+  "aliases": [
+   "VAE"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals",
+   "wild-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "VN"
+  ],
+  "interventions": [
+   "investigations",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Small Vietnamese non-profit group that monitors and reports on the abuse and exploitation of animals, including in circuses, and proposes ways to change it.",
+  "website": "https://www.vietnamanimaleyes.org/",
+  "hq": "Vietnam",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://vietnamanimaleyes.org/",
+    "title": "vietnam animal eyes | animal exploitation vietnam",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "healthyfarm-network",
+  "name": "HealthyFarm",
+  "aliases": [
+   "HealthyFarm Network"
+  ],
+  "kind": "programme",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "chickens"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "VN"
+  ],
+  "interventions": [
+   "producer-engagement",
+   "farm-practices",
+   "corporate-campaigns"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Vietnamese initiative of Evergreen Labs that builds a market for cage-free eggs. Since 2021, with support from World Animal Protection, it has connected farmers, businesses and consumers.",
+  "website": "https://evergreenlabs.org/vi-vn/healthyfarm-network/about",
+  "hq": "Da Nang, Vietnam",
+  "founded": "2021",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://evergreenlabs.org/",
+    "title": "Evergreen Labs",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://evergreenlabs.org/vi-vn/healthyfarm-network/about",
+    "title": "About",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "21-hari-vegan",
+  "name": "21 Hari Vegan",
+  "aliases": [
+   "Swara Vegan Nusantara"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "interventions": [
+   "diet-change",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Indonesian non-profit, registered as Swara Vegan Nusantara, that promotes plant-based eating. Its main programme is a guided weekly vegan challenge.",
+  "website": "https://www.21harivegan.org/",
+  "hq": "Indonesia",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://21harivegan.org/",
+    "title": "21 Hari Vegan",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://21harivegan.org/tentang-kami",
+    "title": "Tentang Kami — 21 Hari Vegan",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "indonesian-cage-free-association",
+  "name": "Indonesian Cage-Free Association",
+  "aliases": [
+   "ICFA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "chickens"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "interventions": [
+   "producer-engagement",
+   "farm-practices",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Indonesian non-profit founded in 2024 that promotes cage-free egg farming and the livelihoods of cage-free farmers, with training and trade events.",
+  "website": "https://icfa.or.id/",
+  "hq": "Indonesia",
+  "founded": "2024",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://icfa.or.id/about",
+    "title": "About - ICFA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://icfa.or.id/",
+    "title": "Indonesian Cage-Free Association | ICFA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "indonesia-vegetarian-society",
+  "name": "Indonesia Vegetarian Society",
+  "aliases": [
+   "IVS",
+   "Vegan Society of Indonesia",
+   "VSI"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "mixed",
+  "summary": "Indonesian non-profit founded in Jakarta in 1998 to promote vegetarian living. Its sister body, the Vegan Society of Indonesia, followed in 2009.",
+  "website": "https://www.ivsvsi.org/",
+  "hq": "Jakarta, Indonesia",
+  "founded": "1998",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://ivsvsi.org/organisasi",
+    "title": "ORGANISASI | IVS & VSI",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://ivsvsi.org/",
+    "title": "Home | IVS & VSI",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "dog-meat-free-indonesia",
+  "name": "Dog Meat Free Indonesia",
+  "aliases": [
+   "DMFI"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "investigations",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Coalition campaign, begun in 2017, against the dog-meat trade in Indonesia. It raises public awareness and works with local and national government.",
+  "website": "https://www.dogmeatfreeindonesia.org/",
+  "hq": "Indonesia",
+  "founded": "2017",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.halodmfi.org/blog-feed.xml",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://halodmfi.org/tentangkami",
+    "title": "TENTANG KAMI | HALO DMFI",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://halodmfi.org/",
+    "title": "BERANDA | HALO DMFI INDONESIA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://dogmeatfreeindonesia.org/",
+    "title": "Dog Meat Free Indonesia | Take Action Now",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "garda-animalia",
+  "name": "Garda Animalia",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "community-media"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "interventions": [
+   "investigations",
+   "public-awareness",
+   "legislation-policy"
+  ],
+  "approach": "mixed",
+  "summary": "Indonesian collective and news site for wild animals. It reports on wildlife crime, habitat loss and conservation policy using data and science.",
+  "website": "https://gardaanimalia.com/",
+  "hq": "Indonesia",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://gardaanimalia.com/rss.xml",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://gardaanimalia.com/page/tentang-kami",
+    "title": "Tentang Kami - Garda Animalia",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://gardaanimalia.com/",
+    "title": "Garda Animalia - Media Spesialis Satwa Liar",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "china-small-animal-protection-association",
+  "name": "China Small Animal Protection Association",
+  "aliases": [
+   "CSAPA",
+   "中国小动物保护协会"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "National association for small animals in China, founded in 1992 and registered with the Ministry of Civil Affairs. It connects government, companies, researchers and the public on animal health, welfare and education.",
+  "website": "https://csapa.org/",
+  "hq": "Beijing, China",
+  "founded": "1992",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://csapa.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://csapa.org/about",
+    "title": "协会介绍 · 中国小动物保护协会",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://csapa.org/",
+    "title": "中国小动物保护协会 · 尊重生命，促进动物福利。了解协会动态与参与方式。",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "ta-foundation",
+  "name": "AITA Foundation",
+  "aliases": [
+   "它基金",
+   "Ta Foundation",
+   "北京爱它动物保护公益基金会",
+   "AITA Foundation for Animal Protection Beijing"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Beijing foundation for animal protection registered in May 2011. Its campaigns include responsible adoption, rabies awareness and a petition against the stock-market listing of a bear-bile company.",
+  "website": "http://www.mcoxd.com.cn/",
+  "hq": "Beijing, China",
+  "founded": "2011",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://mcoxd.com.cn",
+    "title": "它基金",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "caav-animal-welfare-branch",
+  "name": "CAAV Animal Welfare and Healthy Farming Branch",
+  "aliases": [
+   "中国畜牧兽医学会动物福利与健康养殖分会"
+  ],
+  "kind": "programme",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "interventions": [
+   "research",
+   "farm-practices",
+   "education"
+  ],
+  "approach": "research",
+  "summary": "Branch of the Chinese Association of Animal Science and Veterinary Medicine, set up in 2015. It spreads animal-welfare ideas and healthy farming techniques and works with foreign welfare bodies.",
+  "website": "https://www.caaw.org.cn/",
+  "hq": "China",
+  "founded": "2015",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://caaw.org.cn/m/news/107.html",
+    "title": "中国畜牧兽医学会动物福利与健康养殖分会-中国畜牧兽医学会动物福利与健康养殖分会",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Chinese."
+ },
+ {
+  "id": "cvma-animal-welfare-branch",
+  "name": "CVMA Animal Welfare Branch",
+  "aliases": [
+   "中国兽医协会动物福利分会"
+  ],
+  "kind": "programme",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "interventions": [
+   "research",
+   "capacity-building",
+   "certification-standards"
+  ],
+  "approach": "research",
+  "summary": "Branch of the Chinese Veterinary Medical Association approved in 2011. It brings together researchers, vets and companies working on welfare in farming, slaughter and veterinary care.",
+  "website": "https://www.cvma.org.cn/",
+  "hq": "China",
+  "founded": "2011",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://m.cvma.org.cn/6811",
+    "title": "简介_中国兽医协会",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://cvma.org.cn/",
+    "title": "中国兽医协会",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "china-plant-based-foods-alliance",
+  "name": "China Plant-Based Foods Industry Alliance",
+  "aliases": [
+   "植物性食品产业联盟"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "alt-protein"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "interventions": [
+   "alt-proteins",
+   "capacity-building"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Chinese industry alliance for plant-based foods, run by a council with an expert committee and secretariat. It links experts, government and companies.",
+  "website": "http://www.pbfa.org.cn/",
+  "hq": "China",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://pbfa.org.cn/about",
+    "title": "关于联盟 - 植物性食品产业联盟",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Chinese. No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "kindness-to-animals-taiwan",
+  "name": "Kindness to Animals (KiTA)",
+  "aliases": [
+   "KiTA",
+   "台灣友善動物協會"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals",
+   "farmed-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "TW"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Taiwanese advocacy group that works for farmed, laboratory, performing, fur and companion animals. Recent campaigns target snare traps and glue boards. It takes no money from government, parties or corporations.",
+  "website": "https://www.kitanimals.org/",
+  "hq": "Taiwan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://kitanimals.org/",
+    "title": "KiTA台灣友善動物協會",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "taiwan-animal-equality-association",
+  "name": "Taiwan Animal Equality Association",
+  "aliases": [
+   "TAEA",
+   "台灣動物平權促進會"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "TW"
+  ],
+  "interventions": [
+   "education",
+   "investigations",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Taiwanese animal-equality group. It investigates venues that display animals, runs education for children and adults and helps manage stray animals.",
+  "website": "https://www.taeanimal.org.tw/",
+  "hq": "Taiwan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://taeanimal.org.tw/theirtears/outdoors.html",
+    "title": "戶外教學場合 - 動物不是娛樂 | TAEA台灣動物平權促進會 - 從教育做起，為動物發聲",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://taeanimal.org.tw/",
+    "title": "TAEA台灣動物平權促進會 | 從教育做起，為動物發聲",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "taiwan-animal-protection-monitor-network",
+  "name": "Taiwan Animal Protection Administration Oversight Alliance",
+  "aliases": [
+   "動督盟",
+   "台灣動物保護行政監督聯盟"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "TW"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "research"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Taiwanese alliance of scholars, vets, citizens' groups and religious figures that monitors and rates how the authorities apply the animal-protection law. It marked its 15th anniversary in June 2026.",
+  "website": "https://www.animalsright.org/",
+  "hq": "Taiwan",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.animalsright.org/blog-feed.xml",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://animalsright.org/",
+    "title": "動督盟 | 台灣動物保護行政監督聯盟",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animalsright.org/achievement",
+    "title": "重大成果 | 台灣動物保護行政監督聯盟",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Chinese."
+ },
+ {
+  "id": "taiwan-vegetarian-promotion-association",
+  "name": "Taiwan Vegetarian Promotion Association",
+  "aliases": [
+   "台灣素食推廣協會"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "TW"
+  ],
+  "interventions": [
+   "diet-change",
+   "certification-standards",
+   "public-awareness"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Taiwanese association of vegetarian businesses and consumers, approved in 2005 after a scandal over falsely labelled vegetarian food. It works for a trustworthy vegetarian food market.",
+  "website": "https://www.twva.org.tw/",
+  "hq": "Taiwan",
+  "founded": "2005",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.twva.org.tw/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://twva.org.tw/",
+    "title": "台灣素食推廣協會 – 台灣素食推廣協會是台灣第一個結合素食產業與消費者，為努力建立純淨素食環境而成立之社團",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Chinese."
+ },
+ {
+  "id": "vegan-action-network-taiwan",
+  "name": "Vegan Action Network (Taiwan)",
+  "aliases": [],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "TW"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness",
+   "protest"
+  ],
+  "approach": "mixed",
+  "summary": "Taiwanese network that promotes plant-based eating and kindness to animals through events, including a march and sit-in in Taipei in December 2025.",
+  "website": "https://www.veganactionnetwork.org/",
+  "hq": "Taiwan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://veganactionnetwork.org/",
+    "title": "純植生活，為愛而行動：推廣植物性飲食與動物友善",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://veganactionnetwork.org/actions",
+    "title": "行動足跡：純植遊行、論壇與政策請願活動紀錄",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "hong-kong-animal-law-and-protection-organisation",
+  "name": "Hong Kong Animal Law & Protection Organisation",
+  "aliases": [
+   "HKALPO"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "HK"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Hong Kong group of lawyers, law students and other professionals set up in 2020. It seeks reform of animal-related laws through written and oral submissions to the government.",
+  "website": "https://www.hkalpo.com/",
+  "hq": "Hong Kong",
+  "founded": "2020",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://hkalpo.com/",
+    "title": "Hong Kong Animal Law & Protection Organisation",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://hkalpo.com/about",
+    "title": "About — Hong Kong Animal Law & Protection Organisation",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "hong-kong-vegan-association",
+  "name": "Hong Kong Vegan Association",
+  "aliases": [
+   "香港蔬食協會"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "HK"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Hong Kong association that has promoted vegan living since 2008 through online communities, meet-ups and advice for businesses.",
+  "website": "https://www.vegan.hk/",
+  "hq": "Hong Kong",
+  "founded": "2008",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://vegan.hk/",
+    "title": "Hong Kong Vegan Association | 香港蔬食协会",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://vegan.hk/entrepreneur",
+    "title": "Hong Kong Vegan Association | Entrepreneur",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "anima-macau",
+  "name": "ANIMA Macau",
+  "aliases": [
+   "澳門愛護動物協會",
+   "Society for the Protection of Animals (Macau)"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "MO"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness",
+   "legislation-policy"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Macau animal-protection society that shelters and rehomes animals. It campaigned for the closure of the Canidrome greyhound track and an end to greyhound exports to Macau, and found homes for the dogs abroad.",
+  "website": "https://animamacau.org/",
+  "hq": "Macau",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://animamacau.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://animamacau.org/zh-hant/anima-%E6%BE%B3%E9%96%80%E6%84%9B%E8%AD%B7%E5%8B%95%E7%89%A9%E5%8D%94%E6%9C%83%E5%8F%AC%E9%9B%86%E9%A0%98%E9%A4%8A%E6%A0%BC%E5%8A%9B%E7%8A%AC",
+    "title": "Anima Macau | ANIMA-澳門愛護動物協會國際申請領養格力犬",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animamacau.org/",
+    "title": "Anima Macau | Anima Macau",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-welfare-livestock-association-japan",
+  "name": "Japan Animal Welfare Livestock Association",
+  "aliases": [
+   "アニマルウェルフェア畜産協会"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "certification-standards",
+   "farm-practices",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Japanese association that started the country's first animal-welfare certification scheme for farms in 2016. It certifies farms that meet its standards for how animals are kept.",
+  "website": "https://animalwelfare.jp/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://animalwelfare.jp/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://animalwelfare.jp/",
+    "title": "トップページ - 一般社団法人 アニマルウェルフェア畜産協会",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Japanese."
+ },
+ {
+  "id": "jawco",
+  "name": "Japan Animal Welfare Certification Organization",
+  "aliases": [
+   "JAWCO",
+   "日本動物福祉認証機構"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "certification-standards",
+   "research"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Japanese body that develops animal-welfare standards. It drew up a Japanese (JAS) standard for animal welfare on the level of ISO/TS 34700 and is building a certification system for companies.",
+  "website": "https://jawco.org/",
+  "hq": "Tokyo, Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://jawco.org/",
+    "title": "一般社団法人日本動物福祉認証機構 - 東京都港区の一般社団法人日本動物福祉認証機構",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Japanese."
+ },
+ {
+  "id": "save-niwatori",
+  "name": "Save Niwatori",
+  "aliases": [],
+  "kind": "programme",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "chickens"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "public-awareness",
+   "diet-change"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Japanese campaign against battery cages for laying hens. Its website explains how most hens in Japan are kept and what other countries have done.",
+  "website": "https://save-niwatori.jimdofree.com/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://save-niwatori.jimdofree.com/",
+    "title": "Save Niwatori (in Japanese)",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "japan-vegetarian-society",
+  "name": "Japan Vegetarian Society",
+  "aliases": [
+   "JPVS",
+   "日本ベジタリアン協会"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "certification-standards",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "Japanese non-profit founded in 1993 that promotes vegetarian living, animal rights and environmental protection. It is an approved certification body for Japan's vegetarian and vegan food standards.",
+  "website": "https://www.jpvs.org/",
+  "hq": "Osaka, Japan",
+  "founded": "1993",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://jpvs.org/aboutus",
+    "title": "日本ベジタリアン協会",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://jpvs.org/",
+    "title": "Japan Vegetarian Society(Authorized NPO,JAS Certification Agency) | 農林水産省JAS登録認証機関/認定NPO法人 日本ベジタリアン協会",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "japan-vegan-society",
+  "name": "Japan Vegan Society",
+  "aliases": [
+   "日本ヴィーガン協会"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "certification-standards",
+   "capacity-building",
+   "public-awareness"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Japanese non-profit that supports the vegan sector by sharing knowledge between companies. It certifies vegan food under Japan's official JAS standard.",
+  "website": "https://vegan.or.jp/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://vegan.or.jp/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vegan.or.jp/",
+    "title": "特定非営利活動法人日本ヴィーガン協会",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://vegan-jas.jp/",
+    "title": "JAS登録認証機関 NPO法人日本ヴィーガン協会",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "vegeproject-japan",
+  "name": "VegeProject Japan",
+  "aliases": [
+   "ベジプロジェクトジャパン"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "diet-change",
+   "certification-standards",
+   "corporate-campaigns"
+  ],
+  "approach": "mixed",
+  "summary": "Japanese non-profit that works with companies, local and national government and schools to make vegan and vegetarian choices more widely available. It points to the numbers of land animals killed for food.",
+  "website": "https://vegeproject.org/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://vegeproject.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vegeproject.org/",
+    "title": "NPO法人ベジプロジェクトジャパン",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://vegeproject.org/about_us",
+    "title": "ABOUT US - NPO法人ベジプロジェクトジャパン",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-defense-team-japan",
+  "name": "Animal Defense Team",
+  "aliases": [
+   "どうぶつ弁護団"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "litigation",
+   "investigations",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Japanese non-profit that works with lawyers and vets on cases of animal abuse. It files criminal complaints itself so that cases are investigated and handled properly.",
+  "website": "https://animal-dt.org/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://animal-dt.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://animal-dt.org/",
+    "title": "特定非営利活動法人どうぶつ弁護団",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Japanese."
+ },
+ {
+  "id": "second-life-sanctuary-japan",
+  "name": "Second Life Sanctuary",
+  "aliases": [
+   "セカンドライフサンクチュアリー"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "sanctuary",
+   "diet-change",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Small sanctuary in Yamanashi, Japan, that rescues animals from farming. It invites visitors to meet the animals and to consider plant-based food.",
+  "website": "https://secondlifesanctuary.org/",
+  "hq": "Yamanashi, Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://secondlifesanctuary.org/",
+    "title": "Second Life Sanctuary",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://secondlifesanctuary.org/ja",
+    "title": "Second Life Sanctuary",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "japan-plant-protein-food-association",
+  "name": "Japan Plant Protein Food Association",
+  "aliases": [
+   "日本植物蛋白食品協会"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "alt-protein"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "alt-proteins",
+   "data-tools",
+   "certification-standards"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Japanese industry association for plant-protein foods such as soya and wheat protein. It publishes monthly statistics on inspections and imports, and guidelines.",
+  "website": "https://www.protein.or.jp/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://protein.or.jp/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://protein.or.jp/",
+    "title": "一般社団法人 日本植物蛋白食品協会",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Japanese."
+ },
+ {
+  "id": "eva-japan",
+  "name": "Eva (Japan)",
+  "aliases": [
+   "動物環境・福祉協会",
+   "Animal Environment and Welfare Association Eva"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Japanese public-interest foundation working for better animal welfare and a society without animal abuse. Its four areas are awareness, education, policy proposals and responding to abuse.",
+  "website": "https://www.eva.or.jp/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://eva.or.jp/",
+    "title": "公益財団法人動物環境・福祉協会Eva",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animalism-party-japan",
+  "name": "Animalism Party",
+  "aliases": [
+   "アニマリズム党"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Japanese political group that works to protect the rights of people and animals and to have animals' interests represented in politics, in line with animal parties in other countries.",
+  "website": "https://animalism.party/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animalism.party/",
+    "title": "アニマリズム党 | 人にも動物にも優しい社会へ",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animals-network-japan",
+  "name": "Animal Network Japan",
+  "aliases": [
+   "全国動物ネットワーク"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Network of Japanese animal-welfare groups set up in May 2011 to share information and work together on common problems. It holds meetings in parliament and sent questions to parties for the 2026 election.",
+  "website": "https://animalnetwork.jimdofree.com/",
+  "hq": "Japan",
+  "founded": "2011",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animalnetwork.jimdofree.com/",
+    "title": "全国動物ネットワークANIMALS NETWORK JAPAN",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animalnetwork.jimdofree.com/sitemap",
+    "title": "サイトマップ - 全国動物ネットワークANIMAL NETWORK JAPAN",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "jspca-japan",
+  "name": "Japan Society for the Prevention of Cruelty to Animals",
+  "aliases": [
+   "JSPCA",
+   "日本動物愛護協会"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "sanctuary"
+  ],
+  "approach": "welfare-reform",
+  "summary": "One of Japan's oldest animal-protection associations. It subsidises the neutering of cats without owners, runs a yearly slogan contest on kindness to animals and takes part in disaster relief for pets.",
+  "website": "https://jspca.or.jp/",
+  "hq": "Tokyo, Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://jspca.or.jp/history.html",
+    "title": "日本動物愛護協会の歩み｜公益財団法人 日本動物愛護協会",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://jspca.or.jp/",
+    "title": "公益財団法人 日本動物愛護協会",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "jaws-japan",
+  "name": "Japan Animal Welfare Society",
+  "aliases": [
+   "JAWS",
+   "日本動物福祉協会"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "companion-animals",
+   "animals-in-research",
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "education",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Japanese animal-welfare association, a legal entity since 1956, that works with groups in Japan and abroad on public education and the prevention of cruelty.",
+  "website": "https://www.jaws.or.jp/",
+  "hq": "Tokyo, Japan",
+  "founded": "1956",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://jaws.or.jp/about01/about04",
+    "title": "English Page｜公益社団法人日本動物福祉協会",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://jaws.or.jp/",
+    "title": "公益社団法人日本動物福祉協会",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "japanese-coalition-for-animal-welfare",
+  "name": "Japanese Coalition for Animal Welfare",
+  "aliases": [
+   "JCAW",
+   "動物との共生を考える連絡会"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Coalition of Japanese animal-welfare groups that proposes changes to the animal-protection law and issues position papers, including on wild animals kept as pets, in cafés and on display.",
+  "website": "https://dokyoren.com/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://dokyoren.com/",
+    "title": "動物愛護・動物福祉",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "alive-japan",
+  "name": "ALIVE",
+  "aliases": [
+   "地球生物会議",
+   "All Life In a Viable Environment"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "public-awareness",
+   "legislation-policy"
+  ],
+  "approach": "mixed",
+  "summary": "Japanese non-profit concerned with animals in farming, laboratories, zoos and the wild. The name stands for All Life In a Viable Environment.",
+  "website": "http://www.alive-net.net/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://alive-net.net/",
+    "title": "地球生物会議ALIVEのホームページへようこそ！",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://alive-net.net/aboutus/introduction.htm",
+    "title": "ALIVE代表よりご挨拶",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E7%94%9F%E7%89%A9%E4%BC%9A%E8%AD%B0ALIVE",
+    "title": "地球生物会議",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "cultured-meat-consortium-japan",
+  "name": "Consortium for Future Innovation by Cultured Meat",
+  "aliases": [
+   "培養肉未来創造コンソーシアム"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "alt-protein"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "alt-proteins",
+   "research"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Japanese consortium of Osaka University and companies in food, printing, instruments and packaging, set up in March 2023 to develop cultured meat.",
+  "website": "https://cficm.jp/",
+  "hq": "Osaka, Japan",
+  "founded": "2023",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://cficm.jp/",
+    "title": "培養肉未来創造コンソーシアム",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-welfare-food-community-japan",
+  "name": "Animal Welfare Food Community Japan",
+  "aliases": [
+   "AWFCJ",
+   "アニマルウェルフェアフードコミュニティジャパン"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "producer-engagement",
+   "education",
+   "farm-practices"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Japanese membership group that links farmers, food businesses and consumers around farm-animal welfare. It holds an 'animal welfare university' with producers.",
+  "website": "https://awfc.jp/",
+  "hq": "Tokyo, Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://awfc.jp/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://awfc.jp/expertise",
+    "title": "AW専門知識 | Animal Welfare Food Community Japan",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://awfc.jp/",
+    "title": "AWFC| アニマルウェルフェアフードコミュニティジャパン Animal Welfare Food Community Japan |",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "rib-animal-liberator",
+  "name": "Ribu",
+  "aliases": [
+   "リブ",
+   "Animal Liberator",
+   "動物解放団体リブ"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "capacity-building"
+  ],
+  "approach": "abolitionist",
+  "summary": "Japanese non-profit working to establish animal rights through research-based information, education, promotion of veganism and training of activists. It was called Animal Liberator until 2026.",
+  "website": "https://animal-liberator.net/",
+  "hq": "Japan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animal-liberator.net/",
+    "title": "NPO法人 リブ｜知識と共感で動物の権利を実現する",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animal-liberator.net/news/name-change",
+    "title": "「NPO法人リブ」へ名称を変更&ロゴの更新をしました！",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "korea-vegetarian-union",
+  "name": "Korea Vegetarian Union",
+  "aliases": [
+   "한국채식연합",
+   "Korea Vegan Union"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness",
+   "protest"
+  ],
+  "approach": "abolitionist",
+  "summary": "South Korean group that urges people to eat vegan food for animals, health and the environment, through public campaigns and press events.",
+  "website": "https://www.vegan.or.kr/",
+  "hq": "South Korea",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://bntnews.co.kr/article/view/bnt202605180022",
+    "title": "Korea Vegetarian Union calls for a switch to plant-based eating (in Korean) | BNT News",
+    "accessed": "2026-12-31",
+    "published": "2026-05"
+   },
+   {
+    "url": "https://vegan.or.kr/m/",
+    "title": "한국채식연합",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Korean."
+ },
+ {
+  "id": "korea-animal-protection-coalition",
+  "name": "Korean Animal Protection Coalition",
+  "aliases": [
+   "한국동물보호연합"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals",
+   "animals-in-research"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "interventions": [
+   "protest",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "South Korean animal-protection group that holds protests and issues joint statements, including a 2026 call by five groups for an end to animal experiments. In 2016 it protested against shark fin at a presidential lunch.",
+  "website": null,
+  "hq": "South Korea",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://ngonews.kr/news/articleView.html?idxno=228906",
+    "title": "Animal groups call for an end to animal testing before World Day for Laboratory Animals (in Korean) | NGO News",
+    "accessed": "2026-12-31",
+    "published": "2026-04"
+   },
+   {
+    "url": "http://hani.co.kr/arti/society/society_general/757300.html",
+    "title": "[포토] 샥스핀 오찬을 규탄하는 1인 시위",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Korean."
+ },
+ {
+  "id": "project-moon-bear",
+  "name": "Project Moon Bear",
+  "aliases": [
+   "곰보금자리프로젝트"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "policy-law"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "interventions": [
+   "sanctuary",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "South Korean group working to end bear farming for bile and give the remaining bears a sanctuary. It turned a former bear farm in Hwacheon into a shelter and plans a second site in Hoengseong.",
+  "website": "https://projectmoonbear.org/",
+  "hq": "South Korea",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://projectmoonbear.org/project",
+    "title": "곰 보금자리 프로젝트: 소개",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://hankookilbo.com/news/article/A2022032109350003672",
+    "title": "매주 광화문광장서 동물탈 쓰고 누워 있는 그의 사연은?",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "kiaer-korea",
+  "name": "Korea Institute for Animals and Environment",
+  "aliases": [
+   "KIAER",
+   "한국동물환경연구소"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "wild-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "east-asia"
+  ],
+  "countries": [
+   "KR"
+  ],
+  "interventions": [
+   "research",
+   "education",
+   "legislation-policy"
+  ],
+  "approach": "research",
+  "summary": "South Korean research institute that uses research and education to connect animal-welfare policy with practice. It works with government, schools and civil society.",
+  "website": "https://www.kiaer.kr/",
+  "hq": "South Korea",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.kiaer.kr/blog-feed.xml",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://kiaer.kr/",
+    "title": "HOME | 한국동물환경연구소 : KIAER",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://kiaer.kr/about-us",
+    "title": "About us | 한국동물환경연구소 : KIAER",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "English name translated from Korean."
+ },
+ {
+  "id": "animal-rahat",
+  "name": "Animal Rahat",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals",
+   "cows"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "interventions": [
+   "sanctuary",
+   "farm-practices",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Programme that helps working animals in India, above all bullocks and donkeys. It gives them medical treatment, arranges retirement for some and runs two sanctuaries.",
+  "website": "https://www.animalrahat.com/",
+  "hq": "India",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animalrahat.com/the-animals-we-help/bullocks",
+    "title": "Bullocks - Animal Rahat",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animalrahat.com/",
+    "title": "How to help animals in India - Animal Rahat",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "beauty-without-cruelty-india",
+  "name": "Beauty Without Cruelty India",
+  "aliases": [
+   "BWC India"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "interventions": [
+   "public-awareness",
+   "education",
+   "diet-change"
+  ],
+  "approach": "abolitionist",
+  "summary": "Indian animal-rights charity in Pune that urges people not to use or eat animals for food, fashion or entertainment. It publishes the quarterly journal Compassionate Friend.",
+  "website": "https://www.bwcindia.org/",
+  "hq": "Pune, India",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://bwcindia.org/Web/AboutUs/HelpAnimalsandYourselves.pdf",
+    "title": "Help animals.indd",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://bwcindia.org/",
+    "title": "Beauty Without Cruelty - India",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-climate-health-save-india",
+  "name": "Animal Climate and Health Save India",
+  "aliases": [
+   "Animal Save India",
+   "Animal Climate and Health Save Foundation"
+  ],
+  "kind": "organisation",
+  "parent_id": "animal-save-movement",
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "interventions": [
+   "public-awareness",
+   "diet-change",
+   "education"
+  ],
+  "approach": "abolitionist",
+  "summary": "Indian non-profit, part of the Save Movement, that seeks to end all forms of animal exploitation and promotes veganism as an answer to climate change.",
+  "website": "https://animalsaveindia.org/",
+  "hq": "India",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://animalsaveindia.org/",
+    "title": "Animal, Climate and Health Save India",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animalsaveindia.org/about",
+    "title": "About | Animal, Climate and Health Save India",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "karuna-society-india",
+  "name": "Karuna Society for Animals and Nature",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "cows",
+   "wild-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Non-profit in Puttaparthi, India, set up in 2000. It gives free medical care and shelter to sick, injured and abused animals, including cattle, donkeys and wild animals.",
+  "website": "https://karunasociety.org/",
+  "hq": "Puttaparthi, India",
+  "founded": "2000",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://karunasociety.org/",
+    "title": "Karuna Society for Animals and Nature",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-law-and-policy-network-india",
+  "name": "Animal Law & Policy Network",
+  "aliases": [
+   "ALPN"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "interventions": [
+   "research",
+   "legislation-policy"
+  ],
+  "approach": "research",
+  "summary": "Independent Indian think-tank whose research and advocacy aim to make animal welfare, above all that of farmed animals, a policy priority for government.",
+  "website": "https://alpn.in/",
+  "hq": "India",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://alpn.in/",
+    "title": "Animal Law & Policy Network",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "people-for-cattle-in-india",
+  "name": "People for Cattle in India",
+  "aliases": [
+   "PFCI"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "cows"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness",
+   "investigations"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Chennai non-profit formed by animal lovers to prevent cruelty to animals. It says it has rescued more than 1,200 cattle.",
+  "website": "https://peopleforcattleinindia.wordpress.com/",
+  "hq": "Chennai, India",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://peopleforcattleinindia.wordpress.com/about",
+    "title": "About",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://peopleforcattleinindia.wordpress.com/",
+    "title": "People for Cattle in India",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "world-vegan-organisation",
+  "name": "World Vegan Organisation",
+  "aliases": [
+   "WVO",
+   "World Vegan Organization"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "global",
+   "south-asia"
+  ],
+  "countries": [],
+  "interventions": [
+   "capacity-building",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "International network of vegan leaders and activists formed at a meeting in Taiwan in 2018. It organises vegan conferences and festivals; its 28th was planned for Rajkot, India, in late 2026.",
+  "website": "https://worldveganorganisation.org/",
+  "hq": null,
+  "founded": "2018",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://worldveganorganisation.org/News/Listnews/detailnews/73",
+    "title": "World Vegan Organization - VEGANISM EMPOWERS ALL LIVES!",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://worldveganorganisation.org/About",
+    "title": "World Vegan Organization - VEGANISM EMPOWERS ALL LIVES!",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "nepal-vegetarian-association",
+  "name": "Nepal Vegetarian Association",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "NP"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Nepalese association that promotes plant-based eating and a non-violent way of life for ethics, health and the environment.",
+  "website": "https://nepalvegetarianassociation.org/",
+  "hq": "Nepal",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://nepalvegetarianassociation.org/about",
+    "title": "About Nepal Vegetarian Association",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "brooke-pakistan",
+  "name": "Brooke Pakistan",
+  "aliases": [
+   "Brooke Hospital for Animals (Pakistan)"
+  ],
+  "kind": "organisation",
+  "parent_id": "brooke",
+  "categories": [
+   "sanctuary-rescue",
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "PK"
+  ],
+  "interventions": [
+   "farm-practices",
+   "education",
+   "capacity-building"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Pakistani branch of Brooke. Since 1991 it has worked with communities to improve the welfare of working horses, donkeys and mules, for example at brick kilns and in coal mines.",
+  "website": "https://www.thebrooke.org.pk/",
+  "hq": "Pakistan",
+  "founded": "1991",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://thebrooke.org.pk/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://thebrooke.org.pk/about-us",
+    "title": "About us - Brooke Pakistan - Pakistan's Largest Working Animal Welfare Organization",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://thebrooke.org.pk/",
+    "title": "Home page - Brooke Pakistan - Pakistan's Largest Working Animal Welfare Organization",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "spar-pakistan",
+  "name": "Society for the Protection of Animal Rights",
+  "aliases": [
+   "SPAR"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "PK"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Pakistani non-profit in Karachi working to protect the rights and welfare of animals through awareness, training and better policy.",
+  "website": "https://sparpk.org/",
+  "hq": "Karachi, Pakistan",
+  "founded": "2017",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://sparpk.org/",
+    "title": "Society for the Protection of Animal Rights",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "http://sparpk.org",
+    "title": "Society for the Protection of Animal Rights",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "awpa-sri-lanka",
+  "name": "Animals' Welfare and Protection Association",
+  "aliases": [
+   "AWPA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "LK"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Sri Lankan animal-welfare association formed in 1963 by animal lovers concerned about conditions for stray animals. It is run by volunteers.",
+  "website": "https://awpasl.org/",
+  "hq": "Sri Lanka",
+  "founded": "1963",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://awpasl.org/about-us",
+    "title": "About Us - Animal Welfare and Protection Association",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "rspca-bhutan",
+  "name": "RSPCA Bhutan",
+  "aliases": [
+   "Royal Society for the Protection and Care of Animals"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "BT"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "First organisation of its kind in Bhutan, set up to reduce the mistreatment of animals and find humane solutions for stray dogs.",
+  "website": "http://www.rspcabhutan.org.bt/",
+  "hq": "Bhutan",
+  "founded": null,
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://rspcabhutan.org.bt",
+    "title": "Royal Society for Protection and Care of Animals, Bhutan",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No dated activity from 2025 or 2026 was found."
+ },
+ {
+  "id": "jangsa-animal-saving-trust",
+  "name": "Jangsa Animal Saving Trust",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "BT"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness",
+   "diet-change"
+  ],
+  "approach": "mixed",
+  "summary": "Bhutanese charity that practises and promotes the Buddhist tradition of saving animals' lives and keeping them in humane shelters. It treats sick and injured animals, supports the adoption and sterilisation of stray dogs and advocates vegetarianism.",
+  "website": "https://jangsa.org/",
+  "hq": "Thimphu, Bhutan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://jangsa.org/",
+    "title": "Jangsa Animal Saving Trust",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "barnyard-bhutan",
+  "name": "Barnyard Bhutan",
+  "aliases": [
+   "Barnyard Bhutan Animal Rescue and Sanctuary"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "all-animals",
+   "farmed-animals",
+   "companion-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "BT"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Animal rescue and sanctuary in Paro, Bhutan, that looks after more than 540 rescued animals, from dogs and cats to horses, cattle, pigs and goats.",
+  "website": "https://barnyardbhutan.org/",
+  "hq": "Paro, Bhutan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://barnyardbhutan.org/about",
+    "title": "ABOUT US | BarnyardBhutan",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://barnyardbhutan.org/",
+    "title": "HOME | BarnyardBhutan",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "nowzad",
+  "name": "Nowzad",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "farmed-animals"
+  ],
+  "regions": [
+   "south-asia",
+   "uk"
+  ],
+  "countries": [
+   "AF",
+   "GB"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education"
+  ],
+  "approach": "welfare-reform",
+  "summary": "British charity working in Afghanistan. It runs a clinic and shelter in Kabul, vaccinates dogs against rabies and cares for working donkeys and horses.",
+  "website": "https://www.nowzad.com/",
+  "hq": "Kabul, Afghanistan",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://nowzad.com/our-work/nowzad-afghanistan",
+    "title": "Nowzad.com > Our Work > Nowzad",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://nowzad.com/",
+    "title": "Nowzad; winning the war for animals",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "nzavs",
+  "name": "New Zealand Anti-Vivisection Society",
+  "aliases": [
+   "NZAVS"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "animals-in-research"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "NZ"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "New Zealand charity that has campaigned since 1978 to end animal experiments. It took part in the campaigns that led to bans on testing cosmetics and legal highs on animals.",
+  "website": "https://www.nzavs.org.nz/",
+  "hq": "New Zealand",
+  "founded": "1978",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://nzavs.org.nz/about-us/about-nzavs",
+    "title": "About NZAVS - NZAVS | Ending Animal Experimentation",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://nzavs.org.nz/",
+    "title": "Home - NZAVS | Ending Animal Experimentation",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "christchurch-vegan-society",
+  "name": "Christchurch Vegan Society",
+  "aliases": [
+   "Vegan Christchurch",
+   "Te Rōpū Whēkana o Ōtautahi"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "NZ"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Registered charity in Christchurch, New Zealand, active since 2002. It runs a monthly vegan night market, talks and social events and works with businesses to promote veganism.",
+  "website": "https://www.veganchristchurch.org.nz/",
+  "hq": "Christchurch, New Zealand",
+  "founded": "2002",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://veganchristchurch.org.nz/about",
+    "title": "About us | Christchurch Vegan Society",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://veganchristchurch.org.nz/",
+    "title": "Christchurch Vegan Society – Te Rōpū Whēkana o Ōtautahi",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "amrric",
+  "name": "AMRRIC",
+  "aliases": [
+   "Animal Management in Rural and Remote Indigenous Communities"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science",
+   "policy-law"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "interventions": [
+   "capacity-building",
+   "education",
+   "legislation-policy"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Australian non-profit that works for healthy, safe Aboriginal and Torres Strait Islander communities and companion animals. It improves access to culturally relevant services, information and education for pets and their owners.",
+  "website": "https://www.amrric.org/",
+  "hq": "Australia",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://amrric.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://amrric.org/",
+    "title": "AMRRIC | Animal Management In Rural & Remote Indigenous Communities",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "where-pigs-fly",
+  "name": "Where Pigs Fly",
+  "aliases": [
+   "Where Pigs Fly Farm Sanctuary"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "pigs",
+   "farmed-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Registered charity founded in 2014 that runs a farmed-animal sanctuary in New South Wales, Australia. It cares for more than 200 rescued farmed animals.",
+  "website": "https://wherepigsfly.org/",
+  "hq": "New South Wales, Australia",
+  "founded": "2014",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://wherepigsfly.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://wherepigsfly.org/",
+    "title": "Where Pigs Fly | Farm Animal Sanctuary in NSW, Australia",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "brightside-farm-sanctuary",
+  "name": "Brightside Farm Sanctuary",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals",
+   "companion-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Farmed-animal sanctuary in Tasmania's Huon Valley. It rescues and rehomes hundreds of animals a year, teaches students and campaigns against factory farming.",
+  "website": "https://www.brightside.org.au/",
+  "hq": "Tasmania, Australia",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://brightside.org.au/about-us",
+    "title": "About Us | BRIGHTSIDE FARM SANCTUARY INC.",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://brightside.org.au/",
+    "title": "Brightside Farm Sanctuary. Rescue, Education, Advocacy | BRIGHTSIDE FARM SANCTUARY INC.",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "liberation-sanctuary",
+  "name": "Liberation Sanctuary",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Australian farmed-animal sanctuary that has taken in rescued animals for more than 33 years. It grew out of Animal Liberation Victoria.",
+  "website": "https://www.liberation.org.au/",
+  "hq": "Victoria, Australia",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://liberation.org.au/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://liberation.org.au/about",
+    "title": "About Us | Liberation Sanctuary",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://liberation.org.au/",
+    "title": "A forever home for rescued animals",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "little-oak-sanctuary",
+  "name": "Little Oak Sanctuary",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "interventions": [
+   "sanctuary",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Farmed-animal sanctuary near Canberra, Australia, with empathy-education programmes for children and adults, open days and advocacy for animal rights.",
+  "website": "https://www.littleoaksanctuary.org/",
+  "hq": "Australia",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.littleoaksanctuary.org/blog-feed.xml",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://littleoaksanctuary.org/",
+    "title": "Farm Animal Sanctuary Canberra & Sydney | Little Oak Sanctuary",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "fiji-animal-law-project",
+  "name": "Fiji Animal Law Project",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "FJ"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "education",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "First organisation in Fiji devoted to animal-welfare law, set up after a widely reported dog-abuse case in 2020. It works for law reform, advocacy and education.",
+  "website": "https://fijianimallawproject.com/",
+  "hq": "Fiji",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://fijianimallawproject.com/about.html",
+    "title": "About",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://fijianimallawproject.com/",
+    "title": "Home",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "rspca-papua-new-guinea",
+  "name": "RSPCA Papua New Guinea",
+  "aliases": [
+   "RSPCA PNG",
+   "Royal Society for the Prevention of Cruelty to Animals of Papua New Guinea"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "all-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "PG"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Charity for animal welfare in Papua New Guinea, established in 1976. It runs a non-profit veterinary clinic and gives refuge to abandoned and mistreated animals.",
+  "website": "https://www.rspca.org.pg/",
+  "hq": "Papua New Guinea",
+  "founded": "1976",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://rspca.org.pg/about",
+    "title": "About | RSPCA Papua New Guinea",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://rspca.org.pg/",
+    "title": "Home | RSPCA Papua New Guinea",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-protection-society-samoa",
+  "name": "Animal Protection Society of Samoa",
+  "aliases": [
+   "APS Samoa"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals"
+  ],
+  "regions": [
+   "oceania"
+  ],
+  "countries": [
+   "WS"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Non-profit society set up in 1994 that works with the government and communities of Samoa to improve the health and welfare of dogs and cats.",
+  "website": "https://apssamoa.ws/",
+  "hq": "Samoa",
+  "founded": "1994",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://apssamoa.ws/about-us",
+    "title": "About Us",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://apssamoa.ws/",
+    "title": "Animal Protection Society Samoa | Not-for-profit animal welfare organisation in Samoa",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ }
+]
