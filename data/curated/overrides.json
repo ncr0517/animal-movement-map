@@ -722,6 +722,44 @@
       ],
       "last_checked": "2026-12-30",
       "_why": "curl of https://www.vegansociety.com/rss.xml returned XML with 10 items; the map has no feed for it."
+    },
+    "iccaw": {
+      "species": [
+        "farmed-animals",
+        "farmed-fish"
+      ],
+      "summary": "Beijing-based animal welfare branch of the China Association for the Promotion of International Agricultural Cooperation, established in 2013. Promotes welfare-friendly farming, including through China's farm animal welfare standards, and organises the World Conference on Farm Animal Welfare and its aquatic animal forum.",
+      "sources": [
+        {
+          "url": "https://www.unccd.int/cso/animal-welfare-international-cooperation-branch-china-association-promotion-international",
+          "title": "UNCCD: Animal Welfare International Cooperation Branch",
+          "accessed": "2026-11-19",
+          "published": null
+        },
+        {
+          "url": "https://www.capiac.org.cn/en/index.php?c=show&id=12&s=sector",
+          "title": "CAPIAC: animal welfare sector",
+          "accessed": "2026-11-19",
+          "published": null
+        },
+        {
+          "url": "https://www.fishwelfareinitiative.org/post/wcfaw-2026",
+          "title": "Fish Welfare at WCFAW 2026 - Fish Welfare Initiative",
+          "accessed": "2026-12-31",
+          "published": "2026-12-08"
+        }
+      ],
+      "_why": "Fish Welfare Initiative's post on the 2026 conference (read 2026-12-31) describes ICCAW's fish welfare work."
+    },
+    "oipa-cameroon": {
+      "parent_id": "oipa-international",
+      "notes": "2017 is the year of official recognition. The site's feed holds template posts and is not listed.",
+      "_why": "OIPA International was added on 2026-12-31."
+    },
+    "animal-health-and-welfare-pathway": {
+      "notes": "Its page now says the policy paper is out of date and will be updated in late 2026. Run by the Department for Environment, Food and Rural Affairs (Defra), which is not on the map, so no parent is set. Funding goes to farmers and vets, not to charities or researchers; it also aims to stimulate market demand for higher-welfare products. The page was last updated 10 September 2026 and applies to England only. The review launched in February 2023 and capital grants in March 2023; the Pathway's own start year was not read. Separately, Defra co-funds welfare research with BBSRC.",
+      "last_checked": "2026-12-31",
+      "_why": "GOV.UK page read 2026-12-31."
     }
   }
 }

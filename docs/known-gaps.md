@@ -1,22 +1,19 @@
 # Known gaps: organisations found but not on the map
 
-Rewritten 30 December 2026. An earlier version listed about 130 names that had come up but could not be read from the
+Rewritten 30 December 2026, updated 31 December. An earlier version listed about 130 names that had come up but could not be read from the
 research environment. A second pass read them through Keenable, a search and page-reading service, and about 100 are now
 on the map. What is left is below. Unless it says otherwise, nothing here is verified; treat each name as a lead, and
 remove it when it is added or ruled out.
 
 ## Leads not checked yet
 
-- **Europe:** League Against Cruel Sports, Freedom for Animals (UK), Protect the Wild, Animal Free Research UK, FRAME,
-  Animal Rights (Belgium and Netherlands), ARIWA, SOKO Tierschutz, Tierschutzbund Zürich, ENPA, OIPA, OABA, ASPAS, ECEAE,
-  VITA (Russia), PACMA, AVATMA, EVA vzw, Vegane Gesellschaft Österreich, KAGfreiland, Fondation Franz Weber, Humane League
-  Labs (current status).
-- **Asia:** ICCAW's fish work (China), Asia Farming Solutions, PFA Public Policy Foundation, Visakha SPCA.
-- **Americas:** Asociación de Emprendedores Veganos de México, Tufts cellular agriculture centre.
-- **International bodies:** WOAH.
-- **Funders:** Jeremy Coller Foundation, Alternatives Research & Development Foundation, Reporters for Animals International,
-  Builders Vision, NWO, Defra research funding beyond the Pathway.
-- **Named as Coefficient Giving grantees, not on the map:** SLU, Langsikt, Dyrenes Alliance, Nord University, IRTA.
+None. The 40 names that stood here were read on 31 December 2026: 37 are now on the map, and three are covered by an entry
+that was already there:
+
+- ICCAW's fish work (China) is part of the ICCAW entry.
+- Defra's farm animal funding is the Animal Health and Welfare Pathway entry. Defra also co-funds welfare research with
+  BBSRC, which has no entry.
+- Builders Vision: its grants for farmed animals come from Builders Initiative, which has an entry.
 
 ## Read, but too little evidence to add
 
@@ -39,7 +36,7 @@ remove it when it is added or ruled out.
 ## Renamed
 
 Searching the old name finds the entry: Equalia → Animal Welfare Observatory, Gyvi Gali → Augalyn, SPANA → Working Animals
-International, ISPCA and DSPCA → NSPCA (Ireland), Aquatic Animal Law Initiative → Aquatic Animal Law Project.
+International, FRAME → Replacing Animal Research, EVA vzw → ProVeg Belgium, ISPCA and DSPCA → NSPCA (Ireland), Aquatic Animal Law Initiative → Aquatic Animal Law Project.
 
 ## Web addresses never to link
 

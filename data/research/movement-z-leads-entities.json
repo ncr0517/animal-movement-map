@@ -1,0 +1,1539 @@
+[
+ {
+  "id": "league-against-cruel-sports",
+  "name": "League Against Cruel Sports",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns",
+   "policy-law"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "uk"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "investigations",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "UK charity that campaigns against hunting with hounds, game shooting, snares, greyhound racing and animal fighting. It runs investigations and a confidential line for reporting cruelty, lobbies Parliament and keeps wildlife reserves.",
+  "website": "https://www.league.org.uk/",
+  "hq": "United Kingdom",
+  "founded": "1925",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.league.org.uk/what-we-do/",
+    "title": "What We Do | The League",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.league.org.uk/who-we-are/our-history/",
+    "title": "Our History | The League",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/League_Against_Cruel_Sports",
+    "title": "League Against Cruel Sports - Wikipedia",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "The founding year comes from Wikipedia."
+ },
+ {
+  "id": "freedom-for-animals-uk",
+  "name": "Freedom for Animals (UK)",
+  "aliases": [
+   "Captive Animals' Protection Society"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "uk"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "interventions": [
+   "investigations",
+   "research",
+   "legislation-policy",
+   "public-awareness",
+   "education"
+  ],
+  "approach": "abolitionist",
+  "summary": "UK charity working to end the captivity of animals in zoos, aquariums, circuses, mobile zoos and the film and exotic pet trades. It runs investigations, research, campaigns, lobbying and education.",
+  "website": "https://www.freedomforanimals.org.uk/",
+  "hq": "United Kingdom",
+  "founded": "1957",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.freedomforanimals.org.uk/mission",
+    "title": "Mission - Freedom for Animals",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.freedomforanimals.org.uk/history",
+    "title": "History - Freedom for Animals",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Not connected to the groups of the same name in Israel and Czechia."
+ },
+ {
+  "id": "protect-the-wild",
+  "name": "Protect the Wild",
+  "aliases": [
+   "Keep the Ban"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns",
+   "policy-law"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "uk"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "investigations",
+   "grantmaking"
+  ],
+  "approach": "abolitionist",
+  "summary": "UK wildlife organisation campaigning to end hunting with hounds, bird shooting and badger persecution. It promotes a bill to replace the Hunting Act, publishes news and animations, and funds equipment for groups that monitor hunts.",
+  "website": "https://protectthewild.org.uk/",
+  "hq": "United Kingdom",
+  "founded": "2015",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://protectthewild.substack.com/feed",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://protectthewild.org.uk/about-us/",
+    "title": "Who we are - Protect the Wild",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://protectthewild.org.uk/about-us/faqs/",
+    "title": "Protect the Wild FAQs",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://protectthewild.org.uk/campaign/protect-the-wild-a-new-chapter/",
+    "title": "Protect the Wild: a new chapter",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "It began in 2015 as a Facebook page called Keep the Ban."
+ },
+ {
+  "id": "animal-free-research-uk",
+  "name": "Animal Free Research UK",
+  "aliases": [
+   "Dr Hadwen Trust",
+   "Dr Hadwen Trust for Humane Research"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science",
+   "funding"
+  ],
+  "species": [
+   "animals-in-research"
+  ],
+  "regions": [
+   "uk"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "interventions": [
+   "grantmaking",
+   "research",
+   "legislation-policy"
+  ],
+  "approach": "abolitionist",
+  "summary": "UK charity that funds medical research using human-relevant methods instead of animals or animal-derived materials. It supports scientists who want to replace animal use and campaigns for policy to phase it out.",
+  "website": "https://www.animalfreeresearchuk.org/",
+  "hq": "United Kingdom",
+  "founded": "1970",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.animalfreeresearchuk.org/about/",
+    "title": "About Animal Free Research UK",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animalfreeresearchuk.org/our-history",
+    "title": "Our history - Animal Free Research UK",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animalfreeresearchuk.org/funding",
+    "title": "Research funding - Animal Free Research UK",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "No grant call was open on 31 December 2026."
+ },
+ {
+  "id": "replacing-animal-research",
+  "name": "Replacing Animal Research",
+  "aliases": [
+   "FRAME",
+   "Fund for the Replacement of Animals in Medical Experiments"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "animals-in-research"
+  ],
+  "regions": [
+   "uk"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "interventions": [
+   "research",
+   "education",
+   "legislation-policy",
+   "grantmaking"
+  ],
+  "approach": "mixed",
+  "summary": "UK charity, known as FRAME until 2024, that promotes research without animals. It funds human-relevant studies, works with and educates scientists, seeks policy change and founded the journal ATLA (Alternatives to Laboratory Animals).",
+  "website": "https://replacinganimalresearch.org.uk/",
+  "hq": "United Kingdom",
+  "founded": "1969",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://frame.org.uk/",
+    "title": "Replacing Animal Research",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://replacinganimalresearch.org.uk/about-us/our-history/",
+    "title": "The history of Replacing Animal Research",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-rights-belgium-netherlands",
+  "name": "Animal Rights (Belgium and Netherlands)",
+  "aliases": [
+   "Stichting Animal Rights"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "animals-in-research",
+   "wild-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "NL",
+   "BE"
+  ],
+  "interventions": [
+   "investigations",
+   "litigation",
+   "protest",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Animal rights organisation active in the Netherlands and Belgium that works to end the use of animals. It publishes undercover footage from slaughterhouses and farms, brings legal cases and runs campaigns and protests.",
+  "website": "https://animalrights.be/",
+  "hq": "Netherlands",
+  "founded": "2009",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://animalrights.be/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://animalrights.be/onze-missie",
+    "title": "Onze missie - Animal Rights",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://animalrights.be/",
+    "title": "Home - Animal Rights",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Animal_Rights",
+    "title": "Animal Rights - Wikipedia",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "animal-rights-watch",
+  "name": "Animal Rights Watch",
+  "aliases": [
+   "ARIWA",
+   "Animal Rights Watch e.V.",
+   "die Tierfreunde e.V."
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "pigs",
+   "chickens"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "interventions": [
+   "investigations",
+   "public-awareness",
+   "protest",
+   "diet-change"
+  ],
+  "approach": "abolitionist",
+  "summary": "German animal rights association that seeks to end the use of animals. It publishes footage from farms and slaughterhouses, campaigns for slaughterhouse closures and works through local volunteer groups.",
+  "website": "https://www.ariwa.org/",
+  "hq": "Germany",
+  "founded": "2004",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.ariwa.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ariwa.org/",
+    "title": "Animal Rights Watch e.V.",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Animal_Rights_Watch",
+    "title": "Animal Rights Watch - Wikipedia",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "soko-tierschutz",
+  "name": "SOKO Tierschutz",
+  "aliases": [
+   "Soko Tierschutz e.V."
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "animals-in-research"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "interventions": [
+   "investigations",
+   "public-awareness",
+   "litigation"
+  ],
+  "approach": "mixed",
+  "summary": "German animal rights association that carries out undercover investigations of farms, slaughterhouses, laboratories and live transport, passes its findings to the media and files criminal complaints.",
+  "website": "https://www.soko-tierschutz.org/",
+  "hq": "Germany",
+  "founded": "2012",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.soko-tierschutz.org/%C3%BCber-uns",
+    "title": "Über uns | SOKO Tierschutz e.V.",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Soko_Tierschutz",
+    "title": "Soko Tierschutz - Wikipedia",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://taz.de/!6239922",
+    "title": "Undercover in Dressurstall - taz",
+    "accessed": "2026-12-31",
+    "published": "2026-12-21"
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "tierschutzbund-zuerich",
+  "name": "Tierschutzbund Zürich",
+  "aliases": [
+   "TSB"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "cows"
+  ],
+  "regions": [
+   "europe",
+   "latin-america"
+  ],
+  "countries": [
+   "CH"
+  ],
+  "interventions": [
+   "investigations",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Swiss animal welfare organisation that works internationally. It inspects long-distance animal transports, documents blood farms for horses and beef feedlots abroad, and helped to found the Animal Welfare Foundation in Germany.",
+  "website": "https://www.tierschutzbund-zuerich.ch/",
+  "hq": "Switzerland",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.tierschutzbund-zuerich.ch/en/who-we-are/guiding-principles",
+    "title": "Guiding Principles - Tierschutzbund Zürich",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.tierschutzbund-zuerich.ch/",
+    "title": "Tierschutzbund Zürich",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "enpa-italy",
+  "name": "ENPA",
+  "aliases": [
+   "Ente Nazionale Protezione Animali"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "companion-animals",
+   "wild-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness",
+   "legislation-policy"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Italian animal protection charity with about 184 local branches. Volunteers run dog and cat shelters, arrange adoptions and treat injured wildlife in recovery centres.",
+  "website": "https://www.enpa.org/",
+  "hq": "Italy",
+  "founded": "1871",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://enpa.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://enpa.org/cosa-facciamo/attivita/",
+    "title": "Attività - ENPA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "oipa-international",
+  "name": "OIPA International",
+  "aliases": [
+   "OIPA",
+   "International Organization for Animal Protection",
+   "Organizzazione Internazionale Protezione Animali"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "global",
+   "europe"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "interventions": [
+   "public-awareness",
+   "legislation-policy",
+   "education",
+   "protest"
+  ],
+  "approach": "mixed",
+  "summary": "International confederation of animal protection associations based in Italy, with 178 member leagues in 61 countries. It campaigns on animal testing, factory farming, hunting, fur and entertainment, and has volunteer branches across Italy.",
+  "website": "https://www.oipa.org/international/",
+  "hq": "Italy",
+  "founded": "1981",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.oipa.org/international/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.oipa.org/international/about-oipa/",
+    "title": "OIPA International: Animal Protection Worldwide",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.oipa.org/international/oipa-in-the-world/",
+    "title": "OIPA in the world",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.oipainternational.org/what-we-do/",
+    "title": "What we do - OIPA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Founded in Switzerland. Its site says it is a member of the Aquatic Animal Alliance."
+ },
+ {
+  "id": "oaba",
+  "name": "OABA",
+  "aliases": [
+   "Œuvre d'assistance aux bêtes d'abattoirs"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns",
+   "policy-law"
+  ],
+  "species": [
+   "farmed-animals",
+   "cows"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "interventions": [
+   "humane-slaughter",
+   "legislation-policy",
+   "farm-practices",
+   "sanctuary"
+  ],
+  "approach": "welfare-reform",
+  "summary": "French organisation protecting farmed animals from rearing to slaughter. Its vets and lawyers work for better slaughter conditions and stunning, act on neglect cases and take in animals removed from farms.",
+  "website": "https://oaba.fr/",
+  "hq": "France",
+  "founded": "1961",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://oaba.fr/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://oaba.fr/qui-sommes-nous/",
+    "title": "Qui sommes-nous - OABA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://oaba.fr/feed/",
+    "title": "OABA news feed",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "aspas",
+  "name": "ASPAS",
+  "aliases": [
+   "Association pour la protection des animaux sauvages"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "interventions": [
+   "litigation",
+   "legislation-policy",
+   "public-awareness",
+   "sanctuary"
+  ],
+  "approach": "mixed",
+  "summary": "French association for the protection of wild animals such as foxes, badgers and wolves. It challenges hunting rules in court, with more than 4,000 proceedings to date, and owns wildlife reserves left without human intervention.",
+  "website": "https://www.aspas-nature.org/",
+  "hq": "France",
+  "founded": "1980",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.aspas-nature.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.aspas-nature.org/qui-sommes-nous/",
+    "title": "Qui sommes-nous ? • ASPAS",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.aspas-nature.org/",
+    "title": "Association Protection des Animaux Sauvages",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "eceae",
+  "name": "European Coalition to End Animal Experiments",
+  "aliases": [
+   "ECEAE"
+  ],
+  "kind": "network",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "animals-in-research"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Umbrella group of 20 animal protection and scientific organisations in 15 European countries that seeks an end to animal experiments. It has stakeholder status with EU bodies working on chemical and medicine testing.",
+  "website": "https://eceae.org/",
+  "hq": null,
+  "founded": "1990",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://eceae.org/about-us",
+    "title": "About us - ECEAE",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://eceae.org/",
+    "title": "European Coalition to End Animal Experiments",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "vita-russia",
+  "name": "VITA Animal Rights Center",
+  "aliases": [
+   "Центр защиты прав животных «Вита»",
+   "VITA Animal Rights Centre"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "fur-animals",
+   "wild-animals",
+   "companion-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "RU"
+  ],
+  "interventions": [
+   "public-awareness",
+   "diet-change",
+   "legislation-policy"
+  ],
+  "approach": "mixed",
+  "summary": "Russian animal rights organisation that campaigns against circuses with animals, fur, seal hunting and intensive farming, and promotes vegan and vegetarian diets.",
+  "website": "http://vita.org.ru/",
+  "hq": "Russia",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://vita.org.ru/",
+    "title": "Центр защиты прав животных «ВИТА»",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "http://vita.org.ru/english/english.htm",
+    "title": "VITA Animal Rights Center, Russia. About us.",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "pacma",
+  "name": "PACMA",
+  "aliases": [
+   "Partido Animalista Con el Medio Ambiente",
+   "Partido Animalista Contra el Maltrato Animal"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "all-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "public-awareness",
+   "protest"
+  ],
+  "approach": "abolitionist",
+  "summary": "Spanish political party focused on animal rights and, since its change of name, the environment. It stands in national and European elections, campaigns against bullfighting and hunting, and belongs to Animal Politics EU.",
+  "website": "https://pacma.es/",
+  "hq": "Spain",
+  "founded": "2003",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://pacma.es/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://pacma.es/actualidad/pacma-cambia-su-denominacion-y-presenta-nueva-imagen-para-posicionarse-como-el-partido-verde-de-referencia-en-espana/",
+    "title": "PACMA cambia su denominación",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Animalist_Party_with_the_Environment",
+    "title": "Animalist Party with the Environment - Wikipedia",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://pacma.es/feed/",
+    "title": "PACMA news feed",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "avatma",
+  "name": "AVATMA",
+  "aliases": [
+   "Asociación de Veterinarios Abolicionistas de la Tauromaquia y del Maltrato Animal"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law",
+   "welfare-science"
+  ],
+  "species": [
+   "cows",
+   "companion-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "interventions": [
+   "research",
+   "legislation-policy",
+   "public-awareness"
+  ],
+  "approach": "abolitionist",
+  "summary": "Spanish association of veterinarians opposed to bullfighting and animal abuse. It publishes technical reports, for example on bullfighting, fireworks, animals in festivals and the evidence vets give in cruelty cases.",
+  "website": "https://avatma.org/",
+  "hq": "Spain",
+  "founded": "2008",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://avatma.org/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://avatma.org/declaracion/",
+    "title": "Declaración - AVATMA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://avatma.org/acta-fundacional/",
+    "title": "Acta Fundacional - AVATMA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://avatma.org/",
+    "title": "AVATMA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Created in 2008 as AVAT; it took its present name and form in 2013 and 2014."
+ },
+ {
+  "id": "proveg-belgium",
+  "name": "ProVeg Belgium",
+  "aliases": [
+   "EVA vzw",
+   "Ethisch Vegetarisch Alternatief",
+   "ProVeg België"
+  ],
+  "kind": "organisation",
+  "parent_id": "proveg-international",
+  "categories": [
+   "advocacy-campaigns",
+   "alt-protein"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "BE"
+  ],
+  "interventions": [
+   "diet-change",
+   "corporate-campaigns",
+   "public-awareness"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Belgian organisation promoting plant-based food, founded in Ghent as EVA (Ethisch Vegetarisch Alternatief). It runs campaigns such as Thursday Veggie Day and the business network Next Food Chain, and joined ProVeg in 2022.",
+  "website": "https://proveg.org/be/",
+  "hq": "Belgium",
+  "founded": "2000",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://proveg.org/be/nieuws/25-jaar-proveg-belgium/",
+    "title": "25 jaar ProVeg Belgium",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "vegane-gesellschaft-oesterreich",
+  "name": "Vegane Gesellschaft Österreich",
+  "aliases": [
+   "Vegan Society Austria"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "AT"
+  ],
+  "interventions": [
+   "diet-change",
+   "public-awareness",
+   "certification-standards"
+  ],
+  "approach": "unclear",
+  "summary": "Austrian vegan society that promotes plant-based eating for environmental, health and animal reasons. It has a team of about 30 and runs information work, events and projects with food producers.",
+  "website": "https://www.vegan.at/",
+  "hq": "Austria",
+  "founded": "1999",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.vegan.at/ueber-uns",
+    "title": "Über uns - Vegane Gesellschaft Österreich",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.vegan.at/bewusstseinsbildung/25-jahre-vegane-gesellschaft-1907",
+    "title": "25 Jahre Vegane Gesellschaft",
+    "accessed": "2026-12-31",
+    "published": "2024-03-28"
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "kagfreiland",
+  "name": "KAGfreiland",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "chickens",
+   "cows",
+   "pigs"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "CH"
+  ],
+  "interventions": [
+   "certification-standards",
+   "farm-practices",
+   "humane-slaughter",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Swiss organisation for farmed animal welfare. It runs its own label with husbandry rules, tried out on about 100 farms, and projects on on-farm slaughter and gentler poultry catching and slaughter.",
+  "website": "https://www.kagfreiland.ch/",
+  "hq": "Switzerland",
+  "founded": "1972",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.kagfreiland.ch/",
+    "title": "Tierschutz in der Nutztierhaltung - KAGfreiland",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.kagfreiland.ch/organisation/geschichte/",
+    "title": "Geschichte - KAGfreiland",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/KAGfreiland",
+    "title": "KAGfreiland - Wikipedia",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "fondation-franz-weber",
+  "name": "Fondation Franz Weber",
+  "aliases": [
+   "Franz Weber Foundation"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns",
+   "policy-law"
+  ],
+  "species": [
+   "wild-animals"
+  ],
+  "regions": [
+   "europe",
+   "global"
+  ],
+  "countries": [
+   "CH"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "litigation",
+   "investigations",
+   "sanctuary",
+   "public-awareness"
+  ],
+  "approach": "mixed",
+  "summary": "Swiss foundation that campaigns for animals and nature in Switzerland and abroad. Its work covers elephants, bullfighting, zoos, seals and wild horses, using popular initiatives, legal action, lobbying and sanctuaries.",
+  "website": "https://www.ffw.ch/en/",
+  "hq": "Switzerland",
+  "founded": "1975",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.ffw.ch/en/foundation/",
+    "title": "The Foundation - Fondation Franz Weber",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.ffw.ch/en/",
+    "title": "Franz Weber Foundation",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "humane-league-labs",
+  "name": "The Humane League Labs",
+  "aliases": [
+   "Humane League Labs"
+  ],
+  "kind": "programme",
+  "parent_id": "humane-league",
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-animals",
+   "chickens",
+   "farmed-fish"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "US"
+  ],
+  "interventions": [
+   "research"
+  ],
+  "approach": "research",
+  "summary": "Research programme of The Humane League, created in 2013. It studies how well advocacy, diet-change and corporate campaign methods work and publishes its reports and data.",
+  "website": "https://thehumaneleague.org/labs",
+  "hq": "United States",
+  "founded": "2013",
+  "status": "unclear",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://thehumaneleague.org/labs",
+    "title": "The Humane League Labs",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "http://humaneleaguelabs.org",
+    "title": "Humane League Labs",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Humane_League",
+    "title": "The Humane League - Wikipedia",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "The page of reports carries no recent date, and a 2026 consumer study by The Humane League does not mention Labs, so whether it still runs as a separate programme is unconfirmed."
+ },
+ {
+  "id": "asia-farming-solutions",
+  "name": "Asia Farming Solutions",
+  "aliases": [
+   "Center for Asia Farming Solutions",
+   "Insect Welfare Initiative"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science",
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "pigs",
+   "insects",
+   "farmed-animals"
+  ],
+  "regions": [
+   "southeast-asia"
+  ],
+  "countries": [
+   "PH"
+  ],
+  "interventions": [
+   "producer-engagement",
+   "farm-practices",
+   "research"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Philippine organisation helping farmers adopt higher-welfare practices through training and technical assistance. It promotes group housing for pregnant sows, and its Insect Welfare Initiative studies insect farming in the country.",
+  "website": "https://www.asiafarmingsolutions.org/",
+  "hq": "Philippines",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.asiafarmingsolutions.org/our-mission",
+    "title": "Our Mission - Asia Farming Solutions",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.asiafarmingsolutions.org/our-campaigns",
+    "title": "Services - Asia Farming Solutions",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.asiafarmingsolutions.org/insect-welfare-initiative",
+    "title": "Insect Welfare Initiative",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Its national study of insect farming and welfare is announced for 13 January 2027. That it is based in the Philippines is inferred from its work."
+ },
+ {
+  "id": "pfa-public-policy-foundation",
+  "name": "People for Animals Public Policy Foundation",
+  "aliases": [
+   "PFA PPF",
+   "PFA Public Policy Foundation"
+  ],
+  "kind": "organisation",
+  "parent_id": "people-for-animals-india",
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "all-animals",
+   "farmed-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "capacity-building",
+   "research",
+   "careers-talent"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Legal and policy arm of People for Animals in India. It works on animal protection law and policy, trains judges, police and municipal staff, publishes research and runs the Ahimsa Fellowship for animal advocates.",
+  "website": "https://pfappf.com/",
+  "hq": "India",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://pfappf.com/about-foundation",
+    "title": "About People For Animals Public Policy Foundation",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://pfappf.com/",
+    "title": "People For Animals Public Policy Foundation",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://legalmaestros.com/opportunities/fellowships/ahimsa-fellowship-2026-8-month-full-time-fellowship-for-an",
+    "title": "Ahimsa Fellowship 2026",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "visakha-spca",
+  "name": "Visakha SPCA",
+  "aliases": [
+   "VSPCA",
+   "Visakha Society for Protection and Care of Animals"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "sanctuary-rescue"
+  ],
+  "species": [
+   "companion-animals",
+   "cows",
+   "wild-animals"
+  ],
+  "regions": [
+   "south-asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "interventions": [
+   "sanctuary",
+   "public-awareness",
+   "diet-change",
+   "education"
+  ],
+  "approach": "mixed",
+  "summary": "Animal protection society in Visakhapatnam, India. It runs a shelter and farm for rescued animals, a mobile ambulance and street dog vaccination, and promotes veganism and wildlife protection.",
+  "website": "https://vspca.org/",
+  "hq": "India",
+  "founded": "1996",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://vspca.org/",
+    "title": "Visakha Society for Protection and Care of Animals",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.spcai.org/our-work/shelter-support-fund/shelter-list/vspca-visakha-society-protection-and-care-animals",
+    "title": "Visakha SPCA - SPCA International",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://worldanimalday.org/events/street-dog-vaccination-programme-in-visakhapatnam-district-india",
+    "title": "Street dog vaccination programme, 4 October 2026",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Its site says the shelters are full and not taking in more animals."
+ },
+ {
+  "id": "aevm-mexico",
+  "name": "Asociación de Emprendedores Veganos de México",
+  "aliases": [
+   "AEVM"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "alt-protein",
+   "movement-infrastructure"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "latin-america"
+  ],
+  "countries": [
+   "MX"
+  ],
+  "interventions": [
+   "alt-proteins",
+   "capacity-building",
+   "corporate-campaigns"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Mexican association of vegan and plant-based businesses, with more than 50 member companies. It runs yearly conferences and market research and works to make animal-free products easier to find.",
+  "website": "https://www.aevm.mx/home",
+  "hq": "Mexico",
+  "founded": "2020",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.aevm.mx/blog?format=rss",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.aevm.mx/quienes-somos",
+    "title": "Quiénes somos - AEVM",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.aevm.mx/home",
+    "title": "AEVM",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "tufts-center-for-cellular-agriculture",
+  "name": "Tufts University Center for Cellular Agriculture",
+  "aliases": [
+   "TUCCA"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "alt-protein"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "north-america"
+  ],
+  "countries": [
+   "US"
+  ],
+  "interventions": [
+   "alt-proteins",
+   "research",
+   "education"
+  ],
+  "approach": "research",
+  "summary": "University research centre in the United States working on cultivated meat and other foods and materials grown from cells. It has more than 90 members across five schools and offers an undergraduate degree in cellular agriculture.",
+  "website": "https://cellularagriculture.tufts.edu/",
+  "hq": "United States",
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://cellularagriculture.tufts.edu/rss.xml",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://cellularagriculture.tufts.edu/",
+    "title": "Tufts University Center for Cellular Agriculture",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://cellularagriculture.tufts.edu/about",
+    "title": "About - TUCCA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "reporters-for-animals-international",
+  "name": "Reporters for Animals International",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "movement-infrastructure",
+   "funding"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "global"
+  ],
+  "countries": [],
+  "interventions": [
+   "investigations",
+   "capacity-building",
+   "grantmaking"
+  ],
+  "approach": "neutral-infrastructure",
+  "summary": "Organisation that supports people who document cruelty to animals, with education, networking and mentoring intended to prevent isolation and burnout. It also runs funds for animal investigations.",
+  "website": "https://www.reportersforanimals.org/",
+  "hq": null,
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.reportersforanimals.org/",
+    "title": "Reporters for Animals International",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://resources.joinhive.org/library/fundraising/grants-and-foundations/reporters-for-animals-international",
+    "title": "Reporters for Animals International - Hive resource library",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://trace.manifund.org/orgs/reporters-for-animals-international",
+    "title": "Reporters for Animals International - Manifund Trace",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "The funds come from Hive's public library, which says the 2026/27 round closed on 21 September 2026 and that it has not checked this on the funder's own site."
+ }
+]

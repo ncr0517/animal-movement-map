@@ -1,0 +1,167 @@
+[
+ {
+  "id": "jeremy-coller-foundation",
+  "name": "Jeremy Coller Foundation",
+  "aliases": [
+   "Coller Foundation"
+  ],
+  "kind": "funder",
+  "parent_id": null,
+  "categories": [
+   "funding"
+  ],
+  "species": [
+   "farmed-animals"
+  ],
+  "regions": [
+   "global",
+   "uk"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "interventions": [
+   "grantmaking",
+   "corporate-campaigns",
+   "public-awareness"
+  ],
+  "approach": "welfare-reform",
+  "summary": "UK charity that funds and runs work on the effects of intensive animal agriculture, alongside programmes on education and pensions. It also runs the Coller Dolittle Challenge on two-way communication with animals.",
+  "website": "https://www.jeremycollerfoundation.org/",
+  "hq": "United Kingdom",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.jeremycollerfoundation.org/animal-agriculture",
+    "title": "Animal Agriculture - Jeremy Coller Foundation",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.jeremycollerfoundation.org/",
+    "title": "Jeremy Coller Foundation",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.jeremycollerfoundation.org/about",
+    "title": "Jeremy Coller Foundation: registration details",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "alternatives-research-and-development-foundation",
+  "name": "Alternatives Research & Development Foundation",
+  "aliases": [
+   "ARDF"
+  ],
+  "kind": "funder",
+  "parent_id": null,
+  "categories": [
+   "funding",
+   "welfare-science"
+  ],
+  "species": [
+   "animals-in-research"
+  ],
+  "regions": [
+   "north-america",
+   "global"
+  ],
+  "countries": [
+   "US"
+  ],
+  "interventions": [
+   "grantmaking",
+   "research"
+  ],
+  "approach": "abolitionist",
+  "summary": "US foundation that funds the development and use of non-animal methods in research, testing and education. Its yearly open programme gives up to $50,000 a project, and applicants outside the United States can apply.",
+  "website": "https://ardf-online.org/",
+  "hq": "United States",
+  "founded": "1993",
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "http://ardf-online.org/about.html",
+    "title": "About ARDF",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://ardf-online.org/ardf-grants.html",
+    "title": "Annual Open Grants - ARDF",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://ardf-online.org/",
+    "title": "ARDF",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Letters of intent for the 2026 round were due on 20 February 2026. No dates for a 2027 round were found on 31 December 2026."
+ },
+ {
+  "id": "nwo-dutch-research-council",
+  "name": "NWO (Dutch Research Council)",
+  "aliases": [
+   "NWO",
+   "Dutch Research Council",
+   "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+  ],
+  "kind": "funder",
+  "parent_id": null,
+  "categories": [
+   "funding"
+  ],
+  "species": [
+   "animals-in-research"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "interventions": [
+   "grantmaking",
+   "research"
+  ],
+  "approach": "research",
+  "summary": "Main public science funder in the Netherlands. It is a partner in the national programme for innovation without laboratory animals and has funded work to validate animal-free models for testing chemicals.",
+  "website": "https://www.nwo.nl/en",
+  "hq": "Netherlands",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.animalfreeinnovationtpi.nl/partners-tpi/nwo-dutch-research-funder",
+    "title": "NWO - Transition Programme for Innovation without the use of animals",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.nwo.nl/en/news/nwo-joins-transition-programme-for-innovation-without-the-use-of-animals",
+    "title": "NWO joins Transition Programme for Innovation without the use of animals",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.nwo.nl/en/news/project-awarded-to-validate-animal-free-models-for-testing-chemicals",
+    "title": "Project awarded to validate animal-free models for testing chemicals",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "A general science funder that still funds some research with animals; listed for its animal-free programme."
+ }
+]

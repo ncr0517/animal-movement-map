@@ -1,21 +1,21 @@
-# Seed build report (2026-12-31T00:08:26.902Z)
+# Seed build report (2026-12-31T14:29:44.676Z)
 
-- Entities: 683 (0 stubs)
-- Events: 249
-- Sources: 890 (233 feeds, 3 headline-only)
+- Entities: 720 (0 stubs)
+- Events: 259
+- Sources: 940 (246 feeds, 3 headline-only)
 
 ## Entities by primary category
-- advocacy-campaigns: 306
-- movement-infrastructure: 27
-- welfare-science: 69
+- advocacy-campaigns: 320
+- movement-infrastructure: 28
+- welfare-science: 77
 - welfare-technology: 15
-- policy-law: 92
+- policy-law: 99
 - incubation-careers: 6
-- funding: 70
+- funding: 73
 - direct-action: 16
 - community-media: 15
-- alt-protein: 19
-- sanctuary-rescue: 48
+- alt-protein: 21
+- sanctuary-rescue: 50
 
 ## Events by type
 - legal_development: 16
@@ -24,7 +24,7 @@
 - announcement: 17
 - campaign_outcome: 3
 - plan_announced: 3
-- grant_awarded: 150
+- grant_awarded: 160
 - open_call: 42
 
 ## Reconciled (merged) records

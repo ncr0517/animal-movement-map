@@ -1,7 +1,22 @@
 # Handoff: Animal Movement Map
 
-Start here. Written for the owner and the next agent. Last updated 30 December 2026, after the redesign and the
-second search for missing organisations.
+Start here. Written for the owner and the next agent. Last updated 31 December 2026, after the redesign, the
+second search for missing organisations and the check of its leftover leads.
+
+## Update: 31 December 2026 (leftover leads)
+
+The 40 names left over from the second search were read. 37 are now on the map; the other three (ICCAW's fish work, Defra,
+Builders Vision) are covered by entries that were already there. New files in `data/research/`:
+`movement-z-leads-entities`, `aquatic-z-leads-entities`, `funding-z-leads-entities` and `funding-z-leads-events`. The map now
+has 720 entries in 111 countries.
+
+- 10 grants to these groups were added. 3 are in the funder's own archive file; 7 come from Manifund Trace, a third-party
+  tracker, and show as "reported".
+- The Humane League Labs is marked "status unclear": its reports page shows nothing recent.
+- Two universities (SLU and Nord) and IRTA are listed for their fish and farmed animal welfare research only; their notes
+  and summaries say so.
+- "Animal Rights", "Protect the Wild", "Freedom for Animals" and "FRAME" are in `GENERIC_MENTIONS`, because they are also
+  everyday phrases.
 
 ## Update: 30 December 2026 (redesign and second search)
 

@@ -293,6 +293,7 @@ const GENERIC_MENTIONS = new Set([
   'caring vets', 'connect for animals', 'expertise for animals', 'food uncovered', 'frente animal', 'humane africa', 'ignition',
   'lucky paws', 'off the table', 'planet for all', 'rethink animals', 'rethink fish', 'stop humane washing', 'swiss animal protection',
   'trato etico animal', 'vegan friendly', 'welfare matters', 'let the animals live',
+  'animal rights', 'animal rights watch', 'freedom for animals', 'protect the wild', 'keep the ban', 'replacing animal research', 'frame',
 ]);
 
 const stripAccents = (s) => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '');

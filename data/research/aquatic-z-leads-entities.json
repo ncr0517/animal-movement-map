@@ -1,0 +1,314 @@
+[
+ {
+  "id": "woah",
+  "name": "World Organisation for Animal Health",
+  "aliases": [
+   "WOAH",
+   "World Organisation for Animal Health (OIE)",
+   "Office International des Epizooties"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "farmed-animals",
+   "farmed-fish"
+  ],
+  "regions": [
+   "global"
+  ],
+  "countries": [],
+  "interventions": [
+   "certification-standards",
+   "legislation-policy",
+   "humane-slaughter"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Intergovernmental body that sets international standards on animal health and welfare. Its Aquatic Code covers the welfare of farmed fish, including handling, transport and slaughter; its Terrestrial Code covers land animals.",
+  "website": "https://www.woah.org/",
+  "hq": null,
+  "founded": null,
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://www.woah.org/en/feed/",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-welfare/",
+    "title": "Animal Welfare - WOAH",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/aquatic-animals/",
+    "title": "Aquatic animals - WOAH",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "swedish-university-of-agricultural-sciences",
+  "name": "Swedish University of Agricultural Sciences",
+  "aliases": [
+   "SLU",
+   "Sveriges lantbruksuniversitet",
+   "FRESH - Fish REaring and Stress Hazards"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-fish"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "SE"
+  ],
+  "interventions": [
+   "research",
+   "humane-slaughter"
+  ],
+  "approach": "research",
+  "summary": "Swedish university whose researchers study the welfare of farmed fish, especially stress and consciousness during stunning and slaughter. With the University of Gothenburg it runs FRESH, a fish welfare research group formed in 2012.",
+  "website": "https://www.slu.se/en/",
+  "hq": "Sweden",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.slu.se/en/research/research-catalogue/projekt/f/fresh---fish-rearing-and-stress-hazards",
+    "title": "FRESH - Fish REaring and Stress Hazards",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.slu.se/en/research/research-catalogue/projekt/f/physical-assessments-for-improved-welfare-of-farmed-fish",
+    "title": "Physiological assessments for improved welfare of farmed fish",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Listed for its fish welfare research, not for the whole university."
+ },
+ {
+  "id": "langsikt",
+  "name": "Langsikt",
+  "aliases": [
+   "Langsikt Centre for Long-Term Policy"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "policy-law"
+  ],
+  "species": [
+   "farmed-fish"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "NO"
+  ],
+  "interventions": [
+   "legislation-policy",
+   "research"
+  ],
+  "approach": "welfare-reform",
+  "summary": "Norwegian think tank for long-term policy, working on AI, pandemics, extreme poverty and animal welfare. Its fish welfare work covers deaths in salmon farming, gene technology and a proposed tax on lost fish.",
+  "website": "https://www.langsikt.no/en",
+  "hq": "Norway",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.langsikt.no/en",
+    "title": "Langsikt",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.langsikt.no/en/publikasjoner/under-overflaten---dyrevelferdskrisen-i-oppdrettsnaeringen",
+    "title": "Beneath the Surface: The Animal Welfare Crisis in the Fish Farming Industry",
+    "accessed": "2026-12-31",
+    "published": "2024-12-20"
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "dyrenes-alliance",
+  "name": "Dyrenes Alliance",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "advocacy-campaigns"
+  ],
+  "species": [
+   "farmed-animals",
+   "farmed-fish"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "DK"
+  ],
+  "interventions": [
+   "public-awareness",
+   "protest",
+   "diet-change",
+   "education"
+  ],
+  "approach": "abolitionist",
+  "summary": "Danish youth organisation for animal rights with local chapters across the country. Volunteers run campaigns, demonstrations, workshops and film evenings. It has received grants for fish welfare campaigns.",
+  "website": "https://en.dyrenesalliance.dk/",
+  "hq": "Denmark",
+  "founded": "2008",
+  "status": "active",
+  "feeds": [
+   {
+    "url": "https://en.dyrenesalliance.dk/blog?format=rss",
+    "type": "rss",
+    "verified": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://en.dyrenesalliance.dk/hvem-er-da",
+    "title": "Who Is Dyrenes Alliance?",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://en.dyrenesalliance.dk/",
+    "title": "Dyrenes Alliance",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://trace.manifund.org/orgs/dyrenes-alliance",
+    "title": "Dyrenes Alliance - Manifund Trace",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "nord-university",
+  "name": "Nord University",
+  "aliases": [],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-fish"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "NO"
+  ],
+  "interventions": [
+   "research",
+   "farm-practices"
+  ],
+  "approach": "research",
+  "summary": "Norwegian university with a research group on fish welfare and aquaculture production. Its studies include stress and wound healing in salmon, implanted sensors, cleaner fish and semi-closed farming systems.",
+  "website": "https://www.nord.no/en",
+  "hq": "Norway",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://www.nord.no/en/research/research-groups/fish-welfare-and-production-optimalisation",
+    "title": "Fish welfare and production optimalisation - Nord University",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://www.nord.no/en/news/salmon-live-well-with-data-chips-in-their-bellies",
+    "title": "Salmon Live Well with Data Chips in Their Bellies",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": "Listed for its fish welfare research, not for the whole university."
+ },
+ {
+  "id": "irta",
+  "name": "IRTA",
+  "aliases": [
+   "Institute of Agrifood Research and Technology",
+   "Institut de Recerca i Tecnologia Agroalimentàries"
+  ],
+  "kind": "organisation",
+  "parent_id": null,
+  "categories": [
+   "welfare-science"
+  ],
+  "species": [
+   "farmed-fish",
+   "farmed-animals"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "interventions": [
+   "research",
+   "humane-slaughter",
+   "farm-practices"
+  ],
+  "approach": "research",
+  "summary": "Agri-food research institute of the Government of Catalonia, Spain. Its animal welfare and aquaculture teams study salmon welfare, signs of consciousness in fish, and the slaughter of sea bass and trout.",
+  "website": "https://www.irta.cat/en/",
+  "hq": "Spain",
+  "founded": null,
+  "status": "active",
+  "feeds": [],
+  "sources": [
+   {
+    "url": "https://irta.cat/en/programa-de-recerca/aquaculture",
+    "title": "Aquaculture - IRTA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://talent.irta.cat/en/jobs/8118038-postdoctoral-researcher-in-aquatic-animal-welfare",
+    "title": "Postdoctoral Researcher in Aquatic Animal Welfare - IRTA",
+    "accessed": "2026-12-31",
+    "published": null
+   },
+   {
+    "url": "https://transferencia.irta.cat/en/activitats/wellstun-day-slaughter-of-bass-and-trout/",
+    "title": "Wellstun Day: slaughter of bass and trout - IRTA",
+    "accessed": "2026-12-31",
+    "published": null
+   }
+  ],
+  "notes": null
+ }
+]
