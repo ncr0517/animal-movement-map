@@ -28,7 +28,7 @@ Why aquatic animals:
 | Aquatic deep-dive | Orgs, programmes, funders, resources, with species/region/intervention tags | Every entity researched and source-linked |
 | Movement frame | ~50 anchor entities across all 11 categories, incl. direct-action / abolitionist groups | Short profile + website |
 | Funding | Disclosed grants awarded (aquatic-heavy) and open calls, stored separately | Each record source-linked |
-| Changes | Curated records + auto-detected items from public RSS feeds | Feeds checked daily |
+| News | Curated records + auto-detected items from public RSS feeds | Feeds checked daily |
 
 ### Direct-action and abolitionist groups
 
@@ -38,7 +38,7 @@ Safeguards in v1:
 
 - Profiles are encyclopedic: public stance, documented public activities, notable legal designations. They contain no
   tactics, no operational links and no named individuals.
-- A distinct, hatched "inclusion under review" territory plus a note on every profile: listing ≠ endorsement or association.
+- Their own area on the front page, with a note there and on every profile: listing is not endorsement or association.
 - One click hides the whole category (and the choice is remembered per viewer).
 - The decision to keep, restrict or remove them is an open question below, to revisit after people have looked at v1.
 

@@ -1,0 +1,1613 @@
+[
+  {
+    "id": "builders-initiative",
+    "name": "Builders Initiative",
+    "aliases": [
+      "Builders Initiative Foundation"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking"
+    ],
+    "approach": "unclear",
+    "summary": "Philanthropic organisation that uses grantmaking and impact investing. Its food and agriculture work includes a farmed animal well-being strand supporting groups that seek better health outcomes and treatment conditions in US animal agriculture.",
+    "website": "https://buildersinitiative.org",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://buildersinitiative.org/what-we-do/impact-areas/food-and-agriculture",
+        "title": "Food and Agriculture - Builders Initiative",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://buildersinitiative.org",
+        "title": "Builders Initiative",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Headquarters, founding year and how to apply are not stated on the pages read."
+  },
+  {
+    "id": "tipping-point-private-foundation",
+    "name": "Tipping Point Private Foundation",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking"
+    ],
+    "approach": "unclear",
+    "summary": "Private foundation that supports initiatives contributing to the elimination of factory farming and its effects on animals and climate, and works with other foundations with similar aims.",
+    "website": "https://www.tpprivatefoundation.org",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.tpprivatefoundation.org/",
+        "title": "Tipping Point Private Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.tpprivatefoundation.org/impact",
+        "title": "Inspiration - Tipping Point Private Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Location, founding year and application method are not stated on its own site. The Pollination Project has run a Tipping Point grant programme with it (seen in search results only)."
+  },
+  {
+    "id": "humane-america-animal-foundation",
+    "name": "Humane America Animal Foundation",
+    "aliases": [
+      "HAAF"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding",
+      "alt-protein"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking",
+      "alt-proteins"
+    ],
+    "approach": "unclear",
+    "summary": "US grantmaker for animal shelters, rescues and sanctuaries and for work to reduce or end the use of animals in the food system, which it runs through Food System Innovations and the Food System Research Fund.",
+    "website": "https://www.humaneamerica.org",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.humaneamerica.org/our-programs",
+        "title": "Animal Welfare Grants - Humane America Animal Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.humaneamerica.org/contact",
+        "title": "Contact - Humane America Animal Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving Grants Archive (CSV)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Corporate address in Claremont, California. Its Animal Welfare Grants page says applications are no longer accepted. The Food System Research Fund, already on the map, is described there as one of its programmes."
+  },
+  {
+    "id": "food-system-innovations",
+    "name": "Food System Innovations",
+    "aliases": [
+      "FSI"
+    ],
+    "kind": "programme",
+    "parent_id": "humane-america-animal-foundation",
+    "categories": [
+      "funding",
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking",
+      "alt-proteins",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "Philanthropic programme that makes grants, regrants, invests and runs its own initiatives to speed the move to sustainable proteins, including a balanced protein consortium and work on artificial intelligence for alternative proteins.",
+    "website": "https://www.fsi.org",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.fsi.org/about",
+        "title": "About - Food System Innovations",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.fsi.org/",
+        "title": "Food System Innovations",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.humaneamerica.org/our-programs",
+        "title": "Animal Welfare Grants - Humane America Animal Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Humane America Animal Foundation describes it as its programme. Founding year not stated on the pages read."
+  },
+  {
+    "id": "focus-philanthropy",
+    "name": "Focus Philanthropy",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "funding",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "capacity-building"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Adviser to donors that connects philanthropists with giving opportunities intended to reduce the harms of factory farming. It bases recommendations on research and expert judgement and does not charge for advice.",
+    "website": "https://focusphilanthropy.org",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://focusphilanthropy.org/",
+        "title": "Focus Philanthropy | Make an Impact Today",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving Grants Archive (CSV)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Advises donors; no grantmaking of its own is described. Headquarters and founding year are not stated on the pages read."
+  },
+  {
+    "id": "animal-welfare-trust",
+    "name": "Animal Welfare Trust",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking",
+      "education"
+    ],
+    "approach": "unclear",
+    "summary": "Former US grantmaker for farm animal welfare, plant-based diets and humane education. Its site, headed 2001-2021, reports 250 grants to 125 organisations and support for university animal law programmes.",
+    "website": "https://animalwelfaretrust.org",
+    "hq": null,
+    "founded": "2001",
+    "status": "inactive",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animalwelfaretrust.org/",
+        "title": "Animal Welfare Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://fdnweb.org/awt/funding-guidelines",
+        "title": "Funding Guidelines | Animal Welfare Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Listed as inactive because its site dates its work 2001-2021 and its guidelines say it no longer accepts letters of inquiry or proposals. Not the Marchig Animal Welfare Trust."
+  },
+  {
+    "id": "veg-trust",
+    "name": "Veg Trust",
+    "aliases": [
+      "Matthew Eyton Animal Welfare Trust"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "uk"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "grantmaking",
+      "diet-change",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Grantmaker for UK non-profits, groups and individuals working to reduce the suffering of farmed animals and educate the public about veganism. First grants are usually GBP 1,000 to 3,000.",
+    "website": "https://vegtrust.com",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://vegtrust.com/",
+        "title": "Supporting Animal Advocates - Veg Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Incorporates the Matthew Eyton Animal Welfare Trust. It decided in 2025 to fund UK projects only. Headquarters and founding year are not stated on the page read."
+  },
+  {
+    "id": "karuna-foundation",
+    "name": "Karuna Foundation",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking",
+      "diet-change"
+    ],
+    "approach": "abolitionist",
+    "summary": "US non-profit registered in Colorado that funds activism carrying a vegan diet or menu-change message to mainstream or influential audiences. It operates the Vegan Grants platform.",
+    "website": "https://www.karunafdn.org",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.karunafdn.org/",
+        "title": "Karuna Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://vgrants.org/disclaimer",
+        "title": "Disclaimer - Vegan Grants",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year not stated on the pages read."
+  },
+  {
+    "id": "vegan-grants",
+    "name": "Vegan Grants",
+    "aliases": [],
+    "kind": "programme",
+    "parent_id": "karuna-foundation",
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "diet-change"
+    ],
+    "approach": "abolitionist",
+    "summary": "Grant platform operated by the Karuna Foundation. It funds individual activists and organisations promoting plant-based diets, from local outreach to more plant-based food in schools, hospitals and cafeterias.",
+    "website": "https://vgrants.org",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://vgrants.org/grants",
+        "title": "Grants - Vegan Grants",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://vgrants.org/disclaimer",
+        "title": "Disclaimer - Vegan Grants",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Applicants first send a short pre-application. Grant sizes are not stated on the pages read."
+  },
+  {
+    "id": "china-vegan-society",
+    "name": "China Vegan Society",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "funding"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "interventions": [
+      "public-awareness",
+      "diet-change",
+      "grantmaking",
+      "certification-standards",
+      "capacity-building"
+    ],
+    "approach": "abolitionist",
+    "summary": "National non-profit in China that promotes vegan lifestyles through media campaigns, festivals and conferences, vegan product certification and small grants for local advocacy projects.",
+    "website": "https://www.chinavegans.org",
+    "hq": "China",
+    "founded": "2021",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.chinavegans.org/news?format=rss",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.chinavegans.org/about",
+        "title": "About Us - China Vegan Society",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.chinavegans.org/grant-program",
+        "title": "China Vegan Society Grant Program",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Describes itself as a subsidiary of the China Biodiversity Conservation and Green Development Foundation, which is not on the map."
+  },
+  {
+    "id": "nova-vista-foundation",
+    "name": "Nova Vista Foundation",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding",
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "alt-proteins",
+      "legislation-policy"
+    ],
+    "approach": "unclear",
+    "summary": "Family foundation formed in 2024 that funds climate work, including public support and policy for alternative proteins. Its autumn 2026 request for proposals offered up to USD 10 million for work on innovative proteins.",
+    "website": "https://novavistafoundation.org",
+    "hq": null,
+    "founded": "2024",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://novavistafoundation.org/",
+        "title": "Nova Vista Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://apply.novavistafoundation.org/apply",
+        "title": "Apply - Nova Vista Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://forum.effectivealtruism.org/posts/uxodsfvcZdRpyJQES/usd10m-rfp-for-alt-protein-policy-and-market-shaping-nova",
+        "title": "$10M RFP for Alt Protein Policy and Market-Shaping - Nova Vista Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The 2026 round closed on 15 September 2026; the foundation expects to reopen the form for a later round. Its focus is climate, not animal welfare. Headquarters not stated."
+  },
+  {
+    "id": "journalismfund-europe",
+    "name": "Journalismfund Europe",
+    "aliases": [
+      "Journalismfund.eu",
+      "Pascal Decroos Fund"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding",
+      "community-media"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "BE"
+    ],
+    "interventions": [
+      "grantmaking",
+      "investigations"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Brussels-based non-profit that funds cross-border investigative journalism. Its Invisible Life programme makes grants to teams of reporters investigating the lives and welfare of farmed animals, including farmed fish.",
+    "website": "https://www.journalismfund.eu",
+    "hq": "Belgium",
+    "founded": "1998",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.journalismfund.eu/invisible-life-grant-programme",
+        "title": "The Invisible Life Grant Programme",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.journalismfund.eu/about-us/snapshot",
+        "title": "In a snapshot - Journalismfund Europe",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The Invisible Life programme is supported by Coefficient Giving, and is stated not to be intended to promote activism."
+  },
+  {
+    "id": "spark-for-animals-fund",
+    "name": "Spark for Animals Fund",
+    "aliases": [
+      "Spark for Animals"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking"
+    ],
+    "approach": "unclear",
+    "summary": "Fund that gives grants of USD 500 to 2,000 to individuals and small groups with ideas to help animals, such as a local campaign, educational materials or a new humane product. Applicants outside the US are accepted.",
+    "website": "https://www.sparkforanimals.org",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.sparkforanimals.org/",
+        "title": "Spark for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.sparkforanimals.org/faq",
+        "title": "FAQ - Spark for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Headquarters and founding year are not stated on the pages read."
+  },
+  {
+    "id": "roost-institute",
+    "name": "The Roost Institute",
+    "aliases": [
+      "Roost Institute"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure",
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "research",
+      "capacity-building",
+      "grantmaking"
+    ],
+    "approach": "unclear",
+    "summary": "Research and support organisation for grassroots animal advocacy. It applies social science to recruiting and organising, supports local organisers and runs the Hatchery Fund of small grants for field experiments.",
+    "website": "https://roostinstitute.org",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://roostinstitute.org/about/",
+        "title": "About - The Roost Institute",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://roostinstitute.org/hatchery/",
+        "title": "The Hatchery Fund",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Country inferred from its account of US volunteer groups; headquarters and founding year are not stated."
+  },
+  {
+    "id": "hatchery-fund",
+    "name": "The Hatchery Fund",
+    "aliases": [
+      "Hatchery Fund"
+    ],
+    "kind": "programme",
+    "parent_id": "roost-institute",
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "research"
+    ],
+    "approach": "unclear",
+    "summary": "Microgrant programme of the Roost Institute for unpaid activists and small groups testing new tactics in animal advocacy. Grants are USD 500 to 1,000 and grantees write up their results.",
+    "website": "https://roostinstitute.org/hatchery/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://roostinstitute.org/hatchery/",
+        "title": "The Hatchery Fund",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Whether a new round is open is not stated on the page read."
+  },
+  {
+    "id": "lush-charity-pot",
+    "name": "Lush Charity Pot",
+    "aliases": [
+      "Charity Pot"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "uk",
+      "europe"
+    ],
+    "countries": [
+      "GB",
+      "IE"
+    ],
+    "interventions": [
+      "grantmaking"
+    ],
+    "approach": "mixed",
+    "summary": "Giving programme of the cosmetics company Lush, funded by sales of one product. It supports small grassroots groups in animal protection, human rights and environment, including vegan campaigning; UK grants range from GBP 100 to 10,000.",
+    "website": "https://www.lush.com/uk/en/a/charity-pot-funding-guidelines",
+    "hq": null,
+    "founded": "2007",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.lush.com/uk/en/a/charity-pot-funding-guidelines",
+        "title": "Charity Pot Funding Guidelines - Lush",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.lush.com/uk/en/a/you-and-lush-have-donated-100m",
+        "title": "Thank you for helping us reach GBP 100 million in charitable giving - Lush",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://fundraising.co.uk/2026/11/25/lush-turns-black-friday-into-charity-pot-weekend/",
+        "title": "Lush turns Black Friday into Charity Pot weekend - UK Fundraising",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Paused in September 2024 and relaunched in September 2026 (UK Fundraising). Scope here is the UK and Ireland fund; other Lush countries run their own."
+  },
+  {
+    "id": "lush-prize",
+    "name": "Lush Prize",
+    "aliases": [
+      "The Lush Prize"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "animals-in-research"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Biennial prize fund of GBP 250,000 for work to end or replace animal testing in product and ingredient safety, across political advocacy, public awareness, science, training and young researchers.",
+    "website": "https://lushprize.org",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://lushprize.org/awards/",
+        "title": "Prizes, Eligibility & Judging | The Lush Prize",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://lushprize.org/",
+        "title": "The Lush Prize",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Nominations for the 2028 prize are due to open in August 2027."
+  },
+  {
+    "id": "agora-animal-advocacy",
+    "name": "AGORA",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "ES",
+      "BR",
+      "DE",
+      "VN",
+      "MY"
+    ],
+    "interventions": [
+      "grantmaking",
+      "capacity-building"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Regranting initiative that funds and supports national leadership retreats and other gatherings of farmed animal advocates. In 2026 it supported retreats in Spain, Brazil, Germany and Vietnam and prepared one in Malaysia.",
+    "website": "https://agora.ooo",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://agora.ooo/",
+        "title": "AGORA - Building Power for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://agora.ooo/apply/",
+        "title": "Apply for a grant - AGORA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Headquarters and founding year are not stated on the pages read. Aims to support up to 20 gatherings in 2027."
+  },
+  {
+    "id": "national-alternative-protein-innovation-centre",
+    "name": "National Alternative Protein Innovation Centre",
+    "aliases": [
+      "NAPIC"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "alt-protein",
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "uk"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "alt-proteins",
+      "research",
+      "grantmaking"
+    ],
+    "approach": "research",
+    "summary": "UK research and innovation centre for alternative proteins hosted by the University of Leeds and funded by BBSRC, Innovate UK and partners. It runs a GBP 4 million fund for joint projects between research organisations and industry.",
+    "website": "https://napic.ac.uk",
+    "hq": "United Kingdom",
+    "founded": "2024",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://napic.ac.uk/feed",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://napic.ac.uk/about/",
+        "title": "About Us - NAPIC",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://napic.ac.uk/funding/",
+        "title": "NAPIC Collaborative Programme Funding",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.leeds.ac.uk/research-32/news/article/5638/helping-alternative-proteins-go-mainstream-for-a-sustainable-planet",
+        "title": "Helping alternative proteins go mainstream for a sustainable planet - University of Leeds",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Co-led by the James Hutton Institute, the University of Sheffield and Imperial College London."
+  },
+  {
+    "id": "massventures",
+    "name": "MassVentures",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding",
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking",
+      "alt-proteins"
+    ],
+    "approach": "unclear",
+    "summary": "Investor in Massachusetts technology companies that also runs an Alternative Protein Grants programme of USD 50,000 to 300,000 for companies in the state commercialising alternative protein technology.",
+    "website": "https://www.mass-ventures.com",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.mass-ventures.com/alternative-protein-grants",
+        "title": "Alternative Protein Grant Program by MassVentures",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.mass-ventures.com/",
+        "title": "MassVentures",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "General technology investor; listed for its alternative protein grants only."
+  },
+  {
+    "id": "open-wing-alliance-grants",
+    "name": "Open Wing Alliance grants",
+    "aliases": [],
+    "kind": "programme",
+    "parent_id": "open-wing-alliance",
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "chickens"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "corporate-campaigns"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Grant programme for members of the Open Wing Alliance. It gives one-year grants, mostly for campaign and corporate relations staff working on cage-free and broiler welfare; it lists USD 1,939,600 to 28 organisations for 2026.",
+    "website": "https://openwingalliance.org/grants",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://openwingalliance.org/grants",
+        "title": "Grants Awarded by OWA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/Grants/Guidance_For_Grant_Seekers",
+        "title": "Application Guidelines - Open Wing Alliance",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://form.jotform.com/80335806586160",
+        "title": "2027 Grant Submission - Phase 1",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The guidelines page gives a maximum of USD 50,000. The first phase for 2027 grants closed on 1 November 2026; membership is required."
+  },
+  {
+    "id": "aspca-farm-animal-welfare-grants",
+    "name": "ASPCA Farm Animal Welfare Grants",
+    "aliases": [
+      "ASPCA Fund to End Factory Farming"
+    ],
+    "kind": "programme",
+    "parent_id": "aspca",
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking",
+      "farm-practices"
+    ],
+    "approach": "welfare-reform",
+    "summary": "ASPCA grant programme for farmers, animal protection groups, public institutions and food justice organisations working for more humane farming. The ASPCA reports more than USD 4 million given since its farm programme began in 2012.",
+    "website": "https://www.aspca.org/protecting-farm-animals/aspca-farm-animal-welfare-grants",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.aspca.org/protecting-farm-animals/aspca-farm-animal-welfare-grants",
+        "title": "ASPCA Farm Animal Welfare Grants",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Includes the Fund to End Factory Farming. The 2026 round is closed and the page says to check back for 2027."
+  },
+  {
+    "id": "proveg-grants",
+    "name": "ProVeg Grants",
+    "aliases": [],
+    "kind": "programme",
+    "parent_id": "proveg-international",
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "capacity-building",
+      "diet-change"
+    ],
+    "approach": "mixed",
+    "summary": "Grant programme of ProVeg International for organisations working to change the food system. It gives USD 5,000 to 50,000 a year and reports more than 500 grants in over 70 countries since 2019.",
+    "website": "https://proveg.org/advocacy/grants/",
+    "hq": null,
+    "founded": "2019",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://proveg.org/advocacy/grants/",
+        "title": "ProVeg Grants",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Applications are by invitation only; unsolicited proposals are not accepted."
+  },
+  {
+    "id": "spring-innovation-fund",
+    "name": "Spring Innovation Fund",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "welfare-technology",
+      "funding"
+    ],
+    "species": [
+      "farmed-animals",
+      "farmed-fish",
+      "crustaceans",
+      "chickens",
+      "pigs"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "farm-practices",
+      "humane-slaughter",
+      "grantmaking"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Venture studio and fund that builds and invests in companies whose technology improves farm animal welfare, covering stunning and on-farm welfare for fish and shrimp, poultry, pigs, vaccines and monitoring.",
+    "website": "https://springfund.com",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://springfund.com/",
+        "title": "Spring Innovation Fund",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://springfund.com/spring-innovation-fund-launches-to-back-and-build-technology-transforming-animal-welfare/",
+        "title": "Spring Launches to Back Tech Transforming Welfare",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Launch announcement places it in California; year of launch is not stated on the pages read."
+  },
+  {
+    "id": "joanna-toole-foundation",
+    "name": "Joanna Toole Foundation",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "wild-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "education",
+      "research"
+    ],
+    "approach": "unclear",
+    "summary": "Foundation that makes grants for practical action, training, education and research to advance animal welfare, in particular that of marine animals. Grants are usually GBP 1,000 to 10,000; it gave GBP 71,300 in 2026.",
+    "website": "https://www.joannatoolefoundation.org",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.joannatoolefoundation.org/what-we-fund/",
+        "title": "What we fund - Joanna Toole Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.joannatoolefoundation.org/the-foundation/",
+        "title": "The Foundation - Joanna Toole Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.joannatoolefoundation.org/2026-grant-allocations-a-strategic-investment-in-lasting-animal-welfare-progress2026-financial-grants-provided/",
+        "title": "2026 Grant Allocations - Joanna Toole Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The 2026 round was by invitation. Headquarters and founding year are not stated on the pages read."
+  },
+  {
+    "id": "plantefonden",
+    "name": "Plantefonden",
+    "aliases": [
+      "Fonden for Plantebaserede Fødevarer",
+      "Danish Plant-Based Food Fund"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "alt-protein",
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "DK"
+    ],
+    "interventions": [
+      "grantmaking",
+      "alt-proteins",
+      "diet-change"
+    ],
+    "approach": "unclear",
+    "summary": "Danish state fund for plant-based food. It supports research, cultivation, processing, advice and promotion with grants of DKK 100,000 to 15 million, and is due to distribute more than DKK 1 billion by 2030.",
+    "website": "https://www.foedevarestyrelsen.dk/om-os/fonde-programmer-og-tilskudsordninger/plantefonden",
+    "hq": "Denmark",
+    "founded": "2023",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.foedevarestyrelsen.dk/om-os/fonde-programmer-og-tilskudsordninger/plantefonden",
+        "title": "Fonden for Plantebaserede Fødevarer (Plantefonden)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Set up by law in February 2023. Dates of the 2027 application round were not found on the page read."
+  },
+  {
+    "id": "food-animal-concerns-trust",
+    "name": "Food Animal Concerns Trust",
+    "aliases": [
+      "FACT"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "funding"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens",
+      "pigs",
+      "cows"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "farm-practices",
+      "grantmaking",
+      "legislation-policy",
+      "education",
+      "producer-engagement"
+    ],
+    "approach": "welfare-reform",
+    "summary": "US non-profit working with farmers, policymakers and consumers on humane and healthy food. It gives Fund-a-Farmer grants for welfare improvements, runs a humane farming school and advocates limits on farm antibiotic use.",
+    "website": "https://www.foodanimalconcernstrust.org",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.foodanimalconcernstrust.org/blog?format=rss",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.foodanimalconcernstrust.org/",
+        "title": "Food Animal Concerns Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.foodanimalconcernstrust.org/grants",
+        "title": "Grants - FACT",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Reports USD 279,280 to 75 farms in 2026. Founding year not stated on the pages read."
+  },
+  {
+    "id": "founders-pledge-animal-welfare-fund",
+    "name": "Founders Pledge Animal Welfare Fund",
+    "aliases": [],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Donor fund run by Founders Pledge that directs gifts to work to reform and replace factory farming: corporate welfare campaigns, humane technology, regulatory reform and alternative proteins. An advisory panel guides its grants.",
+    "website": "https://www.founderspledge.com/funds/animal-welfare-fund",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.founderspledge.com/funds/animal-welfare-fund",
+        "title": "Animal Welfare Fund - Founders Pledge",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founders Pledge itself is not on the map, so no parent is set. Launch year not stated on the page read."
+  },
+  {
+    "id": "shaw-family-charitable-trust",
+    "name": "The Shaw Family Charitable Trust",
+    "aliases": [
+      "Shaw Family Charitable Trust"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals",
+      "companion-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking"
+    ],
+    "approach": "unclear",
+    "summary": "Trust established in 2024 that makes grants to US non-profits working to reduce the suffering of farmed animals, provide care and shelter for companion animals and protect wild animals.",
+    "website": "https://shawfamilycharitable.org",
+    "hq": null,
+    "founded": "2024",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://shawfamilycharitable.org/about",
+        "title": "About | The Shaw Family Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://shawfamilycharitable.org/apply",
+        "title": "Apply | The Shaw Family Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The 2026 window ran 1 to 31 January, with proposals up to USD 25,000. The page did not yet give 2027 dates when read."
+  },
+  {
+    "id": "usda-nifa",
+    "name": "National Institute of Food and Agriculture",
+    "aliases": [
+      "NIFA",
+      "USDA NIFA"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals",
+      "farmed-fish"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking",
+      "research"
+    ],
+    "approach": "research",
+    "summary": "US Department of Agriculture agency that funds agricultural research. One of its competitive programme areas covers the welfare of agricultural animals, including those in aquaculture, with standard grants of up to USD 650,000.",
+    "website": "https://www.nifa.usda.gov",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.nifa.usda.gov/sites/default/files/2025-11/FY26-AFRI-FAS-RFA-MOD1.pdf",
+        "title": "AFRI Foundational and Applied Science Program: FY 2026 Request for Applications",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.nifa.usda.gov/grants/programs/agriculture-food-research-initiative/afri-deadlines",
+        "title": "AFRI Deadlines - NIFA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.nifa.usda.gov/topics/animals",
+        "title": "Animals - NIFA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Programme code A1251; the fiscal 2026 deadline was 18 December 2025. Fiscal 2027 deadlines were not yet announced on the page read."
+  },
+  {
+    "id": "futurefoods-partnership",
+    "name": "FutureFoodS Partnership",
+    "aliases": [
+      "FutureFoodS",
+      "European Partnership for a Sustainable Future of Food Systems"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "alt-protein",
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "research",
+      "alt-proteins"
+    ],
+    "approach": "research",
+    "summary": "European partnership of research funders on sustainable food systems. Its third joint call, with about EUR 39 million provisionally allocated, includes questions on alternative proteins as substitutes for animal-derived foods.",
+    "website": "https://www.futurefoodspartnership.eu",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.futurefoodspartnership.eu/",
+        "title": "European Partnership for a sustainable Future of Food Systems",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://futurefoodspartnership.eu/s/FutureFoodS_Call3-Announcement_2026-11-03_v6-1.pdf",
+        "title": "FutureFoodS Call 3 Announcement",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Food systems in general; listed for its alternative protein topic."
+  },
+  {
+    "id": "mfa-peoples-fund",
+    "name": "The People's Fund",
+    "aliases": [
+      "People's Fund"
+    ],
+    "kind": "programme",
+    "parent_id": "mercy-for-animals",
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "grantmaking",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "Grant programme of Mercy For Animals for leaders and groups working on food system change, set up to address racial inequity in funding within the movement. It reports USD 1,315,000 given to 31 recipients.",
+    "website": "https://mfapeoplesfund.com",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://mfapeoplesfund.com/",
+        "title": "The People's Fund",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The page carries no dated 2026 item, so whether a round is planned for 2027 is not known."
+  },
+  {
+    "id": "reroot-asia-fund",
+    "name": "ReRoot Asia Fund",
+    "aliases": [],
+    "kind": "programme",
+    "parent_id": "animal-alliance-asia",
+    "categories": [
+      "funding"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "asia"
+    ],
+    "countries": [],
+    "interventions": [
+      "grantmaking",
+      "diet-change",
+      "capacity-building"
+    ],
+    "approach": "abolitionist",
+    "summary": "Regranting programme of Animal Alliance Asia for mainly grassroots projects in Asia that shift individual diets or institutional menus towards plant-based food, with mentoring in local languages.",
+    "website": "https://www.animalallianceasia.org/rerootasia",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.animalallianceasia.org/rerootasia",
+        "title": "ReRoot Asia Fund - Animal Alliance Asia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Dates of a 2027 round were not found."
+  },
+  {
+    "id": "research-council-of-norway",
+    "name": "Research Council of Norway",
+    "aliases": [
+      "Forskningsrådet"
+    ],
+    "kind": "funder",
+    "parent_id": null,
+    "categories": [
+      "funding",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals",
+      "farmed-fish"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NO"
+    ],
+    "interventions": [
+      "grantmaking",
+      "research"
+    ],
+    "approach": "research",
+    "summary": "Norwegian public research funder. It co-funds calls of the European Partnership on Animal Health and Welfare; in the 2026 call it set aside NOK 30 million, half for land animals and half for aquatic animals.",
+    "website": "https://www.forskningsradet.no",
+    "hq": "Norway",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.forskningsradet.no/utlysninger/internasjonale-fellesutlysninger/forming-fremtidens-dyrehelse-dyrevelferd/",
+        "title": "Forming av fremtidens dyrehelse og dyrevelferd - Forskningsrådet",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "General research funder; listed for its animal health and welfare calls. The 2026 call is closed."
+  }
+]

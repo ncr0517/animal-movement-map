@@ -5,7 +5,7 @@
 | | Curated records | Auto-detected items |
 |---|---|---|
 | What | Entity profiles; grants, open calls, reports, legal developments | Posts from public RSS/Atom feeds |
-| Where | `data/research/*.json`, `data/curated/*.json` → `db/seed.sql` | `feed_items` table, filled by the hourly Worker cron |
+| Where | `data/research/*.json`, `data/curated/*.json` → `db/seed.sql` | `feed_items` table, filled by the Worker cron, every 20 minutes |
 | Checked by | A person (or research agent) against a fetched source | Keyword rules; shown as "auto-detected · unreviewed" |
 | Dates kept | event date · source published · last checked (the record's `accessed` date) | feed publish date · first seen |
 
@@ -20,8 +20,9 @@
 - **On demand:** open calls before their deadlines. A call whose deadline is more than a day past is shown as closed,
   even if an override says otherwise.
 
-The cron runs **hourly** and checks at most 6 due sources per run. That keeps every invocation inside Cloudflare's
-free-tier CPU and subrequest limits. A source that fails is retried with exponential backoff (×2 per failure, capped
+The cron runs **every 20 minutes** and checks at most 6 due sources per run: up to 432 checks a day, for about 230 daily
+feeds and 620 monthly homepages. (It ran hourly, 144 checks a day, until there were more daily feeds than that.) The small
+batch keeps every invocation inside Cloudflare's free-tier CPU and subrequest limits. A source that fails is retried with exponential backoff (×2 per failure, capped
 at ×16). Conditional requests (`ETag` / `If-Modified-Since`) avoid re-downloading unchanged feeds.
 
 Each check has one 12-second deadline covering the request and the body, and reads at most 400 KB of a feed. A source
@@ -42,7 +43,7 @@ This is not real-time completeness. A feed only shows what an organisation choos
 ## What counts as a "meaningful change"
 
 Feed items are classified by keyword rules in `src/lib/feeds.js`:
-`open_call`, `funding`, `legal`, `campaign_outcome`, `report`, `launch` → surfaced on the Changes view.
+`open_call`, `funding`, `legal`, `campaign_outcome`, `report`, `launch` → surfaced in News.
 `people` (hiring, appointments) and unclassified posts → stored, not surfaced.
 Items also get species tags and mentions of other mapped entities (via the alias table: names as written, matched
 whole; a one-word name such as "Hive" only counts when written with its capital).
@@ -73,7 +74,7 @@ link only) are classified from their text, but the text is never stored or shown
 All admin endpoints need `Authorization: Bearer $ADMIN_TOKEN` (set with `wrangler secret put ADMIN_TOKEN`).
 
 The public corrections form accepts JSON only, at most 16 KB, at most 5 corrections a day from one address (an IPv6
-/64 counts as one; only an HMAC of it is stored, and the hourly cron deletes it after two days), and at most 30 an
+/64 counts as one; only an HMAC of it is stored, and the cron deletes it after two days), and at most 30 an
 hour and 200 a day across everyone (`src/index.js`). Rejected and deleted corrections do not count. The caps are
 checked in the statement that stores the correction, so parallel requests cannot get past them.
 

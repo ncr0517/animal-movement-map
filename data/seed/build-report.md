@@ -1,21 +1,21 @@
-# Seed build report (2026-11-20T15:36:38.497Z)
+# Seed build report (2026-12-31T00:08:26.902Z)
 
-- Entities: 354 (0 stubs)
-- Events: 125
-- Sources: 475 (130 feeds, 3 headline-only)
+- Entities: 683 (0 stubs)
+- Events: 249
+- Sources: 890 (233 feeds, 3 headline-only)
 
 ## Entities by primary category
-- advocacy-campaigns: 140
-- movement-infrastructure: 16
-- welfare-science: 56
-- welfare-technology: 10
-- policy-law: 40
-- incubation-careers: 5
-- funding: 43
-- direct-action: 15
-- alt-protein: 11
-- community-media: 6
-- sanctuary-rescue: 12
+- advocacy-campaigns: 306
+- movement-infrastructure: 27
+- welfare-science: 69
+- welfare-technology: 15
+- policy-law: 92
+- incubation-careers: 6
+- funding: 70
+- direct-action: 16
+- community-media: 15
+- alt-protein: 19
+- sanctuary-rescue: 48
 
 ## Events by type
 - legal_development: 16
@@ -24,8 +24,8 @@
 - announcement: 17
 - campaign_outcome: 3
 - plan_announced: 3
-- grant_awarded: 45
-- open_call: 23
+- grant_awarded: 150
+- open_call: 42
 
 ## Reconciled (merged) records
 - humane-slaughter-association (funding) → humane-slaughter-association (aquatic)

@@ -12,32 +12,32 @@ including direct-action and abolitionist groups so we can see how including them
 
 ## Views
 
-- **Map**: entries grouped by main focus, each appearing once (its profile lists other areas). Marker shape shows
-  the kind of entry (organisation, programme, funder, resource, network, leaderless banner). On a phone the sections
-  start collapsed, as an overview.
-- **Coverage**: a grid of animals against regions (or methods) with a count in every cell. Select a cell to see who is
-  in it, and who else works on that animal globally. Empty cells show where the sample is thin.
-- **Directory**: one sortable list (cards on a phone).
-- **Changes**: checked records (grants, calls, reports, legal developments) grouped by month, and on a separate tab the
-  unchecked posts picked from public RSS feeds, grouped by week.
-- **Profiles**: what the entry does, where and how; its grants and other records; recent posts. Sources, checks and
-  the corrections form sit in collapsed sections.
+- **Groups** (the front page): one block for each of the 11 areas of work, larger where more groups work. Each group is
+  in one area. Above the blocks: search, and "Find someone to work with", which asks for an animal, a place and a kind of
+  work.
+- **Group list** (`#groups`): what a search, an area or the finder leads to. Groups that work in the chosen place come
+  first; groups that work worldwide are left out until "Add N that work worldwide" is pressed, so a global group is never
+  passed off as a local one.
+- **World map**: countries shaded by how many groups work there; small countries are dots. Select a country to list its
+  groups, zoom to a region, or show one animal.
+- **News**: checked records (grants, laws, reports, campaign results), open funding calls with the soonest deadline first,
+  and, separately, unchecked posts from groups' own feeds.
+- **Profile**: opens over any view. What the group does, where and how; its grants and other records; recent posts;
+  sources; a form to report a mistake. Previous and next move through the list it was opened from.
+- **About**: what the map is, how it is checked, and the switch that hides direct-action groups.
 
 Search reads names, aliases and summaries, and also every tag: animals, regions, countries, methods, focus and type
-("shrimp southeast asia", "funder india"). A word nothing contains falls back to close spellings. Filters: animals,
-region, method, type, a whole-movement / fish-and-aquatic switch, and show/hide direct-action groups.
+("shrimp southeast asia", "funder india"). A word nothing contains falls back to close spellings.
 
-A region filter never passes a global group off as a local one: entries tagged with the region come first, and the
-ones that match only because they work globally or region-wide are labelled and can be hidden.
-
-Filters, search, the selected grid cell and the open view are kept in the link, so any view can be shared:
-`/?animals=crustaceans&region=southeast-asia#map`, `/?cell=crustaceans.southeast-asia#coverage`.
+Every choice is kept in the link, so any view can be shared: `/?animals=crustaceans&region=southeast-asia#groups`,
+`/?country=KE#world`, `/?show=calls#news`. Links from the earlier design (`#map`, `#directory`, `#coverage`, `#changes`,
+`#p-<id>`) still open the matching view.
 
 ## Architecture
 
 ```
 Cloudflare Worker (src/index.js)
- ├─ static pages: public/ (index.html, app.js, styles.css, snapshot.json fallback),
+ ├─ static pages: public/ (index.html, app.js, styles.css, world.json, snapshot.json fallback),
  │   bundled into src/generated/static.js at build time and served by the Worker
  ├─ GET  /api/snapshot           entities + events + recent feed items + refresher status (cached 5 min)
  │                               (Movement Match reads this hourly: keep its entity fields compatible)
@@ -45,7 +45,7 @@ Cloudflare Worker (src/index.js)
  ├─ POST /api/corrections        public corrections queue (JSON, ≤16 KB, capped per address, per hour and per day)
  ├─ /api/admin/*                 review corrections (paged, bulk), inspect sources/items, mark items reviewed,
  │                               run refresh (Bearer ADMIN_TOKEN)
- └─ cron "23 * * * *"            src/refresh.js: checks ≤6 due sources per run (daily feeds, monthly homepages)
+ └─ cron "3,23,43 * * * *"       src/refresh.js: checks ≤6 due sources per run (daily feeds, monthly homepages)
 D1 database (db/schema.sql)
  entities · aliases · events · event_entities · sources · feed_items · corrections · refresh_runs
 ```
@@ -98,7 +98,7 @@ call authenticated with the account API token. This works from environments that
 
 Wrangler needs `CLOUDFLARE_API_TOKEN` with Workers Scripts: Edit, D1: Edit and Account Settings: Read.
 
-After a reseed, run a first refresh pass instead of waiting for the hourly batches:
+After a reseed, run a first refresh pass instead of waiting for the scheduled batches:
 
 ```bash
 curl -X POST -H "authorization: Bearer $ADMIN_TOKEN" -H 'content-type: application/json' \

@@ -3,15 +3,219 @@
   "events": {
     "call-ambitious-impact-incubation-feb-2027-factory-farming": {
       "call_state": "closed",
-      "_why": "Animal-focused cohort applications closed; next listed cohort is not animal-focused (per research notes 2026-11-05)."
+      "_why": "Animal-focused cohort applications closed; next listed cohort is not animal-focused (per research notes 2026-11-05). Then: https://www.ambitiousimpact.com/start-a-charity : applications closed; next cohort August 2027, applications open February 2027.",
+      "status": "confirmed",
+      "source_url": "https://www.ambitiousimpact.com/start-a-charity",
+      "notes": "Closed. Applications for the August 2027 cohort open in February 2027.",
+      "last_checked": "2026-12-30"
     },
     "call-horizon-europe-cl6-2027-02-farm2fork-06": {
       "call_state": "forthcoming",
-      "_why": "EU Funding & Tenders lists the topic as 'forthcoming'; the deadline is not an open window."
+      "_why": "EU Funding & Tenders lists the topic as 'forthcoming'; the deadline is not an open window. Then: https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-cl6-2027-02-farm2fork-06.json : EU Funding & Tenders Portal topic data: forthcoming, opens 20 Apr 2027, deadline 23 Sep 2027.",
+      "status": "confirmed",
+      "notes": "Opens on 20 April 2027.",
+      "last_checked": "2026-12-30"
     },
     "call-blueperch-expressions-of-interest-primary": {
       "call_state": "forthcoming",
       "_why": "Hive round-up describes timing as mid-2027. (Moved from call-blueperch-expressions-of-interest when the primary-source record replaced it, 2026-11-20.)"
+    },
+    "cg-shrimp-welfare-project-general-support-2023": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 2,000,000) and month (2023-11); no figure needed changing."
+    },
+    "cg-aquatic-life-institute-general-support-2023": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 550,000) and month (2023-12); no figure needed changing."
+    },
+    "cg-fish-welfare-initiative-india-2025": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 650,000) and month (2025-02); no figure needed changing."
+    },
+    "cg-one-health-and-development-initiative-fish-welfare-africa-2025": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 299,000) and month (2025-04); no figure needed changing."
+    },
+    "cg-university-of-stirling-fish-welfare-research-2025": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 2,700,795) and month (2025-06); no figure needed changing."
+    },
+    "cg-compassion-in-world-farming-farmed-fish-welfare-2024": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file. The amount is in GBP, about USD 1,504,198 when converted. The funder describes two grants with this combined total.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (GBP 1,195,001) and month (2024-04); no figure needed changing."
+    },
+    "cg-eurogroup-for-animals-fish-welfare-2024": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file. The amount is in EUR, about USD 1,736,622 when converted. The funder describes two grants with this combined total. The funder's title says 2024, but the award date is October 2023.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (EUR 1,632,496) and month (2023-10); no figure needed changing."
+    },
+    "cg-fai-farms-aquaculture-welfare-reforms-2023": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 1,919,600) and month (2023-08); no figure needed changing."
+    },
+    "cg-crustacean-compassion-general-support-2023": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file. The amount is in GBP, about USD 863,595 when converted.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (GBP 700,000) and month (2023-01); no figure needed changing."
+    },
+    "cg-centre-for-aquaculture-progress-farmed-fish-welfare-2024": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 150,000) and month (2024-07); no figure needed changing."
+    },
+    "cg-wageningen-university-wild-caught-fish-welfare-2024": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file. The amount is in EUR, about USD 831,750 when converted.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (EUR 779,281) and month (2024-04); no figure needed changing."
+    },
+    "cg-aquaculture-stewardship-council-welfare-standards-2023": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 525,000) and month (2023-04); no figure needed changing."
+    },
+    "cg-hive-general-support-2025": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 250,000) and month (2025-01); no figure needed changing."
+    },
+    "cg-animal-charity-evaluators-general-support-2024": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 900,000) and month (2024-03); no figure needed changing."
+    },
+    "cg-ambitious-impact-farm-animal-welfare-incubator-2024": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file. The amount is in GBP, about USD 1,296,986 when converted. The funder says the amount was updated in July 2025.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (GBP 985,000) and month (2024-09); no figure needed changing."
+    },
+    "cg-humane-league-general-support-2025": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 10,000,000) and month (2025-01); no figure needed changing."
+    },
+    "cg-animal-advocacy-careers-general-support-2025": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "source_title": "Coefficient Giving Grants Archive (CSV)",
+      "last_checked": "2026-12-30",
+      "notes": "Checked against the funder's own grants archive file.",
+      "_why": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv lists this grant with the same recipient, amount (USD 1,500,000) and month (2025-02); no figure needed changing."
+    },
+    "call-coefficient-giving-alt-protein-rd-rfp-2026": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/funds/farm-animal-welfare/request-for-proposals-alternative-protein-rd/",
+      "deadline": "2026-09-15",
+      "call_state": "closed",
+      "summary": "Up to $30 million over two rounds for alternative protein research and development: grants of $100,000 to $1 million in the first and $1 million to $5 million in the second. Both rounds have closed.",
+      "notes": "Round 1 closed on 10 August 2026 and round 2 on 15 September 2026. Decisions were due by 30 November and 31 December 2026.",
+      "last_checked": "2026-12-30",
+      "_why": "https://coefficientgiving.org/funds/farm-animal-welfare/request-for-proposals-alternative-protein-rd/ : up to $30M over two rounds; round 1 to 10 Aug, round 2 to 15 Sep 2026; both closed."
+    },
+    "call-coefficient-giving-humane-fish-slaughter-rfp-2026": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/funds/farm-animal-welfare/request-for-proposals-humane-fish-slaughter-research-prototypes/",
+      "call_state": "closed",
+      "notes": "Closed on 1 July 2026. Full proposals were due by 30 September and decisions by 31 December 2026.",
+      "last_checked": "2026-12-30",
+      "_why": "https://coefficientgiving.org/funds/farm-animal-welfare/request-for-proposals-humane-fish-slaughter-research-prototypes/ : about $7M; applications to 1 Jul 2026; decisions by 31 Dec 2026."
+    },
+    "call-coefficient-giving-incubators-rfp-2026": {
+      "status": "confirmed",
+      "source_url": "https://coefficientgiving.org/funds/effective-giving-and-careers/request-for-proposals-incubation/",
+      "call_state": "closed",
+      "last_checked": "2026-12-30",
+      "_why": "https://coefficientgiving.org/funds/effective-giving-and-careers/request-for-proposals-incubation/ : stage 1 closed 18 Dec 2026; existing and new incubators; farm animal welfare is one priority area."
+    },
+    "call-ace-movement-grants-round-12": {
+      "status": "confirmed",
+      "call_state": "closed",
+      "last_checked": "2026-12-30",
+      "_why": "https://animalcharityevaluators.org/movement-grants/apply-for-funding/ : The funder's own page gives the round's closing date as 18 Oct 2026."
+    },
+    "call-strategic-animal-funding-circle-2026-h2": {
+      "status": "confirmed",
+      "source_url": "https://www.animalfundingcircle.com/",
+      "call_state": "closed",
+      "notes": "Opened on 8 October and closed on 1 November 2026. The circle is now housed at Senterra Funders and prefers requests below $200,000.",
+      "last_checked": "2026-12-30",
+      "_why": "https://www.animalfundingcircle.com/ and its linked request for proposals: opened 8 Oct, closed 1 Nov 2026; now housed at Senterra."
+    },
+    "call-tiny-beam-fund-fellowship-awards-2026": {
+      "status": "confirmed",
+      "call_state": "closed",
+      "notes": "The window ran from 24 March to 22 April 2026. The next is expected around late March 2027.",
+      "last_checked": "2026-12-30",
+      "_why": "https://tinybeamfund.org/Fellowship-Awards : The funder's own page gives the window as 24 Mar to 22 Apr 2026 and the next one as around late March 2027."
+    },
+    "ea-awf-cage-free-scale-rfp-2026": {
+      "status": "confirmed",
+      "source_url": "https://forum.effectivealtruism.org/posts/x4sn7JHdkwvAPmuDr/ea-animal-welfare-fund-request-for-proposals-for-cage-free",
+      "notes": "15 October 2026 was the priority deadline. The funder says later applications are still reviewed on a rolling basis.",
+      "last_checked": "2026-12-30",
+      "_why": "https://forum.effectivealtruism.org/posts/x4sn7JHdkwvAPmuDr/ea-animal-welfare-fund-request-for-proposals-for-cage-free : priority deadline 15 Oct 2026; later applications still reviewed on a rolling basis; $15M+ available, grants $100k to $5M+."
+    },
+    "call-animal-legal-defense-fund-small-research-grants-2026": {
+      "status": "confirmed",
+      "source_url": "https://animaladvocacycareers.org/job/animal-advocacy-research-grant-program",
+      "call_state": "closed",
+      "notes": "Closed on 15 December 2026. Grants of up to $5,000 for projects from 1 February to 15 June 2027. Read from the listing at Animal Advocacy Careers.",
+      "last_checked": "2026-12-30",
+      "_why": "https://animaladvocacycareers.org/job/animal-advocacy-research-grant-program : Animal Advocacy Research Grant Program, up to $5,000, closed 15 Dec 2026 (a listing on a third-party job board)."
     }
   },
   "entities": {
@@ -94,6 +298,430 @@
     "gaia-belgium": {
       "summary": "Belgian animal rights organisation based in Brussels, active since 1992 and funded without public subsidies. Campaigns on slaughter without stunning, piglet castration, fur, animals in captivity and regional animal welfare legislation. It has also challenged an environmental permit for a sturgeon farm.",
       "_why": "The pasted research pass (movement-z-external-entities.json, 2026-11-19) describes the same organisation and adds its aquatic work. That sentence is appended to the existing summary."
+    },
+    "animal-welfare-observatory": {
+      "aliases": [
+        "Observatorio de Bienestar Animal",
+        "OBA",
+        "AWO",
+        "Equalia",
+        "Equalia ONG"
+      ],
+      "summary": "Spanish advocacy organisation, called Equalia until October 2023, working on the welfare of farmed chickens and fishes. Its aquatic work covers fish welfare in aquaculture, including Spain's first general welfare guidelines for farmed fish (2022, with Compassion in World Farming and the industry association APROMAR), and campaigns on imported farmed whiteleg shrimp.",
+      "interventions": [
+        "corporate-campaigns",
+        "legislation-policy",
+        "investigations",
+        "public-awareness",
+        "producer-engagement",
+        "farm-practices"
+      ],
+      "sources": [
+        {
+          "url": "https://animalwelfareobservatory.org/nuestro-trabajo/bienestar-langostinos/",
+          "title": "Shrimp welfare — Animal Welfare Observatory",
+          "accessed": "2026-11-05",
+          "published": null
+        },
+        {
+          "url": "https://animalwelfareobservatory.org/actualidad/blog-oba/cambiamos-de-nombre.html",
+          "title": "We changed our name to be more effective",
+          "accessed": "2026-12-30",
+          "published": "2023-10-23"
+        },
+        {
+          "url": "https://eurogroupforanimals.org/news/first-fish-welfare-guidelines-set-course-spanish-aquaculture",
+          "title": "First fish welfare guidelines set course for Spanish aquaculture",
+          "accessed": "2026-11-19",
+          "published": "2022-10-28"
+        },
+        {
+          "url": "https://animalcharityevaluators.org/",
+          "title": "Animal Charity Evaluators — home (recommended charities list)",
+          "accessed": "2026-11-05",
+          "published": null
+        }
+      ],
+      "notes": "Formerly a separate entry called Equalia; its own post of 23 October 2023 says the name changed. ACE lists it among recommended charities. No RSS feed found.",
+      "_why": "Equalia renamed itself Animal Welfare Observatory (its own post, read 2026-12-30), so the two records are one organisation."
+    },
+    "aquatic-animal-law-initiative": {
+      "name": "Aquatic Animal Law Project",
+      "aliases": [
+        "Aquatic Animal Law Initiative",
+        "AALI"
+      ],
+      "kind": "programme",
+      "parent_id": "animal-legal-education-initiative",
+      "status": "active",
+      "website": "https://law.gwu.edu/aquatic-animal-law-project",
+      "summary": "Project at the George Washington University Law School on the law affecting all aquatic animals, from housing and slaughter to transport and exhibition. It began in 2016 as the Aquatic Animal Law Initiative at Lewis & Clark Law School and moved in 2022. World Aquatic Animal Day (3 April) was created as part of its work.",
+      "sources": [
+        {
+          "url": "https://law.gwu.edu/aquatic-animal-law-project",
+          "title": "Aquatic Animal Law Project — GW Law",
+          "accessed": "2026-12-30",
+          "published": null
+        },
+        {
+          "url": "https://law.lclark.edu/centers/animal_law_studies/animal_law_clinics/aali/",
+          "title": "Aquatic Animal Law Initiative — Lewis & Clark Law School",
+          "accessed": "2026-11-05",
+          "published": null
+        }
+      ],
+      "notes": "The id keeps the earlier name so that links to this entry still work.",
+      "_why": "The GW Law page (read 2026-12-30) says the initiative moved from Lewis & Clark to GW in 2022 under this name."
+    },
+    "animals-australia": {
+      "aliases": [
+        "Animals International"
+      ],
+      "_why": "animalsinternational.org calls itself the global arm of Animals Australia (read 2026-12-30). Then: https://animalsaustralia.org/contact-us/ gives a head office in North Melbourne; its own submission https://assets.pc.gov.au/__data/assets/pdf_file/0012/359778/sub183-philanthropy.pdf gives 1980.",
+      "status": "active",
+      "founded": "1980",
+      "hq": "Australia",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Animals_Australia",
+          "title": "Animals Australia - Wikipedia",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://animalsaustralia.org/contact-us/",
+          "title": "Contact us - Animals Australia",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://assets.pc.gov.au/__data/assets/pdf_file/0012/359778/sub183-philanthropy.pdf",
+          "title": "Animals Australia submission to the Productivity Commission",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30"
+    },
+    "for-fishes": {
+      "status": "active",
+      "notes": "Listed as active because it gave written testimony to the Kauai County Council in November 2026 on aquarium collection.",
+      "sources": [
+        {
+          "url": "https://forthefishes.org/",
+          "title": "Home - For The Fishes",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://www.kauai.gov/files/assets/public/v/1/county-council/documents/council-meetings/additional-agenda-packet-distributed-11-10-2026-2.pdf",
+          "title": "Kauai County Council additional agenda packet, November 2026",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://www.kauai.gov/files/assets/public/v/1/county-council/documents/council-meetings/additional-agenda-packet-distributed-11-10-2026-2.pdf contains written testimony from For the Fishes dated November 2026."
+    },
+    "aquatic-animal-funding-circle": {
+      "status": "inactive",
+      "summary": "Donor circle hosted by Senterra Funders that pooled advice and grants for farmed aquatic animals. It ran for six months in 2025 and directed more than $1.5 million to nine organisations.",
+      "notes": "Listed as inactive because its page describes it in the past tense and no cycle after 2025 was found. Another Senterra page gives ten organisations instead of nine.",
+      "sources": [
+        {
+          "url": "https://www.senterrafunders.org/articles/the-aquatic-animal-funding-circle-tmphf",
+          "title": "Aquatic Animal Funding Circle — Senterra Funders",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://forum-bots.effectivealtruism.org/posts/dBwoeth8y9dQjTeSw/aquatic-animal-funding-recommendations",
+          "title": "Aquatic Animal Funding Recommendations — EA Forum",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://www.senterrafunders.org/articles/thecowintheroom-c2pbc-ba6tf",
+          "title": "Senterra Funders memo, 14 August 2025",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://www.senterrafunders.org/articles/thecowintheroom-c2pbc-ba6tf (14 Aug 2025): ran for six months in 2025, over $1.5M to nine organisations; no later cycle found."
+    },
+    "brooks-institute": {
+      "status": "active",
+      "website": "https://thebrooksinstitute.org/",
+      "hq": "United States",
+      "founded": "2017",
+      "summary": "Animal law think-and-do tank in the United States. It holds an annual congress, publishes the Animal Law Digest and supports fellowships and academic work on animal law and policy.",
+      "sources": [
+        {
+          "url": "https://animal.law.harvard.edu/history/",
+          "title": "History - Animal Law & Policy Program, Harvard Law School",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://law.lclark.edu/live/news/50891-announcing-the-brooks-institute-for-animal-rights",
+          "title": "Announcing the Brooks Institute for Animal Rights Law & Policy LLM Fellowship",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://thebrooksinstitute.org/about",
+          "title": "About - The Brooks Institute",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://thebrooksinstitute.org/about : founded November 2017, Wheaton, Illinois; animal law think-and-do tank."
+    },
+    "tanzania-animal-welfare-society": {
+      "status": "active",
+      "notes": "Listed as active because a partner reports joint rabies vaccination work with it in Kongwa District in June and July 2026.",
+      "sources": [
+        {
+          "url": "https://taweso.org/about/",
+          "title": "About - Tanzania Animal Welfare Society (TAWESO)",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://taweso.org/projects/",
+          "title": "Projects - Tanzania Animal Welfare Society (TAWESO)",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://animalguardians.org/programs/tanzania",
+          "title": "Tanzania - Animal Guardians",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://animalguardians.org/programs/tanzania reports its work with TAWESO on a rabies outbreak in June and July 2026."
+    },
+    "africa-platform-for-animal-welfare": {
+      "founded": "2017",
+      "sources": [
+        {
+          "url": "https://www.au-ibar.org/platforms/africa-platform-for-animal-welfare",
+          "title": "Africa Platform for Animal Welfare | AU-IBAR",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://www.au-ibar.org/",
+          "title": "AU-IBAR (homepage)",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://www.au-ibar.org/news/latest-news/5th-apaw-coordination-committee-meeting-advancing-animal-welfare-through",
+          "title": "5th APAW Coordination Committee Meeting - AU-IBAR",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://www.au-ibar.org/news/latest-news/5th-apaw-coordination-committee-meeting-advancing-animal-welfare-through : launched July 2017; fifth coordination committee meeting. No date seen on the text read, so status is left as it is."
+    },
+    "association-for-cephalopod-research-cephres-ets": {
+      "founded": "2011",
+      "hq": "Italy",
+      "last_checked": "2026-12-30",
+      "_why": "https://www.cephalopodresearch.org/ : 'Founded in the 2011', registered non-profit; https://www.cephalopodresearch.org/contact/ gives Naples, Italy. No dated recent item seen, so status is left as it is.",
+      "sources": [
+        {
+          "url": "https://www.cephalopodresearch.org/training-initiatives/",
+          "title": "Training Initiatives – cephalopodresearch.org",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://felasa.eu/working-groups/guidelines/id/19/t/guidelines-for-the-care-and-welfare-of-cephalopods-in-research",
+          "title": "Guidelines for the care and welfare of Cephalopods in research - Guidelines",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://www.cephsinaction.org/about-cephsinaction/organisation/",
+          "title": "Organisation - Cost Action FA1301",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://www.cephalopodresearch.org/",
+          "title": "Association for Cephalopod Research 'CephRes' ETS",
+          "accessed": "2026-12-30"
+        }
+      ]
+    },
+    "awash": {
+      "website": "https://www.awash-charity.org/",
+      "hq": "Ghana",
+      "sources": [
+        {
+          "url": "https://forum-bots.effectivealtruism.org/posts/Ng2xJfeRLJtAZoK5Y/awash-intervention-selection-improving-farmed-fish-welfare",
+          "title": "AWASH: Intervention Selection - Improving farmed fish welfare in Ghana — EA Forum",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://forum-bots.effectivealtruism.org/posts/NJpxXEvkwhG93qcwE/awash-ghana-scoping-report",
+          "title": "AWASH: Ghana scoping report — EA Forum",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://animalcharityevaluators.org/blog/announcing-round-11-movement-grants/",
+          "title": "Announcing our latest Movement Grants - Animal Charity Evaluators",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://forum.effectivealtruism.org/posts/b8qWxjhfHec7eJNnq/awash-has-officially-launched",
+          "title": "AWASH has officially launched - EA Forum",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://forum.effectivealtruism.org/posts/b8qWxjhfHec7eJNnq/awash-has-officially-launched : AWASH moved from the UK to Ghana and began operations."
+    },
+    "compassion-in-world-farming": {
+      "status": "active",
+      "founded": "1967",
+      "hq": "United Kingdom",
+      "summary": "International farm animal welfare charity founded in 1967. It campaigns to end cages, for honest labelling and against high-CO2 stunning of pigs. Aquatic work includes EU policy advocacy on farmed fish welfare and opposition to octopus farming and new tuna farms, some of it with Eurogroup for Animals.",
+      "sources": [
+        {
+          "url": "https://www.eurogroupforanimals.org/library/exposing-environmental-risks-octopus-farming",
+          "title": "Exposing the environmental risks of octopus farming (Eurogroup for Animals / CIWF case study)",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://www.eurogroupforanimals.org/news/eu-vision-2040-step-towards-protection-aquatic-animals",
+          "title": "EU Vision 2040: a step towards protection for aquatic animals",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Compassion_in_World_Farming",
+          "title": "Compassion in World Farming - Wikipedia",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://www.ciwf.org.uk/about-us/",
+          "title": "About us - Compassion in World Farming",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.ciwf.org.uk/our-campaigns/",
+          "title": "Our campaigns - Compassion in World Farming",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.ciwf.org.uk/farm-animals/fish/",
+          "title": "Fish - Compassion in World Farming",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://www.ciwf.org.uk/about-us/ (founded 1967), https://www.ciwf.org.uk/our-campaigns/ and its fish page."
+    },
+    "humane-slaughter-association": {
+      "status": "active",
+      "founded": "1911",
+      "hq": "United Kingdom",
+      "website": "https://www.hsa.org.uk/",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Humane_Slaughter_Association",
+          "title": "Humane Slaughter Association - Wikipedia",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://scienceforanimalwelfare.org/award/large-research-grants/",
+          "title": "Large Research Grants - Science for Animal Welfare",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://www.hsa.org.uk/about/about",
+          "title": "About - Humane Slaughter Association",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://www.hsa.org.uk/about/about : independent charity founded 1911; contact page gives Wheathampstead, UK."
+    },
+    "coefficient-giving": {
+      "status": "active",
+      "website": "https://coefficientgiving.org",
+      "hq": "United States",
+      "sources": [
+        {
+          "url": "https://asc-aqua.org/news/shrimp-welfare-project/",
+          "title": "ASC launches project to bridge science-to-practice gap in shrimp welfare",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://friendofthesea.org/marine-conservation-projects-and-awareness/fish-welfare/",
+          "title": "Fish Welfare Project — Friend of the Sea",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://friendofthesea.org/fos-and-fair-fish-awarded-open-philantropy-project-grant-to-boost-fish-welfare/",
+          "title": "FoS and fair-fish awarded Open Philanthropy Project grant to boost Fish Welfare",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://www.vox.com/future-perfect/469038/open-philanthropy-coefficient-giving-name-change",
+          "title": "One of the world's most influential philanthropies is changing its name (Vox)",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Coefficient_Giving",
+          "title": "Coefficient Giving - Wikipedia",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://coefficientgiving.org/about-us/",
+          "title": "About us - Coefficient Giving",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://coefficientgiving.org/funds/farm-animal-welfare/",
+          "title": "Farm Animal Welfare - Coefficient Giving",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://coefficientgiving.org/about-us/ : philanthropic funder and adviser, over $8 billion directed since 2014; mailing address in San Francisco."
+    },
+    "essere-animali": {
+      "status": "active",
+      "founded": "2011",
+      "hq": "Italy",
+      "sources": [
+        {
+          "url": "https://www.eurogroupforanimals.org/news/new-report-reveals-minimal-cost-fish-welfare",
+          "title": "New report reveals the minimal cost of fish welfare — Eurogroup for Animals",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://www.essereanimali.org/",
+          "title": "Essere Animali - Organizzazione per i Diritti Animali",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://www.essereanimali.org/chi-siamo/",
+          "title": "Chi siamo - Essere Animali",
+          "accessed": "2026-11-05"
+        },
+        {
+          "url": "https://www.essereanimali.org/2021/10/dieci-anni-essere-animali/",
+          "title": "Dieci anni di Essere Animali",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.essereanimali.org/ancheipesci/",
+          "title": "Anche i Pesci - Essere Animali",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "https://www.essereanimali.org/2021/10/dieci-anni-essere-animali/ : founded autumn 2011; site footer gives Milan."
+    },
+    "vegan-society": {
+      "feeds": [
+        {
+          "url": "https://www.vegansociety.com/rss.xml",
+          "type": "rss",
+          "verified": true
+        }
+      ],
+      "last_checked": "2026-12-30",
+      "_why": "curl of https://www.vegansociety.com/rss.xml returned XML with 10 items; the map has no feed for it."
     }
   }
 }

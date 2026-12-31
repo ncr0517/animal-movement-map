@@ -11,9 +11,9 @@
       "database_id": "500ab7c8-b20a-4bec-bd0f-bdc49a3beac0"
     }
   ],
-  // Hourly: each run checks a small batch of sources that are due under their
+  // Every 20 minutes (432 checks a day; about 230 feeds are due daily): each run checks a small batch of sources that are due under their
   // own cadence (daily feeds, monthly homepage checks), with backoff on failures.
-  "triggers": { "crons": ["23 * * * *"] },
+  "triggers": { "crons": ["3,23,43 * * * *"] },
   "observability": { "enabled": true },
   "workers_dev": true,
   "preview_urls": false,

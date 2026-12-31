@@ -1,9 +1,43 @@
 # Handoff: Animal Movement Map
 
-Start here. Written for the owner and the next agent. Last updated 20 November 2026, after the interface
-rebuild and the deep search for missing organisations.
+Start here. Written for the owner and the next agent. Last updated 30 December 2026, after the redesign and the
+second search for missing organisations.
+
+## Update: 30 December 2026 (redesign and second search)
+
+**Interface.** The owner asked for a more refined, easier page, was shown three mock-ups, and chose two of them: B, a real
+world map, and C, a front page with one block per area of work. Both are now one app, in C's style. The views are in
+`README.md`. What changed from November:
+
+- The first screen has no filters, only search, the 11 areas and three plain questions (animal, place, kind of work).
+- A group that works worldwide no longer fills up the results for a place. It is added on request.
+- Funding calls live in News, soonest deadline first. A call that opens later is shown as not open yet, and turns open on
+  its date by itself (`src/lib/calls.js`, and the same rule in `public/app.js`).
+- The Coverage grid, the sortable Directory table and the marker shapes are gone. Old links open the nearest new view.
+- The page is light only, and its count of groups leaves out programmes and reports.
+
+**World map.** `public/world.json` holds country outlines (Natural Earth, public domain) drawn by `scripts/build-world.mjs`,
+which needs a few packages that are not in `package.json`; its first lines say which. Run it again only if a group works in
+a country that is not drawn yet: `test/page.test.js` fails when that happens.
+
+**Data.** The first passes could not open many sites. This one read them through Keenable, a search and page-reading service
+that needs no key. New files in `data/research/`: `movement-z-keenable-a` (Asia, Middle East, Americas, Oceania), `-b`
+(Europe), `-c` (Africa), `aquatic-z-keenable` and `funding-z-keenable`. The map went from 354 entries to 683, in 111
+countries. `scripts/check-research.mjs <file>` checks a research file before it is built. What is still missing is in
+`docs/known-gaps.md`.
+
+- 105 grants and 19 funding calls were added. 64 of the grants, and all 17 Coefficient Giving grants that were known only
+  from a mirror, were checked against the funder's own archive file; every amount and month matched. Another 38, from May
+  2025 on, come from Manifund Trace, a third-party tracker, and show as "reported", not confirmed.
+- Equalia and Animal Welfare Observatory were two entries for one organisation, renamed in 2023. They are now one.
+- More names that are also everyday phrases ("One Voice", "Surge", "Off the Table") are in `GENERIC_MENTIONS`.
+
+**Refresher.** It now runs every 20 minutes instead of hourly: with about 230 daily feeds, 6 checks an hour were too few. A
+reseed keeps each source's check history, so it no longer starts all the checks again.
 
 ## Update: 19-20 November 2026 (interface rebuild and deep search)
+
+The page described here was replaced in December; the data notes still hold.
 
 **Interface.** A red-team of the page found seven problems; all are fixed and live. Search reads every tag and
 tolerates typos; a region filter labels entries that match only because they work globally; a new Coverage view shows
@@ -59,7 +93,7 @@ other aquatic animals, and more lightly at the rest of the movement.
 - Live site: https://animal-movement-map.ncr0517.workers.dev
 - Code: https://github.com/ncr0517/animal-movement-map (public)
 - Runs as one Cloudflare Worker (plain JavaScript) with a D1 database.
-- An hourly cron (`23 * * * *`) checks up to 6 feeds or homepages per run.
+- A cron (`3,23,43 * * * *`, every 20 minutes) checks up to 6 feeds or homepages per run.
 
 ## Who depends on it
 
@@ -112,18 +146,18 @@ Deploy first. `db:remote` empties the directory tables and then refills them. Wh
 answers 503 and caches nothing, so visitors see the built-in copy. The 6 November Worker would answer with an empty
 directory and cache it for 5 minutes. The new Worker works on the old database, so deploying first loses nothing.
 
-Then start a first refresh instead of waiting for the hourly runs:
+Then start a first refresh instead of waiting for the scheduled runs:
 
 ```bash
 curl -X POST -H "authorization: Bearer $ADMIN_TOKEN" -H 'content-type: application/json' \
   -d '{"batch":10}' https://animal-movement-map.ncr0517.workers.dev/api/admin/refresh
 ```
 
-A reseed (`db:remote`) keeps corrections, feed posts and the refresh log. While it runs, the site shows its built-in
+A reseed (`db:remote`) keeps corrections, feed posts, the refresh log and each source's check history. While it runs, the site shows its built-in
 copy of the data for a minute.
 
 Agents: follow the owner's deployment authorization. Never create or change credentials. If the admin token is
-unavailable, do not expose or request it: report the omitted POST and verify the next hourly refresh instead.
+unavailable, do not expose or request it: report the omitted POST and verify the next scheduled refresh instead.
 
 ## What the audit fixed
 
@@ -282,7 +316,7 @@ New from this audit:
 ## Where things are
 
 - `src/index.js`: the Worker (pages, `/api/*`, cron entry).
-- `src/refresh.js`: the hourly refresher.
+- `src/refresh.js`: the refresher.
 - `src/lib/`: feed parsing and mention matching, capped body reading, call states, refresher health, and the address
   prefix the corrections form counts.
 - `scripts/build-seed.mjs` and `scripts/lib/seed.mjs`: the data build. `scripts/build-static.mjs` bundles `public/`.
@@ -291,7 +325,8 @@ New from this audit:
   and headline-only feeds.
 - `data/curated/overrides.json`: reviewed fixes, applied last.
 - `data/seed/build-report.md`: what the last build merged, created and warned about.
-- `public/`: the page (`app.js`, `styles.css`, built-in `snapshot.json`).
+- `public/`: the page (`app.js`, `styles.css`, the country outlines in `world.json`, built-in `snapshot.json`).
+- `scripts/check-research.mjs`: checks a research file before it is built. `scripts/build-world.mjs`: redraws `world.json`.
 - `test/`: feeds, build, refresher, Worker routes, Movement Match contract. `test/helpers/d1.js` stands in for D1.
 - `docs/update-workflow.md`: the maintainer routine and admin endpoints.
 - `docs/scope-v1.md`, `docs/source-inventory.md`, `docs/hive-access.md`: scope, sources and reuse terms, Hive.

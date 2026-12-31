@@ -206,7 +206,7 @@ const isoAgo = (now, ms) => new Date(now - ms).toISOString();
 const count = (from, where) => `(SELECT COUNT(*) FROM (SELECT 1 FROM ${from} WHERE ${where} LIMIT ?))`;
 
 // Who sent a correction, for the per-address cap: the address (an IPv6 address cut to its /64) as an HMAC keyed
-// with the admin token, so the stored value cannot be turned back into an address without it. The hourly cron
+// with the admin token, so the stored value cannot be turned back into an address without it. The cron
 // deletes rows once they are two days old (pruneSenders).
 async function clientKey(request, env) {
   const enc = new TextEncoder();
@@ -300,7 +300,7 @@ async function admitCorrection(db, values, client, now) {
   return storeCorrection(db, values, client, now);
 }
 
-// Senders are kept only as long as the per-address cap needs them. Run by the hourly cron, so rows go after two
+// Senders are kept only as long as the per-address cap needs them. Run by the cron, so rows go after two
 // days whether or not anyone writes in the meantime.
 async function pruneSenders(db, now) {
   await db.prepare('DELETE FROM correction_clients WHERE created_at < ?').bind(isoAgo(now, SENDER_KEEP_MS)).run()

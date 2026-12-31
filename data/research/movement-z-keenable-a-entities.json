@@ -1,0 +1,5821 @@
+[
+  {
+    "id": "accountability-lens-asia",
+    "name": "Accountability Lens Asia",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "asia"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Tracks whether companies operating in Asia keep their public animal-welfare and sustainability commitments, chiefly cage-free egg pledges, and publishes reports on their progress.",
+    "website": "https://accountabilitylens.org/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://accountabilitylens.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://accountabilitylens.org/about/",
+        "title": "Accountability Lens: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://accountabilitylens.org/",
+        "title": "Accountability Lens",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The Open Wing Alliance lists it under China; its own site does not give a head office."
+  },
+  {
+    "id": "alianza-alimentaria-y-accion-climatica",
+    "name": "Alianza Alimentaria y Acción Climática",
+    "aliases": [
+      "Alianza Alimentaria"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "MX"
+    ],
+    "interventions": [
+      "diet-change",
+      "corporate-campaigns",
+      "legislation-policy",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "Mexican civil association of sustainability and nutrition specialists that works with public bodies and companies to cut animal products in menus, and campaigns for cage-free eggs.",
+    "website": "https://alianzaalimentaria.org/",
+    "hq": "Mexico",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://alianzaalimentaria.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://alianzaalimentaria.org/",
+        "title": "Alianza Alimentaria",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://alianzaalimentaria.org/app/uploads/2023/08/Dossier_Alianza_Alimentaria_2023.pdf",
+        "title": "Dossier Alianza Alimentaria 2023",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "anhimalia",
+    "name": "Anhimalia",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "AR"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Argentine animal protection group working to reduce the suffering of animals in the food industry, including laying hens, through campaigns and work with companies.",
+    "website": "https://www.anhimalia.org/",
+    "hq": "Argentina",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.anhimalia.org/",
+        "title": "Anhimalia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Website was a holding page (new site being built) when checked."
+  },
+  {
+    "id": "animal-interseccional",
+    "name": "Animal Interseccional",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "AR"
+    ],
+    "interventions": [
+      "diet-change",
+      "corporate-campaigns",
+      "legislation-policy",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "Argentine organisation behind Agenda Verde, a programme for plant-based menus in public institutions and community gardens; also a member of the cage-free Open Wing Alliance.",
+    "website": "https://www.animalinterseccional.org/",
+    "hq": "Argentina",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.animalinterseccional.org/",
+        "title": "Animal Interseccional",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://prensaanimal.com/no-hay-agenda-verde-sin-cambiar-lo-que-hay-en-el-plato/",
+        "title": "Prensa Animal: No hay agenda verde sin cambiar lo que hay en el plato",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animals-dont-speak-human",
+    "name": "Animals Don't Speak Human",
+    "aliases": [
+      "ADSH",
+      "Hukum Satwa Indonesia"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "ID"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "litigation",
+      "research",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Indonesian animal law organisation that combines legal research, litigation, work on legislation and public education, from an anti-speciesist position.",
+    "website": "https://animalsdontspeakhuman.org/",
+    "hq": "Indonesia",
+    "founded": "2019",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://animalsdontspeakhuman.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://animalsdontspeakhuman.org/",
+        "title": "Animals Don't Speak Human",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "bharat-initiative-for-accountability",
+    "name": "Bharat Initiative for Accountability",
+    "aliases": [],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "IN"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Alliance of Indian animal protection organisations that seeks cage-free egg commitments from food companies, tracks whether they are met and publicises the ones that are not.",
+    "website": "https://accountabilitymatters.in/",
+    "hq": "India",
+    "founded": "2023",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://accountabilitymatters.in/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://accountabilitymatters.in/about-us/",
+        "title": "Bharat Initiative for Accountability: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/ngo-coalition-seeks-an-end-to-use-of-battery-cages-in-poultry-sector/article67458132.ece",
+        "title": "BusinessLine: NGO coalition seeks an end to use of battery cages in poultry sector",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year is the year of the launch article, which counts 11 member organisations."
+  },
+  {
+    "id": "central-asians-for-animals",
+    "name": "Central Asians for Animals",
+    "aliases": [
+      "CAFA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens"
+    ],
+    "regions": [
+      "asia"
+    ],
+    "countries": [
+      "KZ"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "diet-change",
+      "legislation-policy"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Kazakhstan-based public foundation that promotes farm animal welfare standards and more plant-based institutional food in Central Asia through dialogue with companies and the public.",
+    "website": "https://www.centralasiansforanimals.org/en",
+    "hq": "Kazakhstan",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.centralasiansforanimals.org/en",
+        "title": "Central Asians for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "farmed-animal-compliance-thailand",
+    "name": "Farmed Animal Compliance Thailand",
+    "aliases": [
+      "FACT Thailand"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "TH"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "data-tools"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Monitors cage-free egg pledges made by companies in Thailand and publishes a tracker of about 100 companies showing which have reported full implementation.",
+    "website": "https://facthailand.org/",
+    "hq": "Thailand",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://facthailand.org/",
+        "title": "Farmed Animal Compliance Thailand",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "food-uncovered",
+    "name": "Food Uncovered",
+    "aliases": [
+      "食物知情權"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "community-media"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education"
+    ],
+    "approach": "unclear",
+    "summary": "Volunteer-run nonprofit website from Hong Kong, in Chinese, that explains how food is produced, including conditions in the egg and other animal industries.",
+    "website": "https://fooduncovered.org/",
+    "hq": "Hong Kong",
+    "founded": null,
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://fooduncovered.org/about-us/",
+        "title": "Food Uncovered: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://fooduncovered.org/",
+        "title": "Food Uncovered",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Still listed as an Open Wing Alliance member, but the newest post in its feed is from February 2017."
+  },
+  {
+    "id": "indonesia-network-for-compassionate-animal-farming",
+    "name": "Indonesia Network for Compassionate Animal Farming",
+    "aliases": [
+      "INCAF"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "ID"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Indonesian group that tracks cage-free egg pledges made by companies in the country and campaigns for overdue pledges to be met.",
+    "website": "https://incaf.org/",
+    "hq": "Indonesia",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://incaf.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://incaf.org/",
+        "title": "INCAF",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "malayang-manok-ph",
+    "name": "Malayang Manok PH",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "PH"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Philippine campaign group that follows up on companies' cage-free egg commitments and asks them to report publicly on progress.",
+    "website": "https://malayangmanokph.org/",
+    "hq": "Philippines",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://malayangmanokph.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://malayangmanokph.org/",
+        "title": "Malayang Manok PH",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "malaysia-accountability-project",
+    "name": "MY Accountability Project",
+    "aliases": [
+      "Malaysia Accountability Project"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "MY"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Malaysian initiative that presses companies to be open about farmed animal practices in their supply chains and to carry out their cage-free egg commitments.",
+    "website": "https://myaccountabilitynow.org/",
+    "hq": "Malaysia",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://myaccountabilitynow.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://myaccountabilitynow.org/",
+        "title": "MY Accountability Project",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "proteccion-animal-ecuador",
+    "name": "Protección Animal Ecuador",
+    "aliases": [
+      "PAE"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "chickens"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "EC"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "education",
+      "legislation-policy",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Ecuadorian foundation that runs rescue, veterinary and adoption services and education, and since 2018 the cage-free hen campaign Gallinas Libres Ecuador.",
+    "website": "https://pae.ec/",
+    "hq": "Ecuador",
+    "founded": "1984",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://pae.ec/",
+        "title": "Protección Animal Ecuador",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://pae.ec/campanas/gallinas-libres-ecuador/",
+        "title": "PAE: Gallinas Libres Ecuador",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Started in Quito in 1984; became a foundation in 2005."
+  },
+  {
+    "id": "spca-selangor",
+    "name": "SPCA Selangor",
+    "aliases": [
+      "Society for the Prevention of Cruelty to Animals Selangor"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "MY"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Malaysian animal welfare society running a shelter, neutering and cruelty work in Selangor, with a farm animal unit since 2019 that seeks cage-free egg commitments from companies.",
+    "website": "https://www.spca.org.my/",
+    "hq": "Malaysia",
+    "founded": "1958",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.spca.org.my/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.spca.org.my/",
+        "title": "SPCA Selangor",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "http://spca.org.my/what-we-do/farm-animal-welfare-programme",
+        "title": "SPCA Selangor: farm animal welfare programme",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "stop-humane-washing",
+    "name": "Stop Humane Washing",
+    "aliases": [
+      "SHW"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens",
+      "pigs"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "BR"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Brazilian campaign that checks companies' animal-welfare claims and commitments, asks for proof that they are carried out, and runs petitions against misleading claims.",
+    "website": "https://shw.org.br/",
+    "hq": "Brazil",
+    "founded": "2025",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://shw.org.br/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://shw.org.br/",
+        "title": "Stop Humane Washing",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The home page title also reads Porta Voz Animal; how the two names relate was not checked."
+  },
+  {
+    "id": "terranimal",
+    "name": "Terranimal",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "companion-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "EC"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "producer-engagement",
+      "farm-practices",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Ecuadorian group that designs and runs animal protection projects, including a cage-free hen project with a guide for farmers and a map of cage-free egg farms.",
+    "website": "https://terranimal.ec/",
+    "hq": "Ecuador",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://terranimal.ec/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://terranimal.ec/nosotros/",
+        "title": "Terranimal: nosotros",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://gallinasfelices.terranimal.ec/",
+        "title": "Terranimal: Gallinas Felices",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animal-people-forum",
+    "name": "Animal People Forum",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "community-media"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "public-awareness",
+      "capacity-building",
+      "education"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Online forum and publication for animal advocates worldwide, with articles, member pages and films. It follows the Animal People newspaper, printed from 1992 to 2013.",
+    "website": "https://animalpeopleforum.org/",
+    "hq": "United States",
+    "founded": "1992",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://animalpeopleforum.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://animalpeopleforum.org/about-us/",
+        "title": "Animal People Forum: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://asiaforanimals.com/coalition",
+        "title": "Asia for Animals Coalition: members",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "born-free",
+    "name": "Born Free Foundation",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "global",
+      "uk",
+      "africa"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "investigations",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "mixed",
+    "summary": "UK-based wildlife charity that opposes keeping wild animals in captivity, rescues some of them, and works on compassionate conservation and wildlife trade policy.",
+    "website": "https://www.bornfree.org.uk/",
+    "hq": "United Kingdom",
+    "founded": "1984",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.bornfree.org.uk/about-us/",
+        "title": "Born Free: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.bornfree.org.uk/about-us/our-history/",
+        "title": "Born Free: our history",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://asiaforanimals.com/coalition",
+        "title": "Asia for Animals Coalition: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Began as Zoo Check in 1984."
+  },
+  {
+    "id": "alliance-for-human-animal-coexistence",
+    "name": "Alliance for Human Animal Coexistence",
+    "aliases": [
+      "AHAC"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "global",
+      "africa",
+      "north-america"
+    ],
+    "countries": [
+      "US",
+      "KE"
+    ],
+    "interventions": [
+      "grantmaking",
+      "capacity-building",
+      "education"
+    ],
+    "approach": "unclear",
+    "summary": "US-registered group that supports human-animal coexistence projects, passes grants to local partners and runs a community conservation centre at Mount Kasighau in Kenya.",
+    "website": "https://www.humananimalcoexistence.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.humananimalcoexistence.org/blog?format=rss",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.humananimalcoexistence.org/ourapproach",
+        "title": "AHAC: our approach",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.humananimalcoexistence.org/ourcenter",
+        "title": "AHAC: our center",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "american-anti-vivisection-society",
+    "name": "American Anti-Vivisection Society",
+    "aliases": [
+      "AAVS"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "animals-in-research"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "US nonprofit that works to end the use of animals in science through public education, policy work and support for non-animal methods.",
+    "website": "https://aavs.org/",
+    "hq": "United States",
+    "founded": "1883",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://aavs.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://aavs.org/about/",
+        "title": "AAVS: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "brighter-green",
+    "name": "Brighter Green",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global",
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research",
+      "public-awareness",
+      "diet-change"
+    ],
+    "approach": "research",
+    "summary": "New York-based policy group that researches and communicates the links between animal agriculture, climate, food security and animals, with a focus on the global South.",
+    "website": "https://brightergreen.org/",
+    "hq": "United States",
+    "founded": "2007",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://brightergreen.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://brightergreen.org/about/",
+        "title": "Brighter Green: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://onthinktanks.org/think-tank/brighter-green/",
+        "title": "On Think Tanks: Brighter Green",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "freedom-for-animals-israel",
+    "name": "Freedom for Animals (Israel)",
+    "aliases": [
+      "חופש לבעלי החיים",
+      "Israel Against Live Shipments"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "cows",
+      "pigs",
+      "crustaceans",
+      "cephalopods"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "public-awareness",
+      "diet-change"
+    ],
+    "approach": "abolitionist",
+    "summary": "Israeli organisation that campaigns against live animal shipments, the pig industry, and the lobster and octopus trades, using investigations, lobbying and public outreach.",
+    "website": "https://freedom4animals.org/",
+    "hq": "Israel",
+    "founded": "2016",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://freedom4animals.org/",
+        "title": "Freedom for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.shiptohell.org/en",
+        "title": "Israel Against Live Shipments",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://israel.com/nonprofits/580631331",
+        "title": "Israel.com nonprofit listing",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Not the UK charity Freedom for Animals. Founding year is the year of registration as a nonprofit."
+  },
+  {
+    "id": "haydiko",
+    "name": "Haydiko",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "TR"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "Turkish association that helps people and animals after disasters and works on humane education and animal advocacy.",
+    "website": null,
+    "hq": "Turkey",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://wfa.org/world-federation-for-animals-expands-network-with-five-new-members/",
+        "title": "WFA expands network with five new members",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Website left out on purpose: when checked, haydiko.org redirected to an unrelated gambling site. Associate member of the World Federation for Animals."
+  },
+  {
+    "id": "international-coalition-for-animal-protection",
+    "name": "International Coalition for Animal Protection",
+    "aliases": [
+      "ICFAP"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Coalition that promotes a proposed international treaty, the Convention on Animal Protection, and seeks support for it from governments and organisations.",
+    "website": "https://icfap.org/",
+    "hq": "United States",
+    "founded": "2022",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://icfap.org/about",
+        "title": "ICFAP: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "lady-freethinker",
+    "name": "Lady Freethinker",
+    "aliases": [
+      "LFT"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "community-media"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "investigations",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "mixed",
+    "summary": "US nonprofit media organisation that publishes animal news, runs petitions and carries out investigations into cruelty in several countries.",
+    "website": "https://ladyfreethinker.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://ladyfreethinker.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ladyfreethinker.org/about-lady-freethinker/",
+        "title": "Lady Freethinker: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "national-council-for-animal-protection",
+    "name": "National Council for Animal Protection",
+    "aliases": [
+      "NCAP",
+      "American Federation for Animals"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "capacity-building",
+      "legislation-policy"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "US umbrella body through which national animal protection organisations meet and coordinate. Its website now carries the name American Federation for Animals.",
+    "website": "https://amfeda.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://amfeda.org/",
+        "title": "American Federation for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.guidestar.org/Profile/16-1760705",
+        "title": "GuideStar: National Council for Animal Protection",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The World Federation for Animals lists it under the older name; the change of name was not confirmed in a separate source. GuideStar gives 2006 as the tax-ruling year."
+  },
+  {
+    "id": "pan-african-sanctuary-alliance",
+    "name": "Pan African Sanctuary Alliance",
+    "aliases": [
+      "PASA"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "sanctuary",
+      "capacity-building",
+      "education",
+      "legislation-policy"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Association of more than 20 accredited primate sanctuaries and wildlife centres in 13 African countries. It supports its members and works against the wildlife trade.",
+    "website": "https://www.pasa.org/",
+    "hq": "United States",
+    "founded": "2000",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.pasa.org/blog-feed.xml",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pasa.org/about",
+        "title": "PASA: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.pasa.org/",
+        "title": "PASA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "paws-mongolia",
+    "name": "Paws Mongolia",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "MN",
+      "US"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "legislation-policy",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "US-based nonprofit that promotes animal welfare in Mongolia through humane education, public information campaigns and briefs on animal welfare law.",
+    "website": "https://www.pawsmongolia.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.pawsmongolia.org/about-us",
+        "title": "Paws Mongolia: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.pawsmongolia.org/animal-welfare-laws",
+        "title": "Paws Mongolia: animal welfare laws",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "phoenix-zones-initiative",
+    "name": "Phoenix Zones Initiative",
+    "aliases": [
+      "PZI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "animals-in-research"
+    ],
+    "regions": [
+      "global",
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "US nonprofit that treats the rights and health of people, animals and the planet as linked. Its policy work includes developing, with GW Law, a proposed national commission on research ethics.",
+    "website": "https://www.phoenixzonesinitiative.org/",
+    "hq": "United States",
+    "founded": "2019",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.phoenixzonesinitiative.org/about-us/",
+        "title": "Phoenix Zones Initiative: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "proyecto-ala",
+    "name": "Proyecto ALA (Animales Latino América)",
+    "aliases": [
+      "Animales Latino América",
+      "ALA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "companion-animals",
+      "chickens"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "CO"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education",
+      "corporate-campaigns",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Colombian animal protection organisation that responds to disasters, helps working donkeys around Cartagena and has campaigned against cages for farmed animals.",
+    "website": "https://www.animaleslatinoamerica.org/",
+    "hq": "Colombia",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.animaleslatinoamerica.org/",
+        "title": "Animales Latino América",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.four-paws.org/our-stories/blog-news/year-2026/four-paws-supports-animal-response-in-colombia",
+        "title": "FOUR PAWS supports animal response in Colombia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.animalaidabroad.org/news/newprojectdonkeyscolombia",
+        "title": "Animal Aid Abroad: donkeys in Colombia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "sintesia-animalia-indonesia",
+    "name": "Sintesia Animalia Indonesia",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "ID"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness",
+      "investigations"
+    ],
+    "approach": "mixed",
+    "summary": "Bali-based foundation that campaigns against the dog meat trade, supports a regional animal welfare commission and works on the welfare of all species through education and rescue.",
+    "website": "https://sintesiaanimaliaindonesia.org/en/home/",
+    "hq": "Indonesia",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://sintesiaanimaliaindonesia.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sintesiaanimaliaindonesia.org/en/about-us/",
+        "title": "Sintesia Animalia Indonesia: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its about page dates the work from 2017."
+  },
+  {
+    "id": "vegan-society-of-aotearoa-new-zealand",
+    "name": "Vegan Society of Aotearoa New Zealand",
+    "aliases": [
+      "Vegan Society NZ",
+      "The Vegan Society of Aotearoa, New Zealand"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "oceania"
+    ],
+    "countries": [
+      "NZ"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "New Zealand charity that supports people and businesses going vegan, with a 21-day challenge, awards, a business membership scheme, events and media work.",
+    "website": "https://vegansociety.org.nz/",
+    "hq": "New Zealand",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://vegansociety.org.nz/about/",
+        "title": "The Vegan Society of Aotearoa New Zealand: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "wellbeing-international",
+    "name": "WellBeing International",
+    "aliases": [
+      "WBI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-science",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "research",
+      "education",
+      "data-tools",
+      "capacity-building"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "US nonprofit linking the wellbeing of people, animals and the environment. It publishes the journal Animal Sentience, runs an open repository and works on dog population management.",
+    "website": "https://wellbeingintl.org/",
+    "hq": "United States",
+    "founded": "2018",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://wellbeingintl.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://wellbeingintl.org/",
+        "title": "WellBeing International",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wellbeingintl.org/about/our-story/",
+        "title": "WellBeing International: our story",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "wildlife-rescue-centre-jogja",
+    "name": "Wildlife Rescue Centre Jogja",
+    "aliases": [
+      "WRC Jogja"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "ID"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Indonesian centre near Yogyakarta that rescues and rehabilitates wild animals taken from trade and captivity, and runs conservation education and community programmes.",
+    "website": "https://wrcjogja.org/",
+    "hq": "Indonesia",
+    "founded": "2010",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://wrcjogja.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://wrcjogja.org/about-us/overview/",
+        "title": "WRC Jogja: overview",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "peta-india",
+    "name": "PETA India",
+    "aliases": [],
+    "kind": "programme",
+    "parent_id": "peta",
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "IN"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "public-awareness",
+      "diet-change",
+      "protest"
+    ],
+    "approach": "abolitionist",
+    "summary": "Indian PETA organisation that investigates the leather, dairy, poultry and other animal industries, seeks legal protections for animals and runs public campaigns and rescues.",
+    "website": "https://www.petaindia.com/",
+    "hq": "India",
+    "founded": "2000",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.petaindia.com/about-peta/history/",
+        "title": "PETA India: history",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "life-conservationist-association",
+    "name": "Life Conservationist Association",
+    "aliases": [
+      "LCA",
+      "關懷生命協會"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "wild-fish",
+      "farmed-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "TW"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Taiwanese animal rights group formed out of a 1992 campaign against snag-fishing. It works through legislation, education and publishing for wild, farmed, companion and laboratory animals.",
+    "website": "https://www.lca.org.tw/",
+    "hq": "Taiwan",
+    "founded": "1992",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.lca.org.tw/about",
+        "title": "Life Conservationist Association: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "taiwan-spca",
+    "name": "Taiwan SPCA",
+    "aliases": [
+      "Taiwan Society for the Prevention of Cruelty to Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "TW"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Taiwanese animal welfare society that investigates cruelty reports, advocates for stronger animal protection rules, runs education and rehomes animals.",
+    "website": "https://www.spca.org.tw/",
+    "hq": "Taiwan",
+    "founded": "2009",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.spca.org.tw/introduction/about",
+        "title": "Taiwan SPCA: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "snehas-care",
+    "name": "Sneha's Care",
+    "aliases": [
+      "Sneha Care"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "NP"
+    ],
+    "interventions": [
+      "sanctuary",
+      "legislation-policy",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Nepali animal welfare organisation in Lalitpur that runs a shelter for community dogs and a farmed animal sanctuary, and pushes for animal protection law.",
+    "website": "https://www.snehacare.org/",
+    "hq": "Nepal",
+    "founded": "2015",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.snehacare.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.snehacare.org/about-us/",
+        "title": "Sneha's Care: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "vshine-animal-protection-association",
+    "name": "VShine Animal Protection Association",
+    "aliases": [
+      "VShine",
+      "大连市微善爱护动物协会"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Animal protection association in Dalian, China, that campaigns against the dog and cat meat trade, including through public opinion surveys, and works on companion animal welfare.",
+    "website": null,
+    "hq": "China",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.endcrueltyonline.com/coalition-members/vshine",
+        "title": "Coalition member profile: VShine",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.humaneworld.org/en/news/china-survey-supports-ending-dog-cat-meat-trade",
+        "title": "Humane World for Animals: China survey on the dog and cat meat trade",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Own website could not be reached when checked; described from partner pages."
+  },
+  {
+    "id": "capital-animal-welfare-association",
+    "name": "Capital Animal Welfare Association",
+    "aliases": [
+      "CAWA",
+      "首都爱护动物协会"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "legislation-policy",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Registered animal welfare association in Beijing that runs neutering, adoption and therapy dog programmes, humane education, and meetings on animal protection law.",
+    "website": "https://cawabj.cn/",
+    "hq": "China",
+    "founded": "1994",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://cawabj.cn/",
+        "title": "首都爱护动物协会",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://cawabj.cn/about",
+        "title": "首都爱护动物协会: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animal-welfare-corporate-partners-japan",
+    "name": "Animal Welfare Corporate Partners Japan",
+    "aliases": [
+      "AWCP",
+      "アニマルウェルフェア・コーポレート・パートナーズ・ジャパン"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "JP"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "producer-engagement"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Japanese organisation that works with companies buying eggs to write, publish and carry out cage-free policies, and to increase the supply of cage-free eggs in Japan.",
+    "website": "https://awcpj.org/",
+    "hq": "Japan",
+    "founded": "2023",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://awcpj.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://awcpj.org/",
+        "title": "AWCP Japan",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://awcpj.org/company/",
+        "title": "AWCP Japan: organisation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://thehumaneleague.org/article/the-humane-league-japan",
+        "title": "The Humane League: The Humane League Japan",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The Humane League says its Japan branch closed on 31 January 2024 and that the team became a separate organisation."
+  },
+  {
+    "id": "peace-japan",
+    "name": "PEACE Japan",
+    "aliases": [
+      "一般社団法人PEACE"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "animals-in-research",
+      "wild-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "JP"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "investigations"
+    ],
+    "approach": "mixed",
+    "summary": "Japanese animal protection group that campaigns on animal experiments, the animal welfare law, zoos and aquariums, and the capture of whales and dolphins.",
+    "website": "https://animals-peace.net/",
+    "hq": "Japan",
+    "founded": "2012",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animals-peace.net/",
+        "title": "PEACE",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animals-peace.net/sup/aboutus/",
+        "title": "PEACE: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://asiaforanimals.com/coalition",
+        "title": "Asia for Animals Coalition: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Started in November 2012 as an unincorporated group; incorporated in October 2026."
+  },
+  {
+    "id": "japan-association-for-cellular-agriculture",
+    "name": "Japan Association for Cellular Agriculture",
+    "aliases": [
+      "JACA",
+      "細胞農業研究機構"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals",
+      "farmed-fish"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "JP"
+    ],
+    "interventions": [
+      "alt-proteins",
+      "legislation-policy",
+      "research"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Japanese body of companies and academics that works on rules, standards and policy for cultivated meat and other cell-based foods in Japan.",
+    "website": "https://jaca.jp/",
+    "hq": "Japan",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://jaca.jp/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://jaca.jp/about/",
+        "title": "JACA: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.jaca.jp/",
+        "title": "JACA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its first general meeting as an association was held on 22 May 2023; earlier history not checked."
+  },
+  {
+    "id": "care-korea",
+    "name": "CARE Korea",
+    "aliases": [
+      "동물권단체 케어"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "interventions": [
+      "sanctuary",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "South Korean animal rights group that rescues and shelters abused animals, arranges adoptions and works on public awareness of animal rights.",
+    "website": "https://fromcare.org/",
+    "hq": "South Korea",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://fromcare.org/",
+        "title": "동물권단체 케어",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Known simply as CARE. Not the international aid agency or the European conference of the same name. The full English name was not on the page read."
+  },
+  {
+    "id": "people-for-non-human-rights",
+    "name": "People for Non-human Rights",
+    "aliases": [
+      "PNR",
+      "동물권연구변호사단체"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "research"
+    ],
+    "approach": "mixed",
+    "summary": "Group of South Korean lawyers who take cases and research law on behalf of animals without charge, and support legal change on animal protection.",
+    "website": "http://pnr.or.kr",
+    "hq": "South Korea",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "http://pnr.or.kr/people",
+        "title": "PNR: people",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.koreaherald.com/article/3442790",
+        "title": "The Korea Herald",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.koreaherald.com/article/2560343",
+        "title": "The Korea Herald",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "dawn-sanctuary",
+    "name": "Dawn Sanctuary",
+    "aliases": [
+      "새벽이생추어리"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "pigs",
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "interventions": [
+      "sanctuary",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "South Korean animal rights group and sanctuary that gives lifelong care to pigs and birds from farming and research, and speaks out against industrial animal use.",
+    "website": "https://www.dawnsanctuary.kr/about",
+    "hq": "South Korea",
+    "founded": "2020",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.dawnsanctuary.kr/about",
+        "title": "Dawn Sanctuary: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "planet-for-all-hong-kong",
+    "name": "Planet For All",
+    "aliases": [
+      "地球共惜",
+      "Cage-Free Hong Kong"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-fish",
+      "farmed-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "diet-change",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "Hong Kong nonprofit that promotes plant-based eating, runs a cage-free egg campaign aimed at companies and restaurants, and gives guidance on aquatic animal welfare.",
+    "website": "https://www.planet4all.org/en",
+    "hq": "Hong Kong",
+    "founded": "2020",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.planet4all.org/blog-feed.xml",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.planet4all.org/en/about",
+        "title": "Planet For All: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.planet4all.org/en/what-is-cage-free-hk",
+        "title": "Planet For All: Cage-Free Hong Kong",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Says it is a member of the Aquatic Animal Alliance."
+  },
+  {
+    "id": "dharma-voices-for-animals",
+    "name": "Dharma Voices for Animals",
+    "aliases": [
+      "DVA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "asia",
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US",
+      "LK",
+      "TH",
+      "VN"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Buddhist animal advocacy group based in the US that encourages plant-based diets among Buddhists, with most of its programmes in Sri Lanka, Thailand and Vietnam.",
+    "website": "https://www.dharmavoicesforanimals.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.dharmavoicesforanimals.org/about",
+        "title": "Dharma Voices for Animals: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.dharmavoicesforanimals.org/sri-lanka-project",
+        "title": "Dharma Voices for Animals: Sri Lanka Project",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalcharityevaluators.org/charity-review/dharma-voices-for-animals/2021-nov/",
+        "title": "Animal Charity Evaluators: review, November 2021",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "across-species-project-indonesia",
+    "name": "Across Species Project Indonesia",
+    "aliases": [
+      "ASPI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "ID"
+    ],
+    "interventions": [
+      "producer-engagement",
+      "farm-practices",
+      "research",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Indonesian farmed animal organisation in Yogyakarta that works on the welfare of laying ducks through research such as consumer surveys on duck eggs. It came out of the Welfare Matters incubator.",
+    "website": "https://acrossspeciesproject.org/",
+    "hq": "Indonesia",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://acrossspeciesproject.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://acrossspeciesproject.org/en/about-us/",
+        "title": "Across Species Project: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://acrossspeciesproject.org/",
+        "title": "Across Species Project",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "sentient-animals-vietnam",
+    "name": "Sentient Animals Vietnam",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "VN"
+    ],
+    "interventions": [
+      "producer-engagement",
+      "farm-practices",
+      "corporate-campaigns"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Vietnamese organisation focused on farmed ducks. It gives producers and companies knowledge and tools for higher-welfare duck farming, and was incubated by Welfare Matters.",
+    "website": "https://www.sentientanimalsvietnam.org/",
+    "hq": "Vietnam",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.sentientanimalsvietnam.org/en/about",
+        "title": "Sentient Animals Vietnam: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "vietnam-animal-welfare-watch",
+    "name": "Vietnam Animal Welfare Watch",
+    "aliases": [
+      "VAWW"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "VN"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "data-tools"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Follows public animal welfare commitments made by companies in Vietnam, mainly on cage-free eggs, and reports on their progress.",
+    "website": "https://vaww.org/",
+    "hq": "Vietnam",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://vaww.org/",
+        "title": "Vietnam Animal Welfare Watch",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organisations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "institute-of-animal-law-of-asia",
+    "name": "Institute of Animal Law of Asia",
+    "aliases": [
+      "IALA"
+    ],
+    "kind": "resource",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "asia"
+    ],
+    "countries": [],
+    "interventions": [
+      "research",
+      "education",
+      "data-tools"
+    ],
+    "approach": "research",
+    "summary": "Educational research centre that collects and explains animal law and policy in Asian countries, with articles, cases, events and legal sources.",
+    "website": "https://ialasia.org/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://ialasia.org/about",
+        "title": "IALA: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No head office is given on the page read."
+  },
+  {
+    "id": "welfare-matters",
+    "name": "Welfare Matters",
+    "aliases": [
+      "Farmed Animal Welfare Incubator",
+      "FAWI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "incubation-careers",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "SG",
+      "ID",
+      "VN",
+      "TH",
+      "MY",
+      "PH"
+    ],
+    "interventions": [
+      "careers-talent",
+      "capacity-building"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Singapore-based organisation that trains people for farmed animal work in Southeast Asia through a fellowship and an incubator that helps start new farmed animal groups.",
+    "website": "https://www.welfarematters.org/",
+    "hq": "Singapore",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.welfarematters.org/about",
+        "title": "Welfare Matters: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.sentientanimalsvietnam.org/en/about",
+        "title": "Sentient Animals Vietnam: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "malaysia-cage-free-egg-producers-organisation",
+    "name": "Malaysia Cage Free Egg Producer's Organisation",
+    "aliases": [
+      "MCFEPO"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "MY"
+    ],
+    "interventions": [
+      "producer-engagement",
+      "farm-practices",
+      "education",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Malaysian producer body that encourages and supports egg farmers in moving to cage-free systems, with workshops, public education and contact with policymakers.",
+    "website": "https://cagefreeeggs.org.my/",
+    "hq": "Malaysia",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://cagefreeeggs.org.my/about-us.html",
+        "title": "MCFEPO: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "malaysian-vegetarian-society",
+    "name": "Malaysian Vegetarian Society",
+    "aliases": [
+      "MVS"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "MY"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "Malaysian membership society that promotes vegetarian and vegan eating, and works with businesses, government agencies and health professionals.",
+    "website": "https://malaysianvegetariansociety.com/",
+    "hq": "Malaysia",
+    "founded": "1996",
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://malaysianvegetariansociety.com/about-us/",
+        "title": "MVS: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "http://mvs.my/about",
+        "title": "MVS: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Main stated reasons are health and environment. The newest post in its feed is from 2017, so current activity is unconfirmed."
+  },
+  {
+    "id": "obhoyaronno",
+    "name": "Obhoyaronno – Bangladesh Animal Welfare Foundation",
+    "aliases": [
+      "Obhoyaronno",
+      "Bangladesh Animal Welfare Foundation"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "BD"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Bangladeshi animal welfare foundation that works on humane dog population management, legal action and law reform for animals, and promotes plant-based eating.",
+    "website": "https://www.obhoyaronno.org/",
+    "hq": "Bangladesh",
+    "founded": "2009",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.thedailystar.net/a-voice-for-the-animals-9413",
+        "title": "The Daily Star: A voice for the animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.thedailystar.net/news/bangladesh/news/animal-welfare-demands-political-will-not-sympathy-4026431",
+        "title": "The Daily Star: Animal welfare demands political will, not sympathy",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Registered in 2011. Its own site returned no readable text; described from press reports."
+  },
+  {
+    "id": "paw-bangladesh",
+    "name": "PAW Foundation Bangladesh",
+    "aliases": [
+      "People for Animal Welfare Foundation",
+      "PAWF"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "BD"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Bangladeshi nonprofit that rescues and treats animals, takes legal action in cruelty cases, and runs public education for stronger animal protection.",
+    "website": "https://pawfoundationbd.org/",
+    "hq": "Bangladesh",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://pawfoundationbd.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pawfoundationbd.org/about-us/",
+        "title": "PAW Foundation: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "bangladesh-society-for-animal-welfare-and-ethology",
+    "name": "Bangladesh Society for Animal Welfare and Ethology",
+    "aliases": [
+      "BSAWE",
+      "Bangladesh Society for Animal Welfare"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-science",
+      "policy-law"
+    ],
+    "species": [
+      "farmed-animals",
+      "cows"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "BD"
+    ],
+    "interventions": [
+      "research",
+      "education",
+      "capacity-building",
+      "legislation-policy"
+    ],
+    "approach": "research",
+    "summary": "Bangladeshi scientific society that brings together researchers, vets and students to study animal welfare and behaviour, train people and give policy advice.",
+    "website": "https://bsawe.org/",
+    "hq": "Bangladesh",
+    "founded": "2018",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://bsawe.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bsawe.org/",
+        "title": "BSAWE",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Formerly the Bangladesh Society for Animal Welfare. The site dates the new name to 2027, a year still to come when checked."
+  },
+  {
+    "id": "pakistan-animal-welfare-society",
+    "name": "Pakistan Animal Welfare Society",
+    "aliases": [
+      "PAWS Pakistan"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "PK"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Pakistani animal welfare organisation that advocates for a modern animal protection law and humane dog population management, and runs awareness and education work.",
+    "website": "https://pawspakistan.org/",
+    "hq": "Pakistan",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://pawspakistan.org/about/",
+        "title": "PAWS Pakistan: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Registered in 2008; it may have started earlier."
+  },
+  {
+    "id": "pakistan-animal-rights-advocacy-group",
+    "name": "Pakistan Animal Rights Advocacy Group",
+    "aliases": [
+      "PARAG"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "PK"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Pakistani group that advocates for animal welfare law. In 2025 it organised a farm animal welfare conference in Lahore with academics, vets, lawyers and religious institutions.",
+    "website": null,
+    "hq": "Pakistan",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://tribune.com.pk/story/2552594/lahore-hosts-pakistans-first-farm-animal-welfare-conference",
+        "title": "The Express Tribune: Pakistan's first Farm Animal Welfare Conference hosted in Lahore",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://thetribuneinternational.com/pakistan-hosts-first-ever-international-farm-animal-welfare-summit-2025/",
+        "title": "The Tribune International: International Farm Animal Welfare Summit 2025",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No website of its own was found."
+  },
+  {
+    "id": "environmental-and-animal-rights-consultants-pakistan",
+    "name": "Environmental and Animal Rights Consultants Pakistan",
+    "aliases": [
+      "EARC-Pakistan"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "PK"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "Pakistani legal practice that runs court cases and policy campaigns on animal and environmental protection. It belongs to the Asia for Animals Policy Coalition.",
+    "website": null,
+    "hq": "Pakistan",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.asiaforanimals.com/post/interspecies-justice-ecosystem-in-pakistan",
+        "title": "Asia for Animals: Reimagining justice across species",
+        "accessed": "2026-12-30",
+        "published": "2025-05-30"
+      }
+    ],
+    "notes": "Works alongside the Charity Doings Foundation. No website of its own was found."
+  },
+  {
+    "id": "justice-for-animals-and-nature-sri-lanka",
+    "name": "Justice for Animals & Nature",
+    "aliases": [
+      "JAN"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "LK"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "litigation",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Sri Lankan nonprofit association that campaigns for changes to the constitution and laws to protect animals and nature, and for a more animal-friendly culture.",
+    "website": null,
+    "hq": "Sri Lanka",
+    "founded": null,
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.lankaweb.com/news/items/2022/03/17/justice-for-animals-nature-jan-the-aims-and-objectives/",
+        "title": "LankaWeb: JAN, the aims and objectives",
+        "accessed": "2026-12-30",
+        "published": "2022-03-17"
+      }
+    ],
+    "notes": "Known from its own 2022 statement; no website found and current activity not confirmed."
+  },
+  {
+    "id": "otara",
+    "name": "Otara Foundation",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "LK"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Sri Lankan foundation for wildlife and environmental conservation and animal welfare. It supports the country's Animal Welfare Bill and its Embark programme helps street dogs.",
+    "website": "https://otarafoundation.com/",
+    "hq": "Sri Lanka",
+    "founded": "2015",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://otarafoundation.com/",
+        "title": "Otara Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://otarafoundation.com/animal-welfare-bill/",
+        "title": "Otara Foundation: Animal Welfare Bill",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animal-welfare-coalition-of-sri-lanka",
+    "name": "Animal Welfare Coalition of Sri Lanka",
+    "aliases": [
+      "AWC"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "south-asia"
+    ],
+    "countries": [
+      "LK"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Coalition of Sri Lankan animal welfare groups that has lobbied for many years for an Animal Welfare Act to replace the country's 1907 cruelty law.",
+    "website": null,
+    "hq": "Sri Lanka",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.ft.lk/article/561231/Improving-animal-welfare-in-Sri-Lanka",
+        "title": "Daily FT: Improving animal welfare in Sri Lanka",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.dailymirror.lk/opinion/animal-welfare-a-timely-need-for-sri-lanka/172-90101",
+        "title": "Daily Mirror: Animal welfare, a timely need for Sri Lanka",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://timesoflanka.com/en/2026/10/13/making-circles-for-a-long-time-animal-welfare-bill/",
+        "title": "Times of Lanka: Animal Welfare Bill",
+        "accessed": "2026-12-30",
+        "published": "2026-10-13"
+      }
+    ],
+    "notes": "Known from press reports; no website found."
+  },
+  {
+    "id": "lao-conservation-trust-for-wildlife",
+    "name": "Lao Conservation Trust for Wildlife",
+    "aliases": [
+      "LCTW"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "LA"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Organisation in Laos that rescues, rehabilitates and releases native wildlife taken from illegal trade, and trains partners in animal welfare and conservation.",
+    "website": "https://www.lctwildlife.org/",
+    "hq": "Laos",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.lctwildlife.org/",
+        "title": "Lao Conservation Trust for Wildlife",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "lets-save-strays-international",
+    "name": "Lets Save The Strays International",
+    "aliases": [
+      "LSTSI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "southeast-asia"
+    ],
+    "countries": [
+      "MM"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Nonprofit working in Myanmar on free-roaming dogs and cats through neutering and vaccination, treatment and humane education.",
+    "website": "https://letssavethestrays.org/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://letssavethestrays.org/about/",
+        "title": "Lets Save The Strays International: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Place of registration not checked."
+  },
+  {
+    "id": "lucky-paws-mongolia",
+    "name": "Lucky Paws",
+    "aliases": [
+      "Азтай савар"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "east-asia"
+    ],
+    "countries": [
+      "MN"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Mongolian volunteer-based organisation for companion animals that took part in the campaign behind the country's law on pets.",
+    "website": "https://aztaisavar.mn/en",
+    "hq": "Mongolia",
+    "founded": "2013",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://aztaisavar.mn/en/about",
+        "title": "Lucky Paws: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalpolitics.substack.com/p/mongolias-landmark-animal-rights",
+        "title": "Animal Politics: Mongolia's landmark animal law",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "mehr-va-oqibat",
+    "name": "Mehr va Oqibat",
+    "aliases": [
+      "Mehr va Oqibat Animal Protection Society"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "asia"
+    ],
+    "countries": [
+      "UZ"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Animal protection society in Uzbekistan that takes part in drafting animal protection law with members of parliament and other groups, and speaks out against cruelty.",
+    "website": null,
+    "hq": "Uzbekistan",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.uzdaily.uz/en/mehr-va-oqibat-society-announces-the-development-of-a-new-animal-protection-bill/",
+        "title": "UzDaily: Mehr va Oqibat Society announces a new animal protection bill",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://ekolog.uz/en/8",
+        "title": "Ekolog.uz",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No website of its own was found."
+  },
+  {
+    "id": "let-animals-live",
+    "name": "Let the Animals Live",
+    "aliases": [
+      "תנו לחיות לחיות"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "interventions": [
+      "sanctuary",
+      "litigation",
+      "legislation-policy",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Israeli animal welfare organisation that rescues and shelters animals and works to enforce and widen the country's animal welfare law.",
+    "website": "https://en.letlive.org.il/",
+    "hq": "Israel",
+    "founded": "1986",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://en.letlive.org.il/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://en.letlive.org.il/about",
+        "title": "Let the Animals Live: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.letlive.org.il/",
+        "title": "תנו לחיות לחיות",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "sentient-for-all-feeling-animals",
+    "name": "Sentient (Israel)",
+    "aliases": [
+      "Sentient – For All Feeling Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "global",
+      "middle-east"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "interventions": [
+      "investigations",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "Israeli-registered nonprofit that trains and equips undercover investigators and partner groups in several countries to document how farmed and other animals are treated.",
+    "website": "https://sentientworld.org/",
+    "hq": "Israel",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://sentientworld.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sentientworld.org/",
+        "title": "Sentient",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://sentientworld.org/transparency/",
+        "title": "Sentient: transparency",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://israel.com/nonprofits/580637916",
+        "title": "Israel.com nonprofit listing",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Separate from Sentient Media and Sentient Futures. Founding year is the year of registration."
+  },
+  {
+    "id": "vegan-friendly-israel",
+    "name": "Vegan Friendly",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "interventions": [
+      "certification-standards",
+      "diet-change",
+      "corporate-campaigns",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Israeli nonprofit that gives a vegan-friendly label to products and restaurants, holds vegan festivals and runs public campaigns for plant-based eating.",
+    "website": "https://www.vegan-friendly.co.il/",
+    "hq": "Israel",
+    "founded": "2012",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://about.vegan-friendly.com/about-vegan-friendly",
+        "title": "Vegan Friendly: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Vegan_Friendly",
+        "title": "Wikipedia: Vegan Friendly",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "freedom-farm-sanctuary-israel",
+    "name": "Freedom Farm Sanctuary",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "farmed-animals",
+      "cows",
+      "pigs",
+      "chickens"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Israeli sanctuary for animals rescued from farming, many of them disabled, that receives visitors and runs education on farmed animals.",
+    "website": "https://www.freedom-farm.org.il/en/",
+    "hq": "Israel",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.freedom-farm.org.il/en/about-the-farm/",
+        "title": "Freedom Farm: about the farm",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://reuters.com/article/us-israel-farm/disabled-animals-given-new-lease-of-life-at-israeli-sanctuary-idUSKBN1QT1JP",
+        "title": "Reuters: Disabled animals given new lease of life at Israeli sanctuary",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "modern-agriculture",
+    "name": "Modern Agriculture Foundation",
+    "aliases": [
+      "MAF"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "IL"
+    ],
+    "interventions": [
+      "alt-proteins",
+      "capacity-building"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Israeli nonprofit that supports the alternative protein sector in Israel and beyond, and leads Better Plate, an accelerator for alternative protein start-ups.",
+    "website": "https://modern-agriculture.org/",
+    "hq": "Israel",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://modern-agriculture.org/",
+        "title": "Modern Agriculture Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "palestinian-animal-league",
+    "name": "Palestinian Animal League",
+    "aliases": [
+      "PAL"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "PS"
+    ],
+    "interventions": [
+      "education",
+      "legislation-policy",
+      "public-awareness",
+      "sanctuary"
+    ],
+    "approach": "mixed",
+    "summary": "Palestinian animal protection organisation in the West Bank that works through education with young people and communities, rescue, and proposals for animal protection law.",
+    "website": "https://pal.ps/",
+    "hq": "Palestine",
+    "founded": "2011",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://pal.ps/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pal.ps/about-us/",
+        "title": "Palestinian Animal League: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The newest post in its feed is from November 2023."
+  },
+  {
+    "id": "princess-alia",
+    "name": "Princess Alia Foundation",
+    "aliases": [
+      "PAF"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "JO"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Jordanian non-governmental organisation that promotes compassion and respect for animals, people and the environment, bringing a range of partners together.",
+    "website": "https://princessaliafoundation.org/",
+    "hq": "Jordan",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://princessaliafoundation.org/",
+        "title": "Princess Alia Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animal-welfare-abu-dhabi",
+    "name": "Animal Welfare Abu Dhabi",
+    "aliases": [
+      "AWAD"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "AE"
+    ],
+    "interventions": [
+      "education",
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Nonprofit in Abu Dhabi that teaches responsible animal care, supports adoption and shelters, and works with authorities on animal protection rules.",
+    "website": "https://myawad.ae/",
+    "hq": "United Arab Emirates",
+    "founded": "2025",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://myawad.ae/about/",
+        "title": "Animal Welfare Abu Dhabi: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "kurdistan-organization-for-animal-rights-protection",
+    "name": "Kurdistan Organization for Animal Rights Protection",
+    "aliases": [
+      "KOARP"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "middle-east"
+    ],
+    "countries": [
+      "IQ"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Volunteer organisation in the Kurdistan Region of Iraq that treats strays and working animals, monitors welfare in slaughterhouses, markets and zoos, and lobbies for legal protection.",
+    "website": "https://www.koarp.org/",
+    "hq": "Iraq",
+    "founded": "2009",
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.koarp.org/about",
+        "title": "KOARP: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The newest post in its feed is from March 2022, so current activity is unconfirmed."
+  },
+  {
+    "id": "afada",
+    "name": "AFADA (Asociación de Funcionarios y Abogados por los Derechos de los Animales)",
+    "aliases": [
+      "AFADA",
+      "Asociación de Funcionarios y Abogados por los Derechos de los Animales"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "wild-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "AR"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy"
+    ],
+    "approach": "abolitionist",
+    "summary": "Argentine association that gives legal representation on behalf of animals. It brought the habeas corpus case of Cecilia, a chimpanzee at Mendoza Zoo, decided in 2016.",
+    "website": null,
+    "hq": "Argentina",
+    "founded": null,
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://quieroayudar.org/organizaciones/afada",
+        "title": "Quiero Ayudar: AFADA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.animallaw.info/case/afada-habeas-corpus-cecilia",
+        "title": "Animal Legal & Historical Center: AFADA habeas corpus, Cecilia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its own site (afada.org) could not be reached when checked, so current activity is unconfirmed."
+  },
+  {
+    "id": "voicot",
+    "name": "Voicot",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "community-media"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "AR"
+    ],
+    "interventions": [
+      "public-awareness",
+      "investigations",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Argentine animal liberation collective that makes posters, books, fanzines and clothing with animal rights messages, and documents slaughterhouses and farms.",
+    "website": "https://www.voicot.com/",
+    "hq": "Argentina",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.voicot.com/blog-feed.xml",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.voicot.com/",
+        "title": "Voicot",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://es.wikipedia.org/wiki/Voicot",
+        "title": "Wikipedia: Voicot",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "veddas",
+    "name": "VEDDAS",
+    "aliases": [
+      "Vegetarianismo Ético, Direitos dos Animais e Sociedade"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "BR"
+    ],
+    "interventions": [
+      "protest",
+      "education",
+      "diet-change",
+      "capacity-building"
+    ],
+    "approach": "abolitionist",
+    "summary": "Brazilian animal rights and vegan organisation that trains volunteers, does street outreach and has organised ENDA, a national meeting of animal rights activists, since 2008.",
+    "website": "https://www.veddas.org.br/",
+    "hq": "Brazil",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.veddas.org.br/",
+        "title": "VEDDAS",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.enda.org.br/",
+        "title": "ENDA: Encontro Nacional de Direitos Animais",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "arca-brasil",
+    "name": "ARCA Brasil",
+    "aliases": [
+      "Associação Humanitária de Proteção e Bem-Estar Animal"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "BR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Brazilian humane association that works on dog and cat population control, responsible ownership and public policy by producing and sharing information. It does not run shelters.",
+    "website": "https://www.arcabrasil.org.br/",
+    "hq": "Brazil",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://arcabrasil.org.br/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arcabrasil.org.br/faq",
+        "title": "ARCA Brasil: FAQ",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://arcabrasil.org.br/associe-se/",
+        "title": "ARCA Brasil: associe-se",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "humane-world-for-animals-brazil",
+    "name": "Humane World for Animals Brazil",
+    "aliases": [
+      "Humane Society International Brazil",
+      "HSI Brazil"
+    ],
+    "kind": "programme",
+    "parent_id": "humane-world-for-animals",
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "pigs",
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "BR"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "diet-change",
+      "legislation-policy"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Brazilian programme of Humane World for Animals. It works with companies and lenders on cage-free and crate-free policies and with schools and cities on plant-based meals.",
+    "website": "https://www.humaneworld.org/brazil/en",
+    "hq": "Brazil",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.humaneworld.org/brazil/en/our-work-brazil",
+        "title": "Humane World for Animals Brazil: our work",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "humane-world-for-animals-mexico",
+    "name": "Humane World for Animals Mexico",
+    "aliases": [
+      "Humane Society International Mexico",
+      "HSI Mexico"
+    ],
+    "kind": "programme",
+    "parent_id": "humane-world-for-animals",
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "companion-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "MX"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "corporate-campaigns",
+      "public-awareness",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Mexican programme of Humane World for Animals. It works on farmed animals, cruelty law and wild animal protection, and took part in consultations on the national animal welfare law.",
+    "website": "https://www.humaneworld.org/mexico/es",
+    "hq": "Mexico",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.humaneworld.org/mexico/es",
+        "title": "Humane World for Animals Mexico",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "humane-world-for-animals-costa-rica",
+    "name": "Humane World for Animals Costa Rica",
+    "aliases": [
+      "Humane Society International Costa Rica",
+      "HSI Costa Rica"
+    ],
+    "kind": "programme",
+    "parent_id": "humane-world-for-animals",
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "CR"
+    ],
+    "interventions": [
+      "education",
+      "capacity-building",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Costa Rican programme of Humane World for Animals. It works with authorities on human-wildlife coexistence, responds to dog and cat cruelty cases and supports neutering.",
+    "website": "https://www.humaneworld.org/costa-rica/en",
+    "hq": "Costa Rica",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.humaneworld.org/costa-rica/en/our-work-costa-rica",
+        "title": "Humane World for Animals Costa Rica: our work",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "asociacion-nacional-protectora-de-animales-costa-rica",
+    "name": "Asociación Nacional Protectora de Animales",
+    "aliases": [
+      "ANPA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "CR"
+    ],
+    "interventions": [
+      "education",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Costa Rican nonprofit for companion animal welfare that runs education and humane population management programmes and works with communities and local governments.",
+    "website": "https://anpacostarica.com/",
+    "hq": "Costa Rica",
+    "founded": "1980",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://anpacostarica.com/sobre-anpa/",
+        "title": "ANPA: sobre ANPA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "brigada-animal-mexico",
+    "name": "Brigada Animal México",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "MX"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "protest",
+      "capacity-building"
+    ],
+    "approach": "abolitionist",
+    "summary": "Independent anti-speciesist collective in Mexico that works through teaching, art, campaigns and activist training on veganism and animal liberation. It is not a rescue group.",
+    "website": "https://brigadaanimal.com/",
+    "hq": "Mexico",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://brigadaanimal.com/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://brigadaanimal.com/",
+        "title": "Brigada Animal México",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "union-vegetariana-del-peru",
+    "name": "Unión Vegetariana del Perú",
+    "aliases": [
+      "UVP",
+      "V-Label Perú"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "PE"
+    ],
+    "interventions": [
+      "certification-standards",
+      "diet-change",
+      "research"
+    ],
+    "approach": "unclear",
+    "summary": "Peruvian organisation that represents the V-Label for vegan and vegetarian products, promotes plant-based options and studies how people in Peru consume them.",
+    "website": "https://www.uvp.org.pe/",
+    "hq": "Peru",
+    "founded": "2018",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.uvp.org.pe/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.uvp.org.pe/nosotros/",
+        "title": "Unión Vegetariana del Perú: nosotros",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its about page says it has worked in Peru since 2018."
+  },
+  {
+    "id": "santuario-igualdad",
+    "name": "Santuario Igualdad",
+    "aliases": [
+      "Santuario Igualdad Interespecie"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "CL"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Chilean foundation that runs a sanctuary for animals rescued from farming and promotes respect for farmed animals.",
+    "website": "https://santuarioigualdad.org/",
+    "hq": "Chile",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://santuarioigualdad.org/",
+        "title": "Santuario Igualdad",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "fundacion-abogados-por-los-animales",
+    "name": "Fundación Abogados por los Animales",
+    "aliases": [
+      "APLA",
+      "Fundación APLA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "CL"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Chilean foundation that promotes legal protection of animals. In 2026 it publicly opposed a zoo's plan to bring a giant panda to Chile.",
+    "website": "https://fundacionapla.org/",
+    "hq": "Chile",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.theclinic.cl/2026/07/03/ong-rechaza-llegada-panda-buin-zoo-argumentos/",
+        "title": "The Clinic: ONG rechaza llegada de panda al Buin Zoo",
+        "accessed": "2026-12-30",
+        "published": "2026-07-03"
+      },
+      {
+        "url": "https://fundacionapla.org/",
+        "title": "Fundación APLA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Website was under construction when checked."
+  },
+  {
+    "id": "trato-etico-animal",
+    "name": "Trato Ético Animal",
+    "aliases": [
+      "APTÉHA",
+      "Asociación por el Trato Ético hacia los Animales"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "cows"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "UY"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Uruguayan association that designs and supports animal protection policy and runs education. Its campaigns cover rodeos, horse-drawn carts and the export of live cattle.",
+    "website": "https://tratoeticoanimal.uy/",
+    "hq": "Uruguay",
+    "founded": "2015",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://tratoeticoanimal.uy/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://tratoeticoanimal.uy/quienes-somos/",
+        "title": "Trato Ético Animal: quiénes somos",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.mapeosociedadcivil.uy/organizaciones/ong-trato-etico-animal",
+        "title": "Mapeo de la Sociedad Civil: Trato Ético Animal",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://elexplorador.com.uy/barco-de-la-muerte-exigen-al-estado-respuestas-por-vacas-rechazadas-en-turquia/",
+        "title": "El Explorador: exigen al Estado respuestas por vacas rechazadas en Turquía",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "plataforma-animalista-uruguay",
+    "name": "Plataforma Animalista (Uruguay)",
+    "aliases": [],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "cows",
+      "companion-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "UY"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "protest",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Uruguayan coalition of more than 30 animal organisations that calls for an end to live cattle exports and for stronger laws against cruelty, and organises marches.",
+    "website": null,
+    "hq": "Uruguay",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.montevideo.com.uy/Noticias/-Crueldad--vacas-uruguayas-varadas-en-Turquia-reavivaron-la-polemica-por-el-ganado-en-pie-uc943489",
+        "title": "Montevideo Portal: vacas uruguayas varadas en Turquía",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.montevideo.com.uy/Noticias/Marcharan-desde-la-IM-a-Torre-Ejecutiva-por-Ruffus-el-perro-asesinado-a-machetazos-uc944389",
+        "title": "Montevideo Portal: Marcharán a Torre Ejecutiva",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://elecodigital.com.uy/sociedad/una-fecha-que-sensibiliza-a-muchos-este-viernes-4-es-el-dia-mundial-de-los-animales/",
+        "title": "El Eco: Día Mundial de los Animales",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No website found. Not the Spanish platform at animalistas.org."
+  },
+  {
+    "id": "federacion-dominicana-por-los-derechos-de-los-animales",
+    "name": "Federación Dominicana por los Derechos de los Animales",
+    "aliases": [
+      "FEDDA"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "DO"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "capacity-building",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Federation of animal protection groups and rescuers in the Dominican Republic that presses for public policy on animals and enforcement of the animal protection law, Law 248-12.",
+    "website": "https://fedda.org.do/",
+    "hq": "Dominican Republic",
+    "founded": "2023",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://fedda.org.do/",
+        "title": "FEDDA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "frente-nacional-de-proteccion-animal-paraguay",
+    "name": "Frente Nacional de Protección Animal",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "PY"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Paraguayan animal protection group that campaigns for tougher penalties for cruelty. In August 2026 it presented a bill to restore penalties reduced by a 2025 law.",
+    "website": null,
+    "hq": "Paraguay",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.abc.com.py/nacionales/2026/08/11/organizacion-impulsa-proyecto-de-ley-que-endurece-penas-por-maltrato-animal/",
+        "title": "ABC Color: Organización impulsa proyecto de ley que endurece penas por maltrato animal",
+        "accessed": "2026-12-30",
+        "published": "2026-08-11"
+      }
+    ],
+    "notes": "Known from press reports; no website found."
+  },
+  {
+    "id": "animales-sos-bolivia",
+    "name": "Animales SOS",
+    "aliases": [
+      "Animales S.O.S."
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "BO"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Bolivian animal welfare organisation in La Paz that helps animals in critical condition and calls for reform and enforcement of the animal protection law, Law 700.",
+    "website": null,
+    "hq": "Bolivia",
+    "founded": "1995",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.idealist.org/es/ong/bd26b489b57e4372a79b6732745f70ca-animales-sos-la-paz",
+        "title": "Idealist: Animales S.O.S.",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://noticiasfides.com/nacional/sociedad/animales-sos-proteccion-animal-en-bolivia-choca-con-trabas-legales-y-falta-de-voluntad-politica",
+        "title": "Agencia de Noticias Fides: Animales SOS",
+        "accessed": "2026-12-30",
+        "published": "2026-04-16"
+      }
+    ],
+    "notes": "No working website was found."
+  },
+  {
+    "id": "dogat-guatemala",
+    "name": "Dogat",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "GT"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "protest",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Guatemalan association that provides neutering, vaccination and care for street animals and campaigns for bill 6460, which would bring prison terms for animal cruelty.",
+    "website": null,
+    "hq": "Guatemala",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.infobae.com/guatemala/2026/11/12/organizaciones-civiles-y-el-diputado-byron-rodriguez-presionan-al-congreso-acelerar-la-reforma-que-penaliza-el-maltrato-animal/",
+        "title": "Infobae: Organizaciones civiles presionan al Congreso por la reforma sobre maltrato animal",
+        "accessed": "2026-12-30",
+        "published": "2026-11-12"
+      },
+      {
+        "url": "https://lahora.gt/nacionales/engelberth-blanco/2025/04/25/yo-sere-su-voz-guatemaltecos-solicitan-al-congreso-endurecer-penas-por-maltrato-animal/",
+        "title": "La Hora: Yo seré su voz",
+        "accessed": "2026-12-30",
+        "published": "2025-04-25"
+      }
+    ],
+    "notes": "Known from press reports; no website found."
+  },
+  {
+    "id": "ahpra-honduras",
+    "name": "AHPRA (Asociación Hondureña Protectora de los Animales y su Ambiente)",
+    "aliases": [
+      "AHPRA",
+      "Asociación Hondureña Protectora de los Animales y su Ambiente"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [
+      "HN"
+    ],
+    "interventions": [
+      "education",
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Honduran nonprofit that promotes respect for animals and the environment through education, and took part in the movement for the country's 2016 animal protection law.",
+    "website": null,
+    "hq": "Honduras",
+    "founded": "2004",
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animalpeopleforum.org/members/ahpra",
+        "title": "Animal People Forum: AHPRA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.worldanimalday.org/the-fight-for-animal-rights-in-honduras-history-of-the-animal-protection-and-welfare-law/",
+        "title": "World Animal Day: The fight for animal rights in Honduras",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No website found; its forum page was last updated about ten years ago."
+  },
+  {
+    "id": "red-lapa",
+    "name": "Red LAPA",
+    "aliases": [
+      "Latin American Animal Protection Network"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "latin-america"
+    ],
+    "countries": [],
+    "interventions": [
+      "capacity-building",
+      "legislation-policy"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Regional network of 23 founding organisations in Latin America and the Caribbean working on companion animals, cage-free campaigns, public policy and other animal protection issues.",
+    "website": "https://redlapa.org/en/home",
+    "hq": null,
+    "founded": null,
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://redlapa.org/en/home",
+        "title": "Red LAPA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The page read carries no date, so current activity is unconfirmed."
+  },
+  {
+    "id": "certified-humane",
+    "name": "Certified Humane (Humane Farm Animal Care)",
+    "aliases": [
+      "Humane Farm Animal Care",
+      "HFAC"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens",
+      "pigs",
+      "cows"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "certification-standards",
+      "farm-practices",
+      "producer-engagement"
+    ],
+    "approach": "welfare-reform",
+    "summary": "US nonprofit that sets animal care standards for farms and slaughter, inspects producers each year and licenses the Certified Humane label for food from farm animals.",
+    "website": "https://certifiedhumane.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://certifiedhumane.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://certifiedhumane.org/our-mission/",
+        "title": "Certified Humane: our mission",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://certifiedhumane.org/overview/",
+        "title": "Certified Humane: overview",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Certified Humane Brasil has its own record on this map."
+  },
+  {
+    "id": "a-greener-world",
+    "name": "A Greener World",
+    "aliases": [
+      "AGW",
+      "Animal Welfare Approved",
+      "Certified Animal Welfare Approved by AGW"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "certification-standards",
+      "farm-practices",
+      "producer-engagement"
+    ],
+    "approach": "welfare-reform",
+    "summary": "US nonprofit that certifies independent farms, including under the Certified Animal Welfare Approved label, supports farmers and informs shoppers about farming.",
+    "website": "https://agreenerworld.org/",
+    "hq": "United States",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://agreenerworld.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://agreenerworld.org/about/",
+        "title": "A Greener World: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "food-empowerment-project",
+    "name": "Food Empowerment Project",
+    "aliases": [
+      "F.E.P."
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "public-awareness",
+      "corporate-campaigns"
+    ],
+    "approach": "abolitionist",
+    "summary": "US vegan food justice organisation whose work links the exploitation of animals with farm workers' rights, slavery in supply chains and unequal access to healthy food.",
+    "website": "https://foodispower.org/",
+    "hq": "United States",
+    "founded": "2007",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://foodispower.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://foodispower.org/about-f-e-p/",
+        "title": "Food Empowerment Project: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "united-poultry-concerns",
+    "name": "United Poultry Concerns",
+    "aliases": [
+      "UPC"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "abolitionist",
+    "summary": "US nonprofit for the respectful treatment of chickens, turkeys, ducks and other domestic birds. It publishes the magazine Poultry Press and keeps a sanctuary in Virginia.",
+    "website": "https://upc-online.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://upc-online.org/",
+        "title": "United Poultry Concerns",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "plant-based-foods-association",
+    "name": "Plant Based Foods Association",
+    "aliases": [
+      "PBFA",
+      "Plant Based Foods Institute"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "alt-proteins",
+      "legislation-policy"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Trade association of about 150 US plant-based food companies that works on public policy, retail and food service access for plant-based foods.",
+    "website": "https://www.plantbasedfoods.org/",
+    "hq": "United States",
+    "founded": "2016",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.plantbasedfoods.org/about",
+        "title": "PBFA: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "reducetarian",
+    "name": "Reducetarian Foundation",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "US nonprofit that encourages people and institutions to eat fewer animal products, through online campaigns, books, campus groups and work with influencers.",
+    "website": "https://www.reducetarian.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.reducetarian.org/what",
+        "title": "Reducetarian Foundation: what we do",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "farm-animal-rights-movement",
+    "name": "Farm Animal Rights Movement",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "US nonprofit that works to end the use of animals for food through outreach, plant-based education and a network of volunteer activists.",
+    "website": "https://farmusa.org/",
+    "hq": "United States",
+    "founded": "1976",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://farmusa.org/",
+        "title": "Farm Animal Rights Movement",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "It formerly organised the Animal Rights National Conference."
+  },
+  {
+    "id": "animal-place",
+    "name": "Animal Place",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Farmed animal sanctuary in Grass Valley, California, that rescues and rehomes animals from farms and runs tours, classes and advocacy on animal agriculture.",
+    "website": "https://animalplace.org/",
+    "hq": "United States",
+    "founded": "1989",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animalplace.org/about/",
+        "title": "Animal Place: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "woodstock-farm-sanctuary",
+    "name": "Woodstock Farm Sanctuary",
+    "aliases": [
+      "Woodstock Sanctuary"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "legislation-policy"
+    ],
+    "approach": "abolitionist",
+    "summary": "Farmed animal sanctuary in New York State that gives rescued animals lifelong care and runs education and advocacy aimed at ending animal agriculture.",
+    "website": "https://woodstocksanctuary.org/",
+    "hq": "United States",
+    "founded": "2004",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://woodstocksanctuary.org/about-us",
+        "title": "Woodstock Farm Sanctuary: about us",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "society-for-protection-of-insects",
+    "name": "Society for the Protection of Insects",
+    "aliases": [
+      "SPI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "insects"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "litigation",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "US nonprofit that seeks legal and political protection for insects, defends endangered species and opposes industrial insect farming.",
+    "website": "https://www.protectinsects.org/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.protectinsects.org/about",
+        "title": "Society for the Protection of Insects: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.protectinsects.org/",
+        "title": "Society for the Protection of Insects",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "connect-for-animals",
+    "name": "Connect For Animals",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global",
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "data-tools",
+      "capacity-building"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Nonprofit online platform where people who want to end factory farming can find events, organisations, other advocates and ways to act.",
+    "website": "https://connectforanimals.com/",
+    "hq": "United States",
+    "founded": "2022",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://connectforanimals.com/about",
+        "title": "Connect For Animals: about",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "species-unite",
+    "name": "Species Unite",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "community-media"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "public-awareness",
+      "diet-change"
+    ],
+    "approach": "mixed",
+    "summary": "US nonprofit media organisation that produces a podcast and news about animals, runs petitions and promotes moving away from animal products.",
+    "website": "https://www.speciesunite.com/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.speciesunite.com/",
+        "title": "Species Unite",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.speciesunite.com/our-team",
+        "title": "Species Unite: our team",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animal-legal-and-historical-center",
+    "name": "Animal Legal & Historical Center",
+    "aliases": [
+      "Animal Legal and Historical Web Center",
+      "animallaw.info"
+    ],
+    "kind": "resource",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "research",
+      "data-tools",
+      "education"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Free online library of animal law run by Michigan State University College of Law, with cases, statutes and explanations covering US and other countries' law.",
+    "website": "https://www.animallaw.info/",
+    "hq": "United States",
+    "founded": "2002",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.animallaw.info/",
+        "title": "Animal Legal & Historical Center",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "http://law.msu.edu/news/2012/animal-legal-center-anniversary.html",
+        "title": "MSU College of Law: Animal Legal & Historical Center anniversary",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animal-legal-education-initiative",
+    "name": "Animal Legal Education Initiative",
+    "aliases": [
+      "ALEI"
+    ],
+    "kind": "programme",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "north-america",
+      "global"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "education",
+      "research",
+      "capacity-building"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Programme of the George Washington University Law School that builds animal law teaching, courses, events and scholarship. The school also runs an Aquatic Animal Law Project.",
+    "website": "https://law.gwu.edu/alei",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://law.gwu.edu/alei",
+        "title": "GW Law: Animal Legal Education Initiative",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://law.gwu.edu/aquatic-animal-law-project",
+        "title": "GW Law: Aquatic Animal Law Project",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The Aquatic Animal Law Project is covered by the Aquatic Animal Law Initiative record on this map."
+  },
+  {
+    "id": "bc-spca",
+    "name": "BC SPCA",
+    "aliases": [
+      "British Columbia Society for the Prevention of Cruelty to Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals",
+      "farmed-animals",
+      "farmed-fish"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "CA"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Animal welfare society in British Columbia, Canada. Beyond rescue and shelters, its farm animal programme seeks changes to law and supports welfare standards for farmed fish.",
+    "website": "https://spca.bc.ca/",
+    "hq": "Canada",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://spca.bc.ca/programs-services/farm-animal-programs/",
+        "title": "BC SPCA: farm animal programs",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://spca.bc.ca/faqs/is-the-bc-spca-concerned-about-fish-farming/",
+        "title": "BC SPCA: fish farming",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "national-farm-animal-care-council",
+    "name": "National Farm Animal Care Council",
+    "aliases": [
+      "NFACC"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals",
+      "farmed-fish"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "CA"
+    ],
+    "interventions": [
+      "certification-standards",
+      "farm-practices",
+      "legislation-policy",
+      "producer-engagement"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Canadian partnership of farmers, government, enforcement and animal welfare groups that develops the national Codes of Practice for farm animals, including farmed salmonids.",
+    "website": "https://www.nfacc.ca/",
+    "hq": "Canada",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.nfacc.ca/about-nfacc",
+        "title": "NFACC: about",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.nfacc.ca/codes-of-practice",
+        "title": "NFACC: codes of practice",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://spca.bc.ca/faqs/is-the-bc-spca-concerned-about-fish-farming/",
+        "title": "BC SPCA: fish farming (salmonid code)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "new-zealand-animal-law-association",
+    "name": "New Zealand Animal Law Association",
+    "aliases": [
+      "NZALA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "oceania"
+    ],
+    "countries": [
+      "NZ"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "research",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "New Zealand association of lawyers and law students that challenges welfare codes in court, brings private prosecutions and researches animal law.",
+    "website": "https://www.nzala.org/",
+    "hq": "New Zealand",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.nzala.org/",
+        "title": "NZALA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its site says it has worked for animals since 2014."
+  },
+  {
+    "id": "international-coalition-for-animal-welfare",
+    "name": "International Coalition for Animal Welfare",
+    "aliases": [
+      "ICFAW"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "legislation-policy",
+      "certification-standards",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Coalition of animal welfare NGOs that represents them at the World Organisation for Animal Health and helps develop and apply its animal welfare standards.",
+    "website": "https://www.icfaw.org/",
+    "hq": null,
+    "founded": "2001",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.icfaw.org/",
+        "title": "ICFAW",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://ifaw.org/international/news/ifaw-welcomes-cooperation-agreement-between-world-organisation-animal-health-and-international-",
+        "title": "IFAW: cooperation agreement between OIE and ICFAW",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "global-coalition-for-animal-welfare",
+    "name": "Global Coalition for Animal Welfare",
+    "aliases": [
+      "GCAW"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "corporate-campaigns",
+      "farm-practices",
+      "producer-engagement",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Industry coalition of 13 large food companies, among them Sodexo, Compass Group and IKEA, that works with specialists on farm animal welfare standards in supply chains.",
+    "website": "https://gc-animalwelfare.org/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://gc-animalwelfare.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://gc-animalwelfare.org/",
+        "title": "GCAW",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  }
+]

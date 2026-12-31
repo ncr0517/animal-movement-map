@@ -1,0 +1,5566 @@
+[
+  {
+    "id": "a120-switzerland",
+    "name": "A120",
+    "aliases": [
+      "A120.ch"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "CH"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "protest",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Swiss animal protection association in Zurich that presses food companies to stop using fast-growing broiler breeds and sign the Better Chicken Commitment. Named after the article of the Swiss constitution on the dignity of living beings.",
+    "website": "https://a120.ch/",
+    "hq": "Switzerland",
+    "founded": "2026",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://a120.ch/",
+        "title": "A120 - für die Würde der Kreatur",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The site says it has campaigned publicly since May 2026 and been a registered association since August 2026."
+  },
+  {
+    "id": "animal-enterprise-transparency-project",
+    "name": "Animal Enterprise Transparency Project",
+    "aliases": [
+      "AETP",
+      "Društvo AETP"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "SI"
+    ],
+    "interventions": [
+      "investigations",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "unclear",
+    "summary": "Slovenian society that publishes footage from inside livestock farms and runs media campaigns, citizen initiatives and political advocacy for changes to the way farmed animals are kept.",
+    "website": "https://aetp.si/home/",
+    "hq": "Slovenia",
+    "founded": "2020",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://aetp.si/kdo-smo/",
+        "title": "Kdo smo - AETP",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-enterprise-transparency-project",
+        "title": "Animal Enterprise Transparency Project - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "caai-bulgaria",
+    "name": "Campaigns and Activism for Animals in the Industry",
+    "aliases": [
+      "CAAI",
+      "КАЖИ",
+      "Кампании и активизъм за животните в индустрията"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "fur-animals",
+      "chickens"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "BG"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "corporate-campaigns",
+      "protest",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Bulgarian non-profit that campaigns for animals in factory farming and fur production through investigations, demonstrations, education, legislative advocacy and work with companies.",
+    "website": "https://caai.bg/",
+    "hq": "Bulgaria",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://caai.bg/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://caai.bg/about-us/",
+        "title": "About us - CAAI",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/caai",
+        "title": "CAAI - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Member of the Open Wing Alliance and the Fur Free Alliance."
+  },
+  {
+    "id": "dzivnieku-briviba",
+    "name": "Dzīvnieku brīvība",
+    "aliases": [
+      "Animal Freedom Latvia"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "LV"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "corporate-campaigns",
+      "investigations",
+      "public-awareness",
+      "diet-change"
+    ],
+    "approach": "mixed",
+    "summary": "Latvian animal advocacy organisation working against suffering in industrial farming and fur farming. It runs legislative and corporate campaigns, investigations and public education, and promotes plant-based food.",
+    "website": "https://www.dzivniekubriviba.lv/",
+    "hq": "Latvia",
+    "founded": "2012",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.dzivniekubriviba.lv/misija-un-vertibas",
+        "title": "Misija un vērtības - Dzīvnieku brīvība",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "eco-veg-animals",
+    "name": "Eco Veg Animals",
+    "aliases": [
+      "EVA",
+      "EcoVegAnimals",
+      "Udruženje za prava životinja i okoliš EVA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "BA"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education",
+      "diet-change"
+    ],
+    "approach": "abolitionist",
+    "summary": "Animal rights and environmental organisation based in Sarajevo. It works for legal protection of animals in Bosnia and Herzegovina, where it says the animal welfare law is not applied, raises awareness and holds the V-Label licence for the country.",
+    "website": "https://ecoveganimals.org/",
+    "hq": "Bosnia and Herzegovina",
+    "founded": "2019",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://ecoveganimals.org/about-us",
+        "title": "About us - EcoVegAnimals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://ecoveganimals.org/",
+        "title": "EcoVegAnimals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "faada",
+    "name": "FAADA",
+    "aliases": [
+      "Fundación para el Asesoramiento y Acción en Defensa de los Animales"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "wild-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "ES"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "Spanish foundation that works on animal protection in three areas: advice and awareness projects for businesses and the public, monitoring and improving the law, and education in schools and professional courses.",
+    "website": "https://faada.org/",
+    "hq": "Spain",
+    "founded": "2004",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://faada.org/quienes-somos",
+        "title": "Quiénes somos - FAADA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/fundacion-para-el-asesoramiento-y-accion-en-defensa-de-los-animales",
+        "title": "FAADA - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "farmallatvedelem",
+    "name": "Farmállatvédelem",
+    "aliases": [
+      "Farm Animal Protection Hungary"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "HU"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "producer-engagement",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Hungarian farm animal protection group focused on laying hens. It negotiates cage-free egg commitments with food companies, reports on their progress and works with producers and retailers on better practices.",
+    "website": "https://farmallatvedelem.hu/",
+    "hq": "Hungary",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://farmallatvedelem.hu/",
+        "title": "Farmállatvédelem",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://farmallatvedelem.hu/progress",
+        "title": "Eddigi munkánk - Farmállatvédelem",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "free-romania",
+    "name": "Freedom and Respect for Every Earthling",
+    "aliases": [
+      "F.R.E.E.",
+      "FREE Romania",
+      "Asociația FREE"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "RO"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "legislation-policy",
+      "public-awareness",
+      "diet-change"
+    ],
+    "approach": "mixed",
+    "summary": "Romanian association that works to improve conditions on industrial farms by educating the public and engaging companies and authorities. It also informs people about plant-based eating.",
+    "website": "https://freeanimals.ro/",
+    "hq": "Romania",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://freeanimals.ro/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://freeanimals.ro/",
+        "title": "Asociația Freedom and Respect for Every Earthling (FREE)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "frente-animal",
+    "name": "Frente Animal",
+    "aliases": [
+      "Animal Front Portugal"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "PT"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "corporate-campaigns",
+      "public-awareness",
+      "alt-proteins"
+    ],
+    "approach": "mixed",
+    "summary": "Portuguese non-profit in Porto that investigates livestock production, drafts policy and business recommendations, seeks corporate commitments and runs public education on farmed animals.",
+    "website": "https://www.frenteanimal.com/",
+    "hq": "Portugal",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.frenteanimal.com/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://frenteanimal.com/sobre-2026-proposta",
+        "title": "Sobre a Frente Animal",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.frenteanimal.com/about",
+        "title": "About - Frente Animal",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "panhellenic-animal-welfare-federation",
+    "name": "Panhellenic Animal Welfare Federation",
+    "aliases": [
+      "Hellenic Animal Welfare Federation",
+      "PFO",
+      "Πανελλήνια Φιλοζωική Ομοσπονδία",
+      "ΠΦΟ"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "movement-infrastructure",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "GR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "capacity-building",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Federation of Greek animal welfare organisations that speaks for them on legislation and policy. It works on intensive farming and meat reduction as well as companion, stray, working, wild and laboratory animals.",
+    "website": "https://hellenicanimalwelfare.org/",
+    "hq": "Greece",
+    "founded": "2007",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://hellenicanimalwelfare.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://hellenicanimalwelfare.org/about/",
+        "title": "About - Πανελλήνια Φιλοζωική Ομοσπονδία (ΠΦΟ)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/hellenic-animal-welfare-federation",
+        "title": "Hellenic Animal Welfare Federation - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://openwingalliance.org/organizations",
+        "title": "Open Wing Alliance: member organizations",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "aap-animal-advocacy-and-protection",
+    "name": "AAP Animal Advocacy and Protection",
+    "aliases": [
+      "Stichting AAP"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "interventions": [
+      "sanctuary",
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Dutch-based European organisation that rescues and rehomes exotic animals such as primates and big cats, and lobbies for laws against exotic pet keeping, wild animals in entertainment and illegal wildlife trade.",
+    "website": "https://en.aap.eu/",
+    "hq": "Netherlands",
+    "founded": "1972",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://en.aap.eu/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://en.aap.eu/about-aap/",
+        "title": "About AAP",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.aap.eu/about-aap/our-organisation/",
+        "title": "Our organisation - AAP",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/aap-animal-advocacy-and-protection",
+        "title": "AAP Animal Advocacy and Protection - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "aerzte-fuer-tierschutz-in-der-medizin",
+    "name": "Ärztinnen und Ärzte für Tierschutz in der Medizin",
+    "aliases": [
+      "ATM",
+      "Doctors for Animal Protection in Medicine",
+      "Ärzte gegen Tierversuche (Schweiz)"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "animals-in-research"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "CH"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Swiss association of doctors, vets and dentists that works to replace animal experiments. It campaigns for a phase-out roadmap, reform of the commissions that review experiments, and transparency.",
+    "website": "https://www.aerztefuertierschutz.ch/",
+    "hq": "Switzerland",
+    "founded": "1979",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.aerztefuertierschutz.ch/ueber-uns/wer-wir-sind",
+        "title": "Wer wir sind - Ärztinnen und Ärzte für Tierschutz in der Medizin",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/aerzte-fur-tierschutz-der-medizin",
+        "title": "Aerzte für Tierschutz in der Medizin - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its own site says it was founded 'around 1979' under the name Ärzte gegen Tierversuche; the Eurogroup for Animals profile gives 1995."
+  },
+  {
+    "id": "animal-action-greece",
+    "name": "Animal Action Greece",
+    "aliases": [
+      "Animal Action Hellas"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "GR",
+      "GB"
+    ],
+    "interventions": [
+      "education",
+      "legislation-policy",
+      "public-awareness",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "UK-registered charity working only in Greece, through veterinary care for street and working animals, training, school education, lobbying of decision makers and public awareness campaigns.",
+    "website": "https://www.animalactiongreece.org/",
+    "hq": "United Kingdom",
+    "founded": "1959",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.animalactiongreece.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.animalactiongreece.org/our-story/",
+        "title": "Our story - Animal Action Greece",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-action-greece",
+        "title": "Animal Action Greece - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Work began in 1959; the London charity was set up in 1961. It runs its Greek work through the non-profit Animal Action Hellas in Athens."
+  },
+  {
+    "id": "animal-defenders-international",
+    "name": "Animal Defenders International",
+    "aliases": [
+      "ADI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "wild-animals",
+      "animals-in-research"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "GB",
+      "US",
+      "CO"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "public-awareness",
+      "sanctuary"
+    ],
+    "approach": "abolitionist",
+    "summary": "International campaign group with offices in the UK, US and Colombia. It investigates and lobbies on animals in circuses and entertainment, laboratories and the wildlife trade, and runs a wildlife sanctuary for rescued animals.",
+    "website": "https://www.ad-international.org/",
+    "hq": "United Kingdom",
+    "founded": "1990",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.ad-international.org/",
+        "title": "Animal Defenders International",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-defenders-international",
+        "title": "Animal Defenders International - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Animal_Defenders_International",
+        "title": "Animal Defenders International - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year from Wikipedia."
+  },
+  {
+    "id": "animal-friends-croatia",
+    "name": "Animal Friends Croatia",
+    "aliases": [
+      "Prijatelji životinja"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "HR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "diet-change",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Croatian association in Zagreb that promotes animal protection, animal rights and veganism through campaigns, lobbying for better laws, school and university education and public outreach.",
+    "website": "https://www.prijatelji-zivotinja.hr/",
+    "hq": "Croatia",
+    "founded": "2001",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-friends-croatia",
+        "title": "Animal Friends Croatia - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.prijatelji-zivotinja.hr/",
+        "title": "Prijatelji životinja",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://hr.wikipedia.org/wiki/Prijatelji_%C5%BEivotinja",
+        "title": "Prijatelji životinja - Wikipedija",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding date (September 2001) from Croatian Wikipedia."
+  },
+  {
+    "id": "animal-interfaith-alliance",
+    "name": "Animal Interfaith Alliance",
+    "aliases": [
+      "AIA"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "uk",
+      "global"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education",
+      "capacity-building"
+    ],
+    "approach": "unclear",
+    "summary": "Alliance of faith-based animal advocacy organisations, set up in London, that draws on the teachings of the major religions to argue for the moral treatment of animals through advocacy and education.",
+    "website": "https://animal-interfaith-alliance.com/",
+    "hq": "United Kingdom",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://animal-interfaith-alliance.com/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://animal-interfaith-alliance.com/",
+        "title": "Animal Interfaith Alliance",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animal-interfaith-alliance.com/about/",
+        "title": "About - Animal Interfaith Alliance",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-interfaith-alliance",
+        "title": "Animal Interfaith Alliance - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animal-protection-agency-uk",
+    "name": "Animal Protection Agency",
+    "aliases": [
+      "APA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "uk"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "investigations",
+      "research",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "UK organisation working to end the trade in wild animals as pets. It investigates the exotic pet trade, advises local and national government and campaigns for tighter rules; a sister charity commissions research.",
+    "website": "https://www.apa.org.uk/",
+    "hq": "United Kingdom",
+    "founded": "2004",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.apa.org.uk/about",
+        "title": "Who we are - APA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://apa.org.uk/howhelp/donate-apa.html",
+        "title": "Donate - Animal Protection Agency",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-protection-agency",
+        "title": "Animal Protection Agency - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animal-rights-foundation-kosovo",
+    "name": "Animal Rights Foundation (Kosovo)",
+    "aliases": [
+      "ARF"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "XK"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "litigation",
+      "research",
+      "education",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "Kosovo organisation based in Prishtina that works on animal protection law and policy, files criminal complaints, monitors enforcement, gathers data, runs education and gives direct help to animals in need.",
+    "website": "https://animalrights-rks.org/",
+    "hq": "Kosovo",
+    "founded": "2018",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://animalrights-rks.org/en/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://animalrights-rks.org/about-us/",
+        "title": "About us - Animal Rights Foundation Kosovo",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-rights-foundation",
+        "title": "Animal Rights Foundation - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "XK is the user-assigned code commonly used for Kosovo, not an official ISO 3166 code."
+  },
+  {
+    "id": "animal-society",
+    "name": "Animal Society",
+    "aliases": [
+      "The Animal Society e.V."
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "research"
+    ],
+    "approach": "abolitionist",
+    "summary": "German non-profit working to anchor animal rights in politics, law and democratic institutions. It lobbies on EU and German animal legislation and argues for the political representation of animals.",
+    "website": "https://animalsociety.de/",
+    "hq": "Germany",
+    "founded": "2021",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animalsociety.de/ueber-uns/",
+        "title": "Über uns - Animal Society",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-society",
+        "title": "Animal Society - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://effektiveraltruismus.de/portraet-thomas-hecquet",
+        "title": "Porträt: Thomas Hecquet - Effektiver Altruismus",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year from an interview with a co-founder."
+  },
+  {
+    "id": "animal-testing-france",
+    "name": "Animal Testing (France)",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "animals-in-research"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "investigations",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "abolitionist",
+    "summary": "French association that investigates laboratories using animals, works with whistleblowers, publishes what it finds and informs politicians, to open public debate on animal experiments.",
+    "website": "https://animaltesting.fr/",
+    "hq": "France",
+    "founded": "2016",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animaltesting.fr/missions/",
+        "title": "Missions - Animal Testing",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-testing",
+        "title": "Animal Testing - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://fr.wikipedia.org/wiki/Audrey_Jougla",
+        "title": "Audrey Jougla - Wikipédia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding date (October 2016) from French Wikipedia."
+  },
+  {
+    "id": "animal-welfare-foundation-germany",
+    "name": "Animal Welfare Foundation (Germany)",
+    "aliases": [
+      "Animal Welfare Foundation e.V."
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "cows"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "interventions": [
+      "investigations",
+      "research",
+      "legislation-policy"
+    ],
+    "approach": "welfare-reform",
+    "summary": "German organisation that documents the treatment of farmed animals through investigations and field work, above all long-distance live transport and export, and horses kept or slaughtered for products sold in the EU.",
+    "website": "https://www.animal-welfare-foundation.org/",
+    "hq": "Germany",
+    "founded": "2011",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.animal-welfare-foundation.org/der-verein/grundsaetze",
+        "title": "Grundsätze - Animal Welfare Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animal-welfare-foundation.org/kampagnen/15-jahre-awf-wir-bedanken-uns-fuer-die-unterstuetzung",
+        "title": "15 Jahre AWF",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animal-welfare-foundation",
+        "title": "Animal Welfare Foundation - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founded as a partner of Tierschutzbund Zürich (Switzerland). Year derived from its 15th anniversary in 2026. Not the UK charity Animal Welfare Foundation (animalwelfarefoundation.org.uk)."
+  },
+  {
+    "id": "animalfree-research",
+    "name": "Animalfree Research",
+    "aliases": [
+      "Animalfree Research Foundation"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-science",
+      "funding",
+      "policy-law"
+    ],
+    "species": [
+      "animals-in-research"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "CH"
+    ],
+    "interventions": [
+      "research",
+      "grantmaking",
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Swiss foundation that funds and promotes research methods without animals, works with scientists and authorities to bring them into laboratories, holds an annual forum and advises on policy.",
+    "website": "https://animalfree-research.org/en/home-e/",
+    "hq": "Switzerland",
+    "founded": "1976",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://animalfree-research.org/en/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://animalfree-research.org/en/home-e/",
+        "title": "Animalfree Research",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalfree-research.org/en/about-us/top-10-successes/",
+        "title": "Top 10 successes - Animalfree Research",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/animalfree-research",
+        "title": "Animalfree Research - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Year derived from its 40th anniversary in 2016."
+  },
+  {
+    "id": "anda-spain",
+    "name": "Asociación Nacional para la Defensa de los Animales",
+    "aliases": [
+      "ANDA",
+      "National Association for the Defence of Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "animals-in-research",
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "ES"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "Spanish association that works through legislation, information and education on animals in bullfighting and festivals, farms, fur production, laboratories, zoos and circuses, at national and EU level.",
+    "website": "https://andacentral.org/",
+    "hq": "Spain",
+    "founded": "1989",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://andacentral.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://andacentral.org/quienes-somos/",
+        "title": "¿Quiénes somos? - ANDA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/asociacion-nacional-para-la-defensa-de-los-animales",
+        "title": "Asociación Nacional para la Defensa de los Animales - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "beyond-cruelty-foundation",
+    "name": "Beyond Cruelty Foundation",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "CH"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education",
+      "legislation-policy",
+      "diet-change"
+    ],
+    "approach": "abolitionist",
+    "summary": "Foundation registered in Geneva that seeks an end to the use of animals for food, materials, testing and entertainment. It campaigns for the UN to add a Sustainable Development Goal on zero animal exploitation.",
+    "website": "https://beyondcruelty.org/",
+    "hq": "Switzerland",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://beyondcruelty.org/who-we-are/",
+        "title": "Who we are - Beyond Cruelty",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://sdg18.org",
+        "title": "SDG 18: Zero Animal Exploitation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/beyond-cruelty-foundation",
+        "title": "Beyond Cruelty Foundation - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "cest-assez",
+    "name": "C'est Assez !",
+    "aliases": [
+      "C'est Assez",
+      "Cest Assez"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "protest",
+      "public-awareness",
+      "education",
+      "legislation-policy"
+    ],
+    "approach": "abolitionist",
+    "summary": "French association that campaigns against keeping dolphins, orcas and other marine animals in captivity and for the protection of their natural environment, through activism, education and political advocacy.",
+    "website": "https://www.cestassez.fr/",
+    "hq": "France",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/cest-assez",
+        "title": "C'est Assez - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://savoir-animal.fr/cest-assez-une-decennie-de-lutte-pour-un-avenir-sans-cetaces-captifs",
+        "title": "C'est Assez ! : une décennie de lutte pour un avenir sans cétacés captifs - Savoir Animal",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its own website returned a database error on 30 December 2026; facts come from Eurogroup for Animals and an article by the association in Savoir Animal."
+  },
+  {
+    "id": "caring-vets",
+    "name": "Caring Vets",
+    "aliases": [
+      "Dierenartsenvereniging Caring Vets"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Dutch association of veterinarians who speak out on structural animal welfare problems. It gives politicians, organisations and fellow vets science-based advice on welfare in farming and companion animal breeding.",
+    "website": "https://www.caringvets.nl/",
+    "hq": "Netherlands",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://caringvets.nl/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.caringvets.nl/",
+        "title": "Caring Vets - Dierenartsen voor Dierenwelzijn",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://caringvets.nl/over-caring-vets/",
+        "title": "Over Caring Vets",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/caring-vets",
+        "title": "Caring Vets - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "cas-international",
+    "name": "CAS International",
+    "aliases": [
+      "Comité Anti Stierenvechten"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "cows",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Dutch organisation that works only to abolish bullfighting and festivals in which bulls and other animals are harmed, by lobbying national and EU politicians, informing the public and working with groups in bullfighting countries.",
+    "website": "https://www.cas-international.org/en-gb/",
+    "hq": "Netherlands",
+    "founded": "1993",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.cas-international.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cas-international.org/en-gb/about-cas-international",
+        "title": "About CAS International",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/cas-international",
+        "title": "CAS International - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "catholic-concern-for-animals",
+    "name": "Catholic Concern for Animals",
+    "aliases": [
+      "CCA",
+      "Catholic Study Circle for Animal Welfare"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "community-media"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "uk"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "UK Catholic charity that encourages respect and responsibility for animals within Christian teaching. It publishes the magazine The Ark, produces educational material, gives talks and supports campaigns.",
+    "website": "https://catholic-animals.com/",
+    "hq": "United Kingdom",
+    "founded": "1929",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://catholic-animals.com/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://catholic-animals.com/history/",
+        "title": "History - Catholic Concern for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://catholic-animals.com/",
+        "title": "Catholic Concern for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/catholic-concern-animals",
+        "title": "Catholic Concern for Animals - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its first meeting, as the Catholic Study Circle for Animal Welfare, was held in November 1929."
+  },
+  {
+    "id": "code-animal",
+    "name": "Code Animal",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "French association in Strasbourg that opposes keeping wild animals in circuses, zoos, dolphinariums and private homes. It lobbies, takes part in government working groups, does research and runs public education.",
+    "website": "https://www.code-animal.com/",
+    "hq": "France",
+    "founded": "2001",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.code-animal.com/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.code-animal.com/qui-sommes-nous/",
+        "title": "Qui sommes-nous ? - Code Animal",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/code-animal",
+        "title": "Code Animal - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "djgt",
+    "name": "Deutsche Juristische Gesellschaft für Tierschutzrecht",
+    "aliases": [
+      "DJGT",
+      "German Legal Society for Animal Protection Law"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "German association of mainly lawyers that works on German, European and international animal protection law. It seeks effective enforcement of existing rules and their further development, and publishes legal analysis.",
+    "website": "https://djgt.de/",
+    "hq": "Germany",
+    "founded": "2010",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://djgt.de/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://djgt.de/",
+        "title": "Deutsche Juristische Gesellschaft für Tierschutzrecht",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://djgt.de/2024/05/27/peter-singer-preis-fuer-christoph-maisack",
+        "title": "Peter-Singer-Preis für Christoph Maisack - DJGT",
+        "accessed": "2026-12-30",
+        "published": "2024-05-27"
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/deutsche-juristische-gesellschaft-fur-tierschutzrecht",
+        "title": "Deutsche Juristische Gesellschaft für Tierschutzrecht - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "dier-en-recht",
+    "name": "Dier&Recht",
+    "aliases": [
+      "Dier & Recht",
+      "Dier en Recht",
+      "Stichting Dier&Recht"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "cows",
+      "farmed-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "investigations",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Dutch organisation that uses court cases, lobbying and campaigns to improve animal protection. Current themes include calves in the meat and dairy industries, horses and the breeding of companion animals with health problems.",
+    "website": "https://www.dierenrecht.nl/",
+    "hq": "Netherlands",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.dierenrecht.nl/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.dierenrecht.nl/over-dier-en-recht/",
+        "title": "Over Dier&Recht",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://nl.wikipedia.org/wiki/Dier%26Recht",
+        "title": "Dier&Recht - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/dierrecht",
+        "title": "Dier&Recht - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Shares a director with Varkens in Nood. Predecessor foundations date from 1932 and 1982 (Dutch Wikipedia)."
+  },
+  {
+    "id": "djurskyddet-sverige",
+    "name": "Djurskyddet Sverige",
+    "aliases": [
+      "Animal Welfare Sweden"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals",
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Swedish animal welfare organisation of about 43 local associations and 11,500 members. It works to influence laws and public attitudes on farmed, wild and companion animals, while local members run shelters and rehoming.",
+    "website": "https://www.djurskyddet.se/",
+    "hq": "Sweden",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.djurskyddet.se/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.djurskyddet.se/english/",
+        "title": "About us - Djurskyddet Sverige",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/djurskyddet-sverige",
+        "title": "Djurskyddet Sverige - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The site says it has existed for over 100 years without giving a year."
+  },
+  {
+    "id": "doctors-against-animal-experiments",
+    "name": "Doctors Against Animal Experiments",
+    "aliases": [
+      "Ärzte gegen Tierversuche"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "welfare-science"
+    ],
+    "species": [
+      "animals-in-research"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "interventions": [
+      "public-awareness",
+      "legislation-policy",
+      "research",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "German association of doctors and scientists that campaigns to abolish animal experiments in favour of methods such as human cell cultures and organ chips. It informs the public, lectures, awards prizes and promotes non-animal methods.",
+    "website": "https://www.aerzte-gegen-tierversuche.de/en/",
+    "hq": "Germany",
+    "founded": "1979",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.aerzte-gegen-tierversuche.de/en/about-us/what-we-do",
+        "title": "What we do - Doctors Against Animal Experiments",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/doctors-against-animal-experiments",
+        "title": "Doctors Against Animal Experiments - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The site says it has campaigned since 1979. Separate from the Swiss group that once used the same German name."
+  },
+  {
+    "id": "dyraverndarsamband-islands",
+    "name": "Dýraverndarsamband Íslands",
+    "aliases": [
+      "DÍS",
+      "Icelandic Animal Welfare Association"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "IS"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "National animal welfare association of Iceland. It presses for better legislation and stronger enforcement, takes part in public debate, gives advice on welfare cases and provides education on animal care.",
+    "website": "https://www.dyravernd.is/",
+    "hq": "Iceland",
+    "founded": "1914",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.dyravernd.is/",
+        "title": "Dýraverndarsamband Íslands",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/dyraverndarsamband-islands",
+        "title": "Dýraverndarsamband Íslands - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "dyrebeskyttelsen-norge",
+    "name": "Dyrebeskyttelsen Norge",
+    "aliases": [
+      "Norwegian Society for the Protection of Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NO"
+    ],
+    "interventions": [
+      "sanctuary",
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Nationwide Norwegian animal protection organisation. Volunteers rescue and rehome companion animals and help farmed and wild animals, while the organisation lobbies for stronger welfare law and informs the public.",
+    "website": "https://www.dyrebeskyttelsen.no/",
+    "hq": "Norway",
+    "founded": "1859",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.dyrebeskyttelsen.no/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.dyrebeskyttelsen.no/hvem-er-vi/",
+        "title": "Hvem er vi - Dyrebeskyttelsen Norge",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/dyrebeskyttelsen-norge",
+        "title": "Dyrebeskyttelsen Norge - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "earth-odv",
+    "name": "EARTH ODV",
+    "aliases": [
+      "Associazione EARTH"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "IT"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "investigations",
+      "education"
+    ],
+    "approach": "unclear",
+    "summary": "Italian national association for environmental and animal protection, recognised by the environment ministry. It takes legal and administrative action over animal cruelty and environmental harm and offers legal advice and courses.",
+    "website": "https://www.earth-associazione.org/",
+    "hq": "Italy",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.earth-associazione.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.earth-associazione.org/chi-siamo/",
+        "title": "Chi siamo - EARTH ODV",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/earth-odv",
+        "title": "EARTH OdV - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "eesti-loomakaitse-selts",
+    "name": "Eesti Loomakaitse Selts",
+    "aliases": [
+      "Estonian Society for the Protection of Animals",
+      "ELS"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "EE"
+    ],
+    "interventions": [
+      "sanctuary",
+      "public-awareness",
+      "education",
+      "legislation-policy"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Estonian animal protection society that helps animals directly through a network of shelters, educates the public, takes part in drafting animal protection law and monitors how it is applied.",
+    "website": "https://loomakaitse.ee/",
+    "hq": "Estonia",
+    "founded": "2000",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://loomakaitse.ee/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://loomakaitse.ee/",
+        "title": "Eesti Loomakaitse Selts",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/eesti-loomakaitse-selts",
+        "title": "Eesti Loomakaitse Selts - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "fondation-brigitte-bardot",
+    "name": "Fondation Brigitte Bardot",
+    "aliases": [
+      "FBB",
+      "Brigitte Bardot Foundation"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "wild-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe",
+      "global"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "sanctuary"
+    ],
+    "approach": "mixed",
+    "summary": "French animal protection foundation, recognised as being of public utility. It funds shelters, rescues and sterilisation campaigns, and campaigns in France and abroad on slaughter, wildlife and other animal issues.",
+    "website": "https://www.fondationbrigittebardot.fr/",
+    "hq": "France",
+    "founded": "1986",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.fondationbrigittebardot.fr/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Fondation_Brigitte_Bardot",
+        "title": "Fondation Brigitte Bardot - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.fondationbrigittebardot.fr/la-fondation/",
+        "title": "La Fondation - Fondation Brigitte Bardot",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/fondation-brigitte-bardot",
+        "title": "Fondation Brigitte Bardot - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "gyvunu-geroves-iniciatyvos",
+    "name": "Gyvūnų gerovės iniciatyvos",
+    "aliases": [
+      "GGI",
+      "Animal Welfare Initiatives (Lithuania)"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "LT"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "litigation",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Lithuanian organisation working on the causes of companion animal abandonment and cruelty. It handles neglect reports, takes abuse cases to court with its lawyers and helps draft animal welfare legislation.",
+    "website": "https://ggi.lt/",
+    "hq": "Lithuania",
+    "founded": "2012",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://ggi.lt/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ggi.lt/apie-ggi/",
+        "title": "Apie GGI",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/gyvunu-geroves-iniciatyvos",
+        "title": "Gyvūnų gerovės iniciatyvos - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "intercids",
+    "name": "INTERCIDS",
+    "aliases": [
+      "INTERcids, Operadores Jurídicos por los Animales"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "ES"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "research",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "Spanish association of judges, prosecutors, lawyers, police and environmental officers who work for effective legal protection of animals. It publishes legal positions, an animal law bulletin and a podcast.",
+    "website": "https://intercids.org/",
+    "hq": "Spain",
+    "founded": "2016",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://intercids.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://intercids.org/",
+        "title": "INTERCIDS - Operadores Jurídicos por los Animales",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/intercids",
+        "title": "INTERCIDS - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "icare-animal-rights",
+    "name": "International Centre for Animal Rights and Ethics",
+    "aliases": [
+      "ICARE"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "education",
+      "research",
+      "capacity-building",
+      "legislation-policy"
+    ],
+    "approach": "abolitionist",
+    "summary": "Organisation based in France that develops animal rights law worldwide. It trains and connects advocates, publishes free legal resources and research, and argues for legal rights for animals.",
+    "website": "https://www.icare-animals.org/",
+    "hq": "France",
+    "founded": "2024",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.icare-animals.org/about-icare",
+        "title": "About ICARE",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.icare-animals.org/",
+        "title": "ICARE",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/international-centre-animal-rights-and-ethics",
+        "title": "International Centre for Animal Rights and Ethics - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "intimate-with-nature-society",
+    "name": "Intimate with Nature Society",
+    "aliases": [
+      "На Ти с Природата",
+      "IWNS"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "BG"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Bulgarian society that lobbies for animal protection legislation, monitors how authorities apply it, runs educational campaigns and promotes humane reduction of the stray dog population.",
+    "website": "https://iwns.org/",
+    "hq": "Bulgaria",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://iwns.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://iwns.org/about/history/",
+        "title": "История - На Ти с Природата",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://iwns.org/about/goals/",
+        "title": "Цели - На Ти с Природата",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/intimate-nature-society",
+        "title": "Intimate With Nature Society - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "ippothesis",
+    "name": "Ippothesis",
+    "aliases": [
+      "Panhellenic Equine Welfare Society"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "policy-law"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "GR"
+    ],
+    "interventions": [
+      "sanctuary",
+      "legislation-policy",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Greek equine welfare society that rescues, rehabilitates and rehomes horses and donkeys, presses the Greek and European parliaments on their protection and runs an educational programme.",
+    "website": "https://www.ippothesis.gr/",
+    "hq": "Greece",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.ippothesis.gr/blog-feed.xml",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/ippothesis",
+        "title": "Ippothesis - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Works with equids, for which the map has no species tag. Its homepage gave almost no text, so the description rests on the Eurogroup for Animals profile."
+  },
+  {
+    "id": "korina",
+    "name": "Korina",
+    "aliases": [
+      "Udruženje Korina",
+      "Association for the Promotion of Coexistence Korina"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "ME",
+      "BA"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "education"
+    ],
+    "approach": "unclear",
+    "summary": "Association active in Montenegro and, since 2022, Bosnia and Herzegovina. It works to improve how institutions protect animals through legal action by its team of lawyers and investigators, and citizen education.",
+    "website": "https://www.korina.me/",
+    "hq": "Bosnia and Herzegovina",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://korina.me/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://korina.me/o-nama/",
+        "title": "O nama - Korina",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/korina",
+        "title": "Korina - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founded in Montenegro; the site gives Trebinje (Bosnia and Herzegovina) as the seat."
+  },
+  {
+    "id": "la-fondation-droit-animal",
+    "name": "La Fondation Droit Animal, Éthique et Sciences",
+    "aliases": [
+      "LFDA",
+      "Ligue française des droits de l'animal"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "welfare-science"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "wild-animals",
+      "animals-in-research"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "French foundation and think tank that uses science, ethics and law to improve the legal status and treatment of animals. It produces research and legal proposals on farming, captivity, hunting and experiments.",
+    "website": "https://www.fondation-droit-animal.org/",
+    "hq": "France",
+    "founded": "1977",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.fondation-droit-animal.org/qui-sommes-nous/",
+        "title": "Qui sommes-nous ? - LFDA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/la-fondation-droit-animal-ethique-et-sciences",
+        "title": "La Fondation Droit Animal, Éthique et Sciences - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "la-spa-france",
+    "name": "La Société Protectrice des Animaux",
+    "aliases": [
+      "La SPA",
+      "SPA (France)"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "sanctuary",
+      "public-awareness",
+      "education",
+      "legislation-policy"
+    ],
+    "approach": "welfare-reform",
+    "summary": "French national animal protection association that runs shelters, clinics for owners on low incomes and youth clubs across France, investigates abuse and promotes responsible treatment of animals.",
+    "website": "https://www.la-spa.fr/",
+    "hq": "France",
+    "founded": "1845",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.la-spa.fr/la-societe-protectrice-des-animaux/qui-sommes-nous/",
+        "title": "Qui sommes-nous ? - La SPA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/la-societe-protectrice-des-animaux",
+        "title": "La Société Protectrice des Animaux - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "letzebuerger-deiereschutzliga",
+    "name": "Lëtzebuerger Déiereschutzliga",
+    "aliases": [
+      "LNPA",
+      "Ligue Nationale pour la Protection des Animaux"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "LU"
+    ],
+    "interventions": [
+      "sanctuary",
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "National animal protection league of Luxembourg. It runs an animal shelter that takes in and rehomes animals, carries out political work and joins EU-level campaigns to raise public awareness.",
+    "website": "https://www.deierenasyl.lu/fr/",
+    "hq": "Luxembourg",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.deierenasyl.lu/fr/",
+        "title": "Lëtzebuerger Déiereschutzliga - Déierenasyl",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/letzebuerger-deiereschutzliga-ligue-nationale-pour-la-protection-des-animaux",
+        "title": "Lëtzebuerger Déiereschutzliga - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "malta-spca",
+    "name": "Malta SPCA",
+    "aliases": [
+      "MSPCA",
+      "Malta Society for the Protection and Care of Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "MT"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Animal welfare organisation in Malta that rescues, treats and rehomes dogs and cats at its long-running shelter and teaches animal welfare to children and adults.",
+    "website": "https://www.maltaspca.org/",
+    "hq": "Malta",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://maltaspca.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.maltaspca.org/",
+        "title": "MSPCA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://maltaspca.org/about-us/",
+        "title": "About us - MSPCA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/malta-spca",
+        "title": "Malta SPCA - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The site says it has over 120 years of history without giving a year."
+  },
+  {
+    "id": "maveg",
+    "name": "Magyar Vegán Egyesület",
+    "aliases": [
+      "MAVEG",
+      "Hungarian Vegan Society"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "community-media"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "HU"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "abolitionist",
+    "summary": "Hungarian vegan association that provides information and events on veganism, represents vegans, encourages animal-free options in public catering and speaks on animal protection at political level.",
+    "website": "https://maveg.hu/",
+    "hq": "Hungary",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://maveg.hu/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://maveg.hu/rolunk/",
+        "title": "A MAVEG-ről - Magyar Vegán Egyesület",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/maveg",
+        "title": "MAVEG - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "menschen-fuer-tierrechte",
+    "name": "Menschen für Tierrechte",
+    "aliases": [
+      "Bundesverband Menschen für Tierrechte"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "animals-in-research",
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "farm-practices",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "German animal rights association that campaigns for legal, political and social recognition of animal rights. It focuses on phasing out animal testing and farmed animals, and helps farmers move from animal to plant production.",
+    "website": "https://www.tierrechte.de/",
+    "hq": "Germany",
+    "founded": "1982",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.tierrechte.de/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tierrechte.de/2020/08/27/informationen-ueber-den-bundesverband-menschen-fuer-tierrechte-entsprechend-der-selbstverpflichtung-der-initiative-transparente-zivilgesellschaft/",
+        "title": "Informationen über Menschen für Tierrechte (Initiative Transparente Zivilgesellschaft)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/menschen-fur-tierrechte",
+        "title": "Menschen für Tierrechte - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "1982 is the year it was registered as a non-profit. Its farm transition project TransFARMation Germany started in June 2025."
+  },
+  {
+    "id": "nspca-ireland",
+    "name": "National Society for the Prevention of Cruelty to Animals (Ireland)",
+    "aliases": [
+      "NSPCA Ireland",
+      "ISPCA",
+      "Irish Society for the Prevention of Cruelty to Animals",
+      "DSPCA",
+      "Dublin Society for the Prevention of Cruelty to Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "IE"
+    ],
+    "interventions": [
+      "sanctuary",
+      "investigations",
+      "legislation-policy",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Ireland's national animal welfare charity, formed by the merger of the Irish and Dublin SPCAs. Its inspectors investigate cruelty, its centres rescue and rehome animals, and it does education and policy advocacy.",
+    "website": "https://nspca.ie/",
+    "hq": "Ireland",
+    "founded": "2025",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://nspca.ie/who-we-are/our-history/",
+        "title": "Our history - NSPCA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://nspca.ie/who-we-are/",
+        "title": "Who we are - NSPCA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/national-society-prevention-cruelty-animals",
+        "title": "National Society for Prevention of Cruelty to Animals - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Formed in October 2025 from the ISPCA (founded 1949) and the DSPCA. Not related to the South African NSPCA already on the map."
+  },
+  {
+    "id": "orca-serbia",
+    "name": "ORCA",
+    "aliases": [
+      "Organisation for Respect and Care for Animals",
+      "Organizacija za poštovanje i brigu o životinjama"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "companion-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "RS"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research",
+      "education",
+      "public-awareness",
+      "farm-practices"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Serbian civil society organisation working in Serbia and the Western Balkans on animal welfare and nature. It uses advocacy, research and education, and monitors how policies and regulations are carried out.",
+    "website": "https://orca.rs/",
+    "hq": "Serbia",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://orca.rs/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://orca.rs/o-nama",
+        "title": "O nama - ORCA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/organisation-respect-and-care-animals",
+        "title": "Organisation for the Respect and Care of Animals - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/ORCA_%28animal_welfare_organisation%29",
+        "title": "ORCA (animal welfare organisation) - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "pan-orthodox-concern-for-animals",
+    "name": "Pan-Orthodox Concern for Animals",
+    "aliases": [
+      "POCA",
+      "PanOrthodox Concerns for Animals",
+      "Panorthodox Concern for Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "uk",
+      "global"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "UK-based charity that promotes compassion and ethical responsibility for animals within the Eastern Orthodox Church, linking scripture and the teaching of the Church Fathers with present-day animal welfare.",
+    "website": "https://panorthodoxconcernforanimals.org/",
+    "hq": "United Kingdom",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://panorthodoxconcernforanimals.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://panorthodoxconcernforanimals.org/",
+        "title": "Pan-Orthodox Concern for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://panorthodoxconcernforanimals.org/who-we-are/",
+        "title": "About P.O.C.A.",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/panorthodox-concerns-animals",
+        "title": "PanOrthodox Concerns for Animals - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "respect-for-animals",
+    "name": "Respect for Animals",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "fur-animals"
+    ],
+    "regions": [
+      "uk",
+      "europe"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "corporate-campaigns",
+      "research"
+    ],
+    "approach": "abolitionist",
+    "summary": "UK organisation campaigning against the international fur trade, both farming and trapping. It lobbies national and European legislators, publishes research, monitors shops and promotes fur-free retail policies.",
+    "website": "https://respectforanimals.org/",
+    "hq": "United Kingdom",
+    "founded": "1993",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://respectforanimals.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://respectforanimals.org/about/",
+        "title": "About - Respect for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/respect-animals",
+        "title": "Respect for Animals - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Emerged after the anti-fur group Lynx closed."
+  },
+  {
+    "id": "sey-animal-welfare-finland",
+    "name": "SEY Animal Welfare Finland",
+    "aliases": [
+      "SEY Suomen eläinsuojelu",
+      "SEY"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals",
+      "farmed-animals",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FI"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Finnish animal welfare federation of 38 member associations. It has a network of volunteer animal protection advisers, influences legislation, runs campaigns such as an annual Animal Week and supports animals in need.",
+    "website": "https://sey.fi/",
+    "hq": "Finland",
+    "founded": "1901",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://sey.fi/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sey.fi/en/",
+        "title": "SEY Animal Welfare Finland",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/sey-suomen-elainsuojelu",
+        "title": "Sey Suomen Eläinsuojelu - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The site says it has been active in animal welfare since 1901."
+  },
+  {
+    "id": "sloboda-zvierat",
+    "name": "Sloboda zvierat",
+    "aliases": [
+      "Freedom of Animals Slovakia"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "SK"
+    ],
+    "interventions": [
+      "sanctuary",
+      "legislation-policy",
+      "investigations",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Slovak animal protection organisation with a centre in Bratislava and regional branches. It rescues and rehomes animals, investigates cruelty, pursues legal cases and lobbies on national and EU animal legislation.",
+    "website": "https://slobodazvierat.sk/",
+    "hq": "Slovakia",
+    "founded": "1992",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://slobodazvierat.sk/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://slobodazvierat.sk/o-nas/napln-prace/",
+        "title": "Náplň práce - Sloboda zvierat",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://spectator.sme.sk/politics-and-society/c/just-what-the-vet-ordered",
+        "title": "Just what the vet ordered - The Slovak Spectator",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/sloboda-zvierat",
+        "title": "Sloboda Zvierat - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year from The Slovak Spectator."
+  },
+  {
+    "id": "slovenian-alliance-for-animals",
+    "name": "Slovenian Alliance for Animals",
+    "aliases": [
+      "Zveza nevladnih organizacij za zaščito živali Slovenije",
+      "Zveza za živali"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure",
+      "policy-law"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "SI"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "capacity-building",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Coalition of about 15 Slovenian animal protection organisations. It coordinates joint positions on animal protection law, shares knowledge and educational materials among members and speaks for animals in public debate.",
+    "website": "https://zvezazazivali.si/",
+    "hq": "Slovenia",
+    "founded": "2024",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://zvezazazivali.si/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://zvezazazivali.si/o-nas/",
+        "title": "O nas - Zveza nevladnih organizacij za zaščito živali Slovenije",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/slovenian-alliance-animals",
+        "title": "Slovenian Alliance for Animals - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "dzzz-ljubljana",
+    "name": "Society for the Protection of Animals Ljubljana",
+    "aliases": [
+      "Društvo za zaščito živali Ljubljana",
+      "DZZŽ Ljubljana"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "all-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "SI"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education",
+      "legislation-policy"
+    ],
+    "approach": "mixed",
+    "summary": "Slovenian volunteer society with public-interest status. It raises awareness and educates people about animal protection, comments publicly on national animal protection law and gives practical help to animals in need.",
+    "website": "https://www.dzzz.si/",
+    "hq": "Slovenia",
+    "founded": "1999",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.dzzz.si/o_nas",
+        "title": "O nas - Društvo za zaščito živali Ljubljana",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/society-protection-animals-ljubljana",
+        "title": "Society for the Protection of Animals Ljubljana - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "spolecnost-pro-zvirata",
+    "name": "Společnost pro zvířata",
+    "aliases": [
+      "Society for Animals (Czech Republic)"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "CZ"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "mixed",
+    "summary": "Czech organisation for the protection of animals and nature, a branch of the Czech Union for Nature Conservation. It provides ethical and environmental education, helps animals in need and seeks changes in the law.",
+    "website": "https://spolecnostprozvirata.cz/",
+    "hq": "Czechia",
+    "founded": "1996",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://spolecnostprozvirata.cz/o-nas/",
+        "title": "O nás - Společnost pro zvířata",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/spolecnost-pro-zvirata",
+        "title": "Společnost pro zvířata - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "association-stephane-lamart",
+    "name": "Association Stéphane Lamart",
+    "aliases": [
+      "Stéphane Lamart Association"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "litigation",
+      "investigations",
+      "sanctuary",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "French association that acts against cruelty to animals. Volunteer investigators work with the authorities to have abused companion, farmed and wild animals seized; it takes cases to court and houses animals in refuges.",
+    "website": "https://www.associationstephanelamart.com/",
+    "hq": "France",
+    "founded": "2000",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.associationstephanelamart.com/qui-sommes-nous.html",
+        "title": "Qui sommes-nous - Association Stéphane Lamart",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/stephane-lamart-association",
+        "title": "Stéphane Lamart Association - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its own site says it was created on 8 March 2000; the Eurogroup for Animals profile says 2004."
+  },
+  {
+    "id": "proefdiervrij",
+    "name": "Stichting Proefdiervrij",
+    "aliases": [
+      "Proefdiervrij"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-science",
+      "funding",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "animals-in-research"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "interventions": [
+      "research",
+      "grantmaking",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Dutch foundation working towards research without animals. It funds the development of animal-free methods, informs scientists, students and the public, and works with science, government and industry.",
+    "website": "https://proefdiervrij.nl/",
+    "hq": "Netherlands",
+    "founded": "1897",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://proefdiervrij.nl/feed",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://proefdiervrij.nl/",
+        "title": "Proefdiervrij",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/stichting-proefdiervrij",
+        "title": "Stichting Proefdiervrij - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://nl.wikipedia.org/wiki/Proefdiervrij",
+        "title": "Proefdiervrij - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "1897 is the founding year of its earliest predecessor, the Dutch anti-vivisection league (Dutch Wikipedia)."
+  },
+  {
+    "id": "svenska-djurskyddsforeningen",
+    "name": "Svenska Djurskyddsföreningen",
+    "aliases": [
+      "Swedish Society for the Protection of Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law",
+      "welfare-science"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Swedish animal protection society working for domestic and wild animals. It supports research that improves animal welfare, works for better legislation and informs the public, businesses and politicians.",
+    "website": "https://www.djurskydd.org/",
+    "hq": "Sweden",
+    "founded": "1875",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.djurskydd.org/om-oss/",
+        "title": "Om oss - Svenska Djurskyddsföreningen",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/svenska-djurskyddsforeningen",
+        "title": "Svenska Djurskyddsföreningen - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "svoboda-zvirat",
+    "name": "Svoboda zvířat",
+    "aliases": [
+      "Freedom for Animals (Czech Republic)"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "fur-animals",
+      "wild-animals",
+      "animals-in-research"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "CZ"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education",
+      "protest"
+    ],
+    "approach": "abolitionist",
+    "summary": "Czech national non-profit focused on advocacy. It drafts and comments on animal protection law and informs the public, and has campaigned on fur farming, wild animals in circuses and animal testing. It also runs a cat shelter.",
+    "website": "https://svobodazvirat.cz/",
+    "hq": "Czechia",
+    "founded": "1993",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://svobodazvirat.cz/o-nas/",
+        "title": "O nás - Svoboda zvířat",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/svoboda-zvirat",
+        "title": "Svoboda zvířat - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "donkey-sanctuary",
+    "name": "The Donkey Sanctuary",
+    "aliases": [
+      "Donkey Sanctuary"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "uk",
+      "europe",
+      "global"
+    ],
+    "countries": [
+      "GB",
+      "IE",
+      "ES",
+      "IT",
+      "CY"
+    ],
+    "interventions": [
+      "sanctuary",
+      "legislation-policy",
+      "education",
+      "research",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "UK-based international charity for donkeys and mules. It runs sanctuaries and rehoming, supports community projects in many countries and campaigns on issues such as the global trade in donkey skins.",
+    "website": "https://www.thedonkeysanctuary.org.uk/",
+    "hq": "United Kingdom",
+    "founded": "1969",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.thedonkeysanctuary.org.uk/about-us",
+        "title": "About us - The Donkey Sanctuary",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/donkey-sanctuary",
+        "title": "The Donkey Sanctuary - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Donkey_Sanctuary",
+        "title": "The Donkey Sanctuary - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Works with equids, for which the map has no species tag. Founding year from Wikipedia."
+  },
+  {
+    "id": "transcience",
+    "name": "Transcience",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "welfare-science"
+    ],
+    "species": [
+      "animals-in-research"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "research",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "French association supporting a move to research without animals. It promotes non-animal methods in research and teaching, monitors how rules on laboratory animals are applied and takes legal action over breaches.",
+    "website": "https://www.transcience.fr/",
+    "hq": "France",
+    "founded": "2020",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://transcience.fr/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.transcience.fr/",
+        "title": "Transcience",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/transcience",
+        "title": "Transcience - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "tusti-narvai",
+    "name": "Tušti narvai",
+    "aliases": [
+      "Open Cages Lithuania"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "pigs",
+      "chickens",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "LT"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "corporate-campaigns",
+      "investigations",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Lithuanian animal protection organisation based in Vilnius. It seeks legal and institutional change, works with businesses and informs the public about farmed animals, including fur farming, cages and piglet castration.",
+    "website": "https://www.tustinarvai.lt/",
+    "hq": "Lithuania",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.tustinarvai.lt/apie-mus",
+        "title": "Apie mus - Tušti narvai",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.tustinarvai.lt/",
+        "title": "Tušti narvai",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/tusti-narvai",
+        "title": "Tušti narvai - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "una-terra",
+    "name": "Una Terra",
+    "aliases": [
+      "Una Terra Alapítvány",
+      "Una Terra Foundation"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "fur-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "HU"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education",
+      "investigations"
+    ],
+    "approach": "mixed",
+    "summary": "Hungarian foundation that campaigns for a ban on fur farming and for stronger EU rules on farmed animals. It works with policymakers, companies and citizens, and runs education and awareness programmes.",
+    "website": "https://unaterra.hu/",
+    "hq": "Hungary",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://unaterra.hu/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://unaterra.hu/",
+        "title": "UnaTerra",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/una-terra",
+        "title": "Una Terra - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://lobbyfacts.eu/datacard/una-terra-alap%C3%ADtv%C3%A1ny?rid=681521497783-23",
+        "title": "Una Terra Alapítvány - LobbyFacts (EU Transparency Register data)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "world-animal-justice",
+    "name": "World Animal Justice",
+    "aliases": [
+      "WAJ"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "wild-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "International non-profit that works to strengthen legal protection for animals. It does legal research, including a database of African animal law, and argues for the recognition of 'crimes against animality' in international law.",
+    "website": "https://worldanimaljustice.org/",
+    "hq": "France",
+    "founded": "2023",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://worldanimaljustice.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://worldanimaljustice.org/",
+        "title": "World Animal Justice",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://worldanimaljustice.org/waj-launch",
+        "title": "WAJ launch",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/world-animal-justice",
+        "title": "World Animal Justice - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Launched in August 2023."
+  },
+  {
+    "id": "world-horse-welfare",
+    "name": "World Horse Welfare",
+    "aliases": [
+      "International League for the Protection of Horses"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "uk",
+      "global"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "sanctuary",
+      "legislation-policy",
+      "education",
+      "research",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "UK-based international charity that rescues and rehomes horses and works with owners, communities, governments and sport regulators to improve how horses are treated in the UK and worldwide.",
+    "website": "https://www.worldhorsewelfare.org/",
+    "hq": "United Kingdom",
+    "founded": "1927",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://int.worldhorsewelfare.org/about-us/our-organisation",
+        "title": "Our organisation - World Horse Welfare",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.worldhorsewelfare.org/",
+        "title": "World Horse Welfare",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/World_Horse_Welfare",
+        "title": "World Horse Welfare - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.eurogroupforanimals.org/who-we-are/our-members/world-horse-welfare",
+        "title": "World Horse Welfare - Eurogroup for Animals member profile",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Works with equids, for which the map has no species tag."
+  },
+  {
+    "id": "brooke",
+    "name": "Brooke",
+    "aliases": [
+      "Brooke Action for Working Horses and Donkeys",
+      "The Brooke"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "policy-law",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global",
+      "africa",
+      "asia",
+      "latin-america"
+    ],
+    "countries": [
+      "GB",
+      "EG",
+      "KE",
+      "ET",
+      "NP",
+      "NI",
+      "HN"
+    ],
+    "interventions": [
+      "capacity-building",
+      "education",
+      "legislation-policy",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "UK-based international charity for working horses, donkeys and mules in Africa, Asia and Latin America. It works with owners, communities and animal health services and advocates for working animals in policy.",
+    "website": "https://thebrooke.org/",
+    "hq": "United Kingdom",
+    "founded": "1934",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://thebrooke.org/about-us/our-history",
+        "title": "Our history - Brooke",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://thebrooke.org/about-us/where-we-work",
+        "title": "Where we work - Brooke",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://thebrooke.org/about-us",
+        "title": "About us - Brooke",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Works with equids, for which the map has no species tag. The countries listed are some of those named on its site, not all."
+  },
+  {
+    "id": "icam-coalition",
+    "name": "International Companion Animal Management Coalition",
+    "aliases": [
+      "ICAM",
+      "ICAM Coalition"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure",
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "capacity-building",
+      "research",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Coalition of international animal welfare organisations that develops shared guidance on humane dog and cat population management, including programme design, monitoring and evaluation, for use worldwide.",
+    "website": "https://www.icam-coalition.org/",
+    "hq": "United Kingdom",
+    "founded": "2006",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.icam-coalition.org/about/",
+        "title": "About - ICAM Coalition",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.icam-coalition.org/",
+        "title": "ICAM Coalition",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "A charity registered in England and Wales."
+  },
+  {
+    "id": "save-the-asian-elephants",
+    "name": "Save The Asian Elephants",
+    "aliases": [
+      "STAE"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "uk",
+      "global"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "UK non-profit association that campaigns against the brutal capture and training of Asian elephants for tourism and festivals. It lobbied for the UK law on low-welfare animal activities abroad and presses for its use.",
+    "website": "https://stae.org/",
+    "hq": "United Kingdom",
+    "founded": "2015",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://stae.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://stae.org/overview",
+        "title": "Overview - Save The Asian Elephants",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://stae.org/news/stae-ceo-duncan-mcnair-interview-after-being-named-a-legal-hero-of-the-year-2024-by-law-society-of-england-and-wales",
+        "title": "STAE interview, Law Society of England and Wales Legal Hero 2024",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "voices-for-animals-russia",
+    "name": "Voices for Animals",
+    "aliases": [
+      "Голоса за животных",
+      "Golosa za zhivotnykh"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "RU"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "public-awareness",
+      "diet-change"
+    ],
+    "approach": "mixed",
+    "summary": "Russian organisation working to end cruelty to animals in farming. It publishes footage from poultry and fur farms, proposes changes to welfare rules, holds animal rights conferences and promotes plant-based food.",
+    "website": "https://voicesforanimals.ru/",
+    "hq": "Russia",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://voicesforanimals.ru/about",
+        "title": "О нас - Голоса за животных",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://voicesforanimals.ru/",
+        "title": "Голоса за животных",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "working-animals-international",
+    "name": "Working Animals International",
+    "aliases": [
+      "SPANA",
+      "Society for the Protection of Animals Abroad",
+      "Society for the Protection of Animals in North Africa"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "capacity-building",
+      "education",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "welfare-reform",
+    "summary": "UK-based international charity, formerly SPANA, that widens access to veterinary care for working horses, donkeys, mules and camels with local partners, helps owners learn to care for them, teaches children about animal welfare and campaigns for better standards.",
+    "website": "https://www.workinganimals.org/",
+    "hq": "United Kingdom",
+    "founded": "1923",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.workinganimals.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.workinganimals.org/about-us/",
+        "title": "About us - Working Animals International",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.workinganimals.org/about-us/history/",
+        "title": "Our story - Working Animals International",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/SPANA",
+        "title": "Working Animals International - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wfa.org/members",
+        "title": "World Federation for Animals: members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Works mainly with equids, for which the map has no species tag."
+  },
+  {
+    "id": "nevidimi-zhivotni",
+    "name": "Nevidimi zhivotni",
+    "aliases": [
+      "Невидими животни",
+      "Invisible Animals Bulgaria"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "fur-animals",
+      "animals-in-research",
+      "companion-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "BG"
+    ],
+    "interventions": [
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "mixed",
+    "summary": "Bulgarian animal protection organisation that seeks systemic change against animal cruelty. Its campaigns cover caged farming, fur farming, animal experiments and the treatment of companion animals.",
+    "website": "https://nevidimi.bg/",
+    "hq": "Bulgaria",
+    "founded": "2021",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://nevidimi.bg/",
+        "title": "Невидими животни",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://nevidimi.bg/about-us/",
+        "title": "За нас - Невидими животни",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Member of the Fur Free Alliance."
+  },
+  {
+    "id": "one-voice-france",
+    "name": "One Voice",
+    "aliases": [
+      "One Voice France"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals",
+      "wild-animals",
+      "animals-in-research",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "investigations",
+      "litigation",
+      "legislation-policy",
+      "public-awareness",
+      "protest"
+    ],
+    "approach": "abolitionist",
+    "summary": "French animal rights association that campaigns against the exploitation of animals in circuses, laboratories, the fur trade and elsewhere. It lobbies, raises public awareness and takes cases to court, in France and internationally.",
+    "website": "https://one-voice.fr/",
+    "hq": "France",
+    "founded": "1995",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://one-voice.fr/fr/notre-histoire.html",
+        "title": "Notre histoire - One Voice",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://one-voice.fr/",
+        "title": "One Voice",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://one-voice.fr/news/animaux-en-surplus-dans-lexperimentation-animale-recours-de-one-voice-au-tribunal-administratif",
+        "title": "Animaux en « surplus » : recours de One Voice au tribunal administratif",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founded as Aequalis, renamed Talis in 1998 and One Voice in 2000."
+  },
+  {
+    "id": "animal-advocacy-and-food-transition",
+    "name": "Animal Advocacy & Food Transition",
+    "aliases": [
+      "AAFT",
+      "AA-FT"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "GR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research"
+    ],
+    "approach": "mixed",
+    "summary": "European advocacy organisation that engages EU institutions on animal welfare and food policy. It uses legal and policy expertise to argue for stronger rules for farmed animals and a shift to plant-forward food systems.",
+    "website": "https://aa-ft.org/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://aa-ft.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://aa-ft.org/about-us/",
+        "title": "About us - Animal Advocacy & Food Transition",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aa-ft.org/",
+        "title": "Animal Advocacy & Food Transition",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The Fur Free Alliance lists it under Greece; its own pages do not give a seat."
+  },
+  {
+    "id": "rethink-animals-greece",
+    "name": "REthink ANIMALS",
+    "aliases": [
+      "REThink Animals"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "fur-animals",
+      "farmed-fish",
+      "pigs",
+      "chickens"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "GR"
+    ],
+    "interventions": [
+      "investigations",
+      "research",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "abolitionist",
+    "summary": "Greek organisation that documents conditions on farms through field investigations and public data, covering meat, eggs, fur and fish farming, and pushes for changes in how society and institutions treat animals.",
+    "website": "https://rethinkanimals.gr/",
+    "hq": "Greece",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://rethinkanimals.gr/en",
+        "title": "REthink ANIMALS (EN)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Not connected to Rethink Priorities. A 2026 founding date appears only in a LinkedIn search result."
+  },
+  {
+    "id": "bont-voor-dieren",
+    "name": "Bont voor Dieren",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "corporate-campaigns",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Dutch foundation seeking a worldwide ban on producing and selling fur. It lobbies national and European politicians, asks shops to stop selling fur, keeps a list of fur-free retailers and educates young people.",
+    "website": "https://bontvoordieren.nl/",
+    "hq": "Netherlands",
+    "founded": "1986",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.bontvoordieren.nl/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bontvoordieren.nl/",
+        "title": "Bont voor Dieren",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://nl.wikipedia.org/wiki/Bont_voor_Dieren",
+        "title": "Bont voor Dieren - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year from Dutch Wikipedia."
+  },
+  {
+    "id": "animal-portugal",
+    "name": "ANIMAL (Portugal)",
+    "aliases": [
+      "Associação ANIMAL"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "all-animals",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "PT"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Portuguese non-governmental organisation, founded in Porto, that defends the fundamental rights of animals through public campaigns, education and work with authorities and politicians on animal protection law.",
+    "website": "https://animal.org.pt/",
+    "hq": "Portugal",
+    "founded": "1994",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animal.org.pt/sobre_animal/",
+        "title": "Sobre a ANIMAL",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "arde-spain",
+    "name": "ARDE",
+    "aliases": [
+      "ARDE Global",
+      "Animal Respect and Defence for the Environment"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "pigs",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "ES"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "corporate-campaigns",
+      "protest",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Spanish organisation that investigates livestock and fur farms, reports abuses to the authorities and the press and campaigns for company policies and laws that protect animals and the environment.",
+    "website": "https://arde.global/",
+    "hq": "Spain",
+    "founded": "2024",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://arde.global/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arde.global/quienes-somos/",
+        "title": "Quiénes somos - ARDE",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://arde.global/",
+        "title": "ARDE",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://elespanol.com/mascotario/20261201/julia-elizalde-anos-impacto-horror-viven-animales-granjas-no-pude-ignorarlo/1003744478569_0.html",
+        "title": "Interview with an ARDE co-founder - El Español",
+        "accessed": "2026-12-30",
+        "published": "2026-12-01"
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year from an El Español interview."
+  },
+  {
+    "id": "swiss-animal-protection",
+    "name": "Swiss Animal Protection",
+    "aliases": [
+      "Schweizer Tierschutz STS",
+      "STS"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "companion-animals",
+      "wild-animals",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "CH"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Umbrella organisation of about 70 local and regional animal protection societies in Switzerland. It represents animals' interests in politics, business and public debate; its sections also run shelters.",
+    "website": "https://www.tierschutz.com/",
+    "hq": "Switzerland",
+    "founded": "1861",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.tierschutz.com/",
+        "title": "Schweizer Tierschutz STS",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://de.wikipedia.org/wiki/Schweizer_Tierschutz",
+        "title": "Schweizer Tierschutz - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year and number of member societies from German Wikipedia."
+  },
+  {
+    "id": "uanimals",
+    "name": "UAnimals",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "all-animals",
+      "wild-animals",
+      "companion-animals",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "UA"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "protest",
+      "sanctuary"
+    ],
+    "approach": "abolitionist",
+    "summary": "Ukrainian animal rights organisation. It campaigned for city bans on animal circuses, against fur and for animal protection laws; since the full-scale invasion it also evacuates animals and supports shelters near the front.",
+    "website": "https://uanimals.org/en/",
+    "hq": "Ukraine",
+    "founded": "2016",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://uanimals.org/en/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://uanimals.org/en/about-us/",
+        "title": "About us - UAnimals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://uanimals.org/en/",
+        "title": "UAnimals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "unique-planet-ukraine",
+    "name": "Unique Planet",
+    "aliases": [
+      "Єдина планета",
+      "ГО Єдина Планета",
+      "Yedyna Planeta"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "fur-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "UA"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Ukrainian organisation for animals and the environment that started the HutroOFF campaign for a ban on fur production and helped draft a bill. During the war it delivers food and evacuates animals near the front.",
+    "website": "https://uniqueplanet.org/",
+    "hq": "Ukraine",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://uniqueplanet.org/",
+        "title": "Єдина Планета",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://uniqueplanet.org/hutrooff",
+        "title": "ХутроOFF - Єдина Планета",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.furfreealliance.com/our-members/",
+        "title": "Fur Free Alliance: our members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "varkens-in-nood",
+    "name": "Varkens in Nood",
+    "aliases": [
+      "Stichting Varkens in Nood"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "pigs"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "investigations",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Dutch foundation working for pigs in intensive farming. It exposes abuses, brings court cases, for example over tail docking, and argues for better government policy and enforcement.",
+    "website": "https://www.varkensinnood.nl/",
+    "hq": "Netherlands",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.varkensinnood.nl/over-varkens-in-nood",
+        "title": "Over Varkens in Nood",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.varkensinnood.nl/",
+        "title": "Varkens in Nood",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://nl.wikipedia.org/wiki/Varkens_in_Nood",
+        "title": "Varkens in Nood - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Dutch Wikipedia says it was set up during the 1997-1998 swine fever outbreak. Shares a director with Dier&Recht."
+  },
+  {
+    "id": "convergence-animaux-politique",
+    "name": "Convergence Animaux Politique",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "French non-profit that works to bring animal protection into law. It passes the expertise of partner animal organisations to members of parliament and government, and trains and coordinates groups that lobby for animals.",
+    "website": "https://convergence-animaux-politique.fr/",
+    "hq": "France",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://convergence-animaux-politique.fr/en/our-work",
+        "title": "Our work - Convergence Animaux Politique",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://convergence-animaux-politique.fr/nos-missions",
+        "title": "Nos missions - Convergence Animaux Politique",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Also calls itself CAP, which on this map stands for the Centre for Aquaculture Progress."
+  },
+  {
+    "id": "green-rev-institute",
+    "name": "Green REV Institute",
+    "aliases": [
+      "Fundacja Green REV Institute",
+      "REV"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "diet-change",
+      "public-awareness",
+      "education",
+      "research"
+    ],
+    "approach": "abolitionist",
+    "summary": "Polish think tank and foundation that advocates a plant-based transformation of the food system, linking animal rights, human rights and climate, through policy work, watchdog projects and campaigns.",
+    "website": "https://greenrev.org/",
+    "hq": "Poland",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://greenrev.org/en/",
+        "title": "Green REV Institute",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://climate-pact.europa.eu/green-rev-institute_en",
+        "title": "Green REV Institute - European Climate Pact",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://pl.wikipedia.org/wiki/Green_Rev_Institute",
+        "title": "Green Rev Institute - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "augalyn",
+    "name": "Augalyn",
+    "aliases": [
+      "Gyvi Gali",
+      "Augalyn VšĮ"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "alt-protein",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "LT"
+    ],
+    "interventions": [
+      "diet-change",
+      "alt-proteins",
+      "public-awareness",
+      "certification-standards",
+      "legislation-policy"
+    ],
+    "approach": "unclear",
+    "summary": "Lithuanian non-governmental organisation, formerly Gyvi Gali, that promotes plant-based eating. It runs public programmes, advises food businesses and public institutions and represents the V-Label in the Baltic states.",
+    "website": "https://augalyn.lt/",
+    "hq": "Lithuania",
+    "founded": "2021",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://augalyn.lt/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://augalyn.lt/english",
+        "title": "About Augalyn",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://augalyn.lt/apie-mus/",
+        "title": "Apie mus - Augalyn",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The old address gyvigali.lt leads to this site."
+  },
+  {
+    "id": "european-vegetarian-union",
+    "name": "European Vegetarian Union",
+    "aliases": [
+      "EVU"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure",
+      "policy-law",
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "BE",
+      "DE",
+      "AT"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "diet-change",
+      "alt-proteins",
+      "certification-standards"
+    ],
+    "approach": "unclear",
+    "summary": "Umbrella association of 48 vegetarian, vegan and plant-based organisations in 30 European countries. It advocates in the EU for plant foods, for example on VAT and food labelling, and supports its members.",
+    "website": "https://www.euroveg.eu/",
+    "hq": null,
+    "founded": "1988",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.euroveg.eu/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.euroveg.eu/",
+        "title": "European Vegetarian Union",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/European_Vegetarian_Union",
+        "title": "European Vegetarian Union - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding year and offices (Brussels, Berlin, Vienna) from Wikipedia."
+  },
+  {
+    "id": "viva-poland",
+    "name": "Fundacja Viva!",
+    "aliases": [
+      "Międzynarodowy Ruch na Rzecz Zwierząt - Viva!",
+      "Viva! Poland",
+      "Viva! Akcja dla zwierząt"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals",
+      "companion-animals",
+      "fur-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "interventions": [
+      "public-awareness",
+      "diet-change",
+      "legislation-policy",
+      "sanctuary",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "Polish foundation in Warsaw that campaigns on factory farming, horse slaughter, carp and fur, promotes vegan living, and runs a shelter for companion and farmed animals with local volunteer groups.",
+    "website": "https://viva.org.pl/",
+    "hq": "Poland",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://viva.org.pl/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://viva.org.pl/",
+        "title": "Fundacja Viva!",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://pl.wikipedia.org/wiki/Fundacja_Viva!",
+        "title": "Fundacja Viva! - Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Polish Wikipedia ties it to the Viva! movement started in the UK in 1994 and gives 2002 as its registration year in Poland. Kept separate from the UK charity Viva!, already on the map."
+  },
+  {
+    "id": "surge-activism",
+    "name": "Surge",
+    "aliases": [
+      "Surge Activism"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "community-media",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "uk"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "public-awareness",
+      "investigations",
+      "diet-change",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "UK creative non-profit for animal rights that makes films, documentaries and educational content about animal farming. It has also run investigations, public campaigns, marches and university outreach.",
+    "website": "https://www.surgeactivism.org/",
+    "hq": "United Kingdom",
+    "founded": "2016",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.surgeactivism.org/about",
+        "title": "About - Surge",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.surgeactivism.org/",
+        "title": "Surge",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "animals-angels-germany",
+    "name": "Animals' Angels",
+    "aliases": [
+      "Animals' Angels e.V."
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "cows"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "interventions": [
+      "investigations",
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "German organisation based in Frankfurt that works for farmed animals during transport. Its teams accompany and check animal transports in Europe and beyond, and it calls for an end to long-distance transport.",
+    "website": "https://www.animals-angels.de/",
+    "hq": "Germany",
+    "founded": "1998",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.animals-angels.de/ueber-uns/organisation.html",
+        "title": "Organisation - Animals' Angels",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.animals-angels.de/",
+        "title": "Animals' Angels",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "expertise-for-animals",
+    "name": "Expertise for Animals",
+    "aliases": [
+      "Expertise for Animals e.V."
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure",
+      "welfare-science"
+    ],
+    "species": [
+      "all-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "interventions": [
+      "research",
+      "capacity-building",
+      "education"
+    ],
+    "approach": "abolitionist",
+    "summary": "German organisation that gives animal advocacy groups scientific support. It writes expert reports and position papers, does research, analyses footage and holds talks and workshops on animals and their needs.",
+    "website": "https://expertiseforanimals.com/",
+    "hq": "Germany",
+    "founded": "2021",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://expertiseforanimals.com/uber-uns",
+        "title": "Über uns - Expertise for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://expertiseforanimals.com/",
+        "title": "Expertise for Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "conservative-animal-welfare-foundation",
+    "name": "Conservative Animal Welfare Foundation",
+    "aliases": [
+      "CAWF"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "uk"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "UK organisation that promotes farm animal welfare in politics. It publishes reports, holds events in Parliament and at Conservative party conferences, and raises awareness of the effects of intensive farming.",
+    "website": "https://www.conservativeanimalwelfarefoundation.org/",
+    "hq": "United Kingdom",
+    "founded": "2016",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://www.conservativeanimalwelfarefoundation.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.conservativeanimalwelfarefoundation.org/about/",
+        "title": "About - Conservative Animal Welfare Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.conservativeanimalwelfarefoundation.org/",
+        "title": "Conservative Animal Welfare Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "harrison-collectief",
+    "name": "Het Harrison Collectief",
+    "aliases": [
+      "Harrison Collectief"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens",
+      "pigs"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "BE"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Belgian collective of lawyers that uses legal action to get laws protecting farmed animals properly applied. Its projects cover piglet castration, chicken catching, misleading welfare claims and access to the courts.",
+    "website": "https://hetharrisoncollectief.be/",
+    "hq": "Belgium",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://hetharrisoncollectief.be/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://hetharrisoncollectief.be/over-ons",
+        "title": "Missie - Het Harrison Collectief",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://hetharrisoncollectief.be/onze-projecten",
+        "title": "Projecten - Het Harrison Collectief",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://hetharrisoncollectief.be/nieuws/rechtszaak-tegen-kippenvangen",
+        "title": "Rechtszaak kippenvangen - Het Harrison Collectief",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Named after Ruth Harrison, author of Animal Machines (1964)."
+  }
+]

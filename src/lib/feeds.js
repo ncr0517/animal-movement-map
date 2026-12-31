@@ -287,6 +287,12 @@ const GENERIC_MENTIONS = new Set([
   // One-word names that also open ordinary sentences or sit inside another group's name ("Anonymous for the
   // Voiceless", Spanish "Formas de ..."), and two more phrase-like names.
   'voiceless', 'formas', 'future for fish', 'compromiso verde',
+  // From the member lists read in December 2026.
+  'one voice', 'voices for animals', 'respect for animals', 'animal society', 'unique planet', 'surge', 'brooke', 'korina',
+  'animal place', 'animal voice', 'animal protection agency', 'animals angels', 'brighter green', 'a greener world', 'greener world',
+  'caring vets', 'connect for animals', 'expertise for animals', 'food uncovered', 'frente animal', 'humane africa', 'ignition',
+  'lucky paws', 'off the table', 'planet for all', 'rethink animals', 'rethink fish', 'stop humane washing', 'swiss animal protection',
+  'trato etico animal', 'vegan friendly', 'welfare matters', 'let the animals live',
 ]);
 
 const stripAccents = (s) => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '');

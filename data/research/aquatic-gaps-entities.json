@@ -1612,45 +1612,6 @@
     "notes": "Funded by Coefficient Giving. Successor to the 'Improving Farmed Fish Welfare in Asia' project (late 2022-2025), which funded fifteen research projects. A third funding call was launched with a webinar on 2026-09-03; the online course became available in Vietnamese and Thai on 2026-10-24. No RSS feed found."
   },
   {
-    "id": "equalia",
-    "name": "Equalia",
-    "aliases": [],
-    "kind": "organisation",
-    "parent_id": null,
-    "categories": [
-      "advocacy-campaigns"
-    ],
-    "species": [
-      "farmed-fish"
-    ],
-    "regions": [
-      "europe"
-    ],
-    "countries": [
-      "ES"
-    ],
-    "interventions": [
-      "producer-engagement",
-      "farm-practices"
-    ],
-    "approach": "welfare-reform",
-    "summary": "Spanish animal welfare NGO. With Compassion in World Farming and the aquaculture industry association APROMAR it published the first general guidelines on the welfare of farmed fish in Spain in October 2022, with sea bass and sea bream guidance planned next.",
-    "website": null,
-    "hq": "Spain",
-    "founded": null,
-    "status": "unclear",
-    "feeds": [],
-    "sources": [
-      {
-        "url": "https://eurogroupforanimals.org/news/first-fish-welfare-guidelines-set-course-spanish-aquaculture",
-        "title": "First fish welfare guidelines set course for Spanish aquaculture",
-        "accessed": "2026-11-19",
-        "published": "2022-10-28"
-      }
-    ],
-    "notes": "Verified only through the 2022 Eurogroup for Animals article. The organisation's own site (equalia.org) did not resolve from the research environment on 2026-11-19, so website, current status and current aquatic work are unconfirmed. 'Spanish NGO' is from general knowledge of the organisation, not the article."
-  },
-  {
     "id": "globalgap",
     "name": "GLOBALG.A.P.",
     "aliases": [

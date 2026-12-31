@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseFeed, analyseItem, normalizeName, detectMentions, cleanLink } from '../src/lib/feeds.js';
+import { parseFeed, analyseItem, normalizeName, detectMentions, cleanLink, mentionForm } from '../src/lib/feeds.js';
 
 const RSS = `<?xml version="1.0"?><rss><channel><title>X</title>
 <item><title><![CDATA[Applications now open for our 2027 Movement Grants]]></title>
@@ -232,4 +232,12 @@ test('names that are also ordinary phrases never count as mentions', () => {
   assert.deepEqual(detectMentions(text, idx, null), ['swp']);
   const more = [['voiceless', 'voiceless', 'Voiceless'], ['formas', 'formas', 'Formas'], ['future for fish', 'future-for-fish', 'Future for Fish']];
   assert.deepEqual(detectMentions('Anonymous for the Voiceless wants a better future for fish. Formas de ayudar: dona hoy.', more, null), []);
+});
+
+test('names that are ordinary phrases are not taken for mentions of the groups that carry them', () => {
+  const names = ['One Voice', 'Voices for Animals', 'Surge', 'Brooke', 'Off the Table', 'Swiss Animal Protection', 'Animals\' Angels', 'The Donkey Sanctuary'];
+  const index = names.map((n) => [mentionForm(n), n, n]);
+  const text = 'Surge in demand: with one voice, voices for animals ask for a Swiss animal protection law. Off the table, says Brooke Smith.';
+  assert.deepEqual(detectMentions(text, index, 'x'), []);
+  assert.deepEqual(detectMentions('A grant for The Donkey Sanctuary', index, 'x'), ['The Donkey Sanctuary']);
 });

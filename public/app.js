@@ -1,53 +1,65 @@
-// Animal Movement Map — client. No framework; renders from a single snapshot.
-// Data comes from /api/snapshot (live D1) and falls back to ./snapshot.json (static seed).
+// Animal Movement Map: the page. No framework; everything renders from one snapshot.
+// Data comes from /api/snapshot (live D1) and falls back to ./snapshot.json (built with the site).
+// Five views: home (areas as blocks), groups (results with descriptions), world (map by country), news, about.
+// What is on screen is read from the link, so every view can be shared, reloaded and reached with Back.
 
 const CATEGORIES = [
-  ['advocacy-campaigns', 'Advocacy & campaigns', 'Campaigns to change how companies, governments and the public treat animals.'],
+  ['advocacy-campaigns', 'Advocacy and campaigns', 'Changing how companies, governments and the public treat animals.'],
+  ['policy-law', 'Policy and law', 'Legislation, court cases and legal research.'],
+  ['direct-action', 'Direct action and abolitionist', 'Protest, open rescue and abolitionist groups.'],
   ['welfare-science', 'Welfare science', 'Research on sentience, pain and how to measure welfare.'],
-  ['welfare-technology', 'Welfare technology', 'Tools that change conditions directly: stunning, monitoring, water quality.'],
+  ['sanctuary-rescue', 'Sanctuary and rescue', 'Caring for animals directly.'],
   ['alt-protein', 'Alternative proteins', 'Plant-based, fermented and cultivated replacements for animal products.'],
-  ['policy-law', 'Policy & law', 'Legislation, litigation and legal scholarship.'],
+  ['welfare-technology', 'Welfare technology', 'Stunning, monitoring and other tools that change conditions.'],
   ['funding', 'Funding', 'Grantmakers, funds and donor networks.'],
-  ['incubation-careers', 'Incubation & careers', 'Charity incubators, fellowships and career support.'],
-  ['movement-infrastructure', 'Movement infrastructure', 'Coalitions, shared services, data and coordination.'],
-  ['community-media', 'Community & media', 'Journalism, podcasts, events and community spaces.'],
-  ['sanctuary-rescue', 'Sanctuary & rescue', 'Sanctuaries and rescue networks caring for animals directly.'],
-  ['direct-action', 'Direct action & abolitionist', 'Abolitionist groups, and groups using protest, open rescue or other direct action.'],
+  ['movement-infrastructure', 'Movement infrastructure', 'Coalitions, shared services and data.'],
+  ['community-media', 'Community and media', 'Journalism, podcasts and events.'],
+  ['incubation-careers', 'Incubation and careers', 'New charities, fellowships and jobs.'],
 ];
 const CAT = Object.fromEntries(CATEGORIES.map(([id, label, desc]) => [id, { label, desc }]));
 
-const KIND = { organisation: 'Organisation', programme: 'Programme', funder: 'Funder', resource: 'Resource', network: 'Network / coalition', banner: 'Banner (leaderless name)' };
+const KIND = { organisation: 'Organisation', programme: 'Programme', funder: 'Funder', resource: 'Report or resource', network: 'Network or coalition', banner: 'Name used by separate activists, not an organisation' };
 const SPECIES = {
-  'farmed-fish': 'Farmed fish', 'wild-fish': 'Wild-caught fish', crustaceans: 'Shrimp & crustaceans', cephalopods: 'Octopus & cephalopods',
-  chickens: 'Chickens', pigs: 'Pigs', cows: 'Cows', 'farmed-animals': 'Farmed animals (general)', 'wild-animals': 'Wild animals',
+  'farmed-fish': 'Farmed fish', 'wild-fish': 'Wild-caught fish', crustaceans: 'Shrimp, crabs and lobsters', cephalopods: 'Octopus and squid',
+  chickens: 'Chickens', pigs: 'Pigs', cows: 'Cows', 'farmed-animals': 'Farmed animals in general', 'wild-animals': 'Wild animals',
   insects: 'Insects', 'companion-animals': 'Companion animals', 'animals-in-research': 'Animals in research', 'fur-animals': 'Animals farmed for fur', 'all-animals': 'All animals',
 };
-const AQUATIC = new Set(['farmed-fish', 'wild-fish', 'crustaceans', 'cephalopods']);
+const AQUATIC = ['farmed-fish', 'wild-fish', 'crustaceans', 'cephalopods'];
 const REGION = {
-  global: 'Global', europe: 'Europe', uk: 'UK', 'north-america': 'North America', 'latin-america': 'Latin America', asia: 'Asia',
+  global: 'Worldwide', europe: 'Europe', uk: 'UK', 'north-america': 'North America', 'latin-america': 'Latin America', asia: 'Asia',
   'south-asia': 'South Asia', 'southeast-asia': 'Southeast Asia', 'east-asia': 'East Asia', africa: 'Africa', 'middle-east': 'Middle East', oceania: 'Oceania',
 };
 // A group tagged with the wider region works across it, so it is relevant to its parts but is not specific to them.
 const REGION_PARENT = { 'south-asia': 'asia', 'southeast-asia': 'asia', 'east-asia': 'asia', uk: 'europe' };
 const INTERVENTION = {
-  'corporate-campaigns': 'Corporate campaigns', 'legislation-policy': 'Legislation & policy', litigation: 'Litigation', research: 'Research',
-  'humane-slaughter': 'Stunning & slaughter', 'farm-practices': 'Farm practices', 'producer-engagement': 'Producer engagement',
-  'certification-standards': 'Certification & standards', 'alt-proteins': 'Alternative proteins', 'public-awareness': 'Public awareness',
+  'corporate-campaigns': 'Corporate campaigns', 'legislation-policy': 'Law and policy', litigation: 'Litigation', research: 'Research',
+  'humane-slaughter': 'Stunning and slaughter', 'farm-practices': 'Farm practices', 'producer-engagement': 'Work with farmers',
+  'certification-standards': 'Certification and standards', 'alt-proteins': 'Alternative proteins', 'public-awareness': 'Public awareness',
   'diet-change': 'Diet change', protest: 'Protest', 'open-rescue': 'Open rescue', 'direct-action': 'Direct action', investigations: 'Investigations',
-  'capacity-building': 'Capacity building', grantmaking: 'Grantmaking', 'careers-talent': 'Careers & talent', 'data-tools': 'Data & tools',
+  'capacity-building': 'Training and support for groups', grantmaking: 'Grantmaking', 'careers-talent': 'Careers and talent', 'data-tools': 'Data and tools',
   education: 'Education', sanctuary: 'Sanctuary',
 };
 const APPROACH = { 'welfare-reform': 'Welfare reform', abolitionist: 'Abolitionist', mixed: 'Mixed', research: 'Research', 'neutral-infrastructure': 'Movement infrastructure', unclear: 'Not stated' };
 const STATUS = { active: 'Active', inactive: 'Inactive', unclear: 'Not confirmed' };
 const EVENT_TYPE = {
-  grant_awarded: 'Grant awarded', open_call: 'Funding call', announcement: 'Announcement', plan_announced: 'Plan announced',
-  project_active: 'Active project', report_published: 'Report', campaign_outcome: 'Campaign outcome', legal_development: 'Legal development',
+  grant_awarded: 'Grant', open_call: 'Funding call', announcement: 'Announcement', plan_announced: 'Plan',
+  project_active: 'Active project', report_published: 'Report', campaign_outcome: 'Campaign outcome', legal_development: 'Law',
 };
-const SIGNAL = { funding: 'Funding news', open_call: 'Funding call', legal: 'Legal / policy', campaign_outcome: 'Campaign outcome', report: 'Report / research', launch: 'Launch / expansion', people: 'People & roles' };
+const SIGNAL = { funding: 'funding news', open_call: 'a funding call', legal: 'law or policy', campaign_outcome: 'a campaign outcome', report: 'a report', launch: 'a launch', people: 'people and roles' };
 const STATUS_HELP = {
-  confirmed: 'Confirmed by the primary source', reported: 'Reported by a source; not independently confirmed',
-  uncertain: 'Uncertain: needs checking', disputed: 'Sources disagree; all versions are shown', superseded: 'Superseded by a later record',
+  reported: 'Reported by a source; not independently confirmed', uncertain: 'Needs checking',
+  disputed: 'Sources disagree; all versions are shown', superseded: 'Superseded by a later record',
 };
+// The filters above the news. `types: null` means every checked record except closed calls.
+const NEWS = [
+  ['', 'Everything checked', null], ['calls', 'Funding calls', ['open_call']], ['grants', 'Grants', ['grant_awarded']], ['laws', 'Laws', ['legal_development']],
+  ['reports', 'Reports', ['report_published']], ['campaigns', 'Campaigns and launches', ['announcement', 'plan_announced', 'project_active', 'campaign_outcome']],
+  ['posts', 'Unchecked posts', []],
+];
+const ANIMAL_CHIPS = ['', 'aquatic', 'chickens', 'pigs', 'cows', 'wild-animals', 'fur-animals', 'animals-in-research', 'companion-animals'];
+const ZOOMS = [['world', 'World'], ['europe', 'Europe'], ['africa', 'Africa'], ['asia', 'Asia'], ['latin-america', 'Latin America'], ['north-america', 'North America'], ['oceania', 'Oceania']];
+const ZOOM_FOR = { uk: 'europe', 'south-asia': 'asia', 'southeast-asia': 'asia', 'east-asia': 'asia', 'middle-east': 'asia' };
+const STEPS = [[1, 2], [3, 6], [7, 14], [15, 29], [30, Infinity]];
 
 // Extra words people search with. They widen search only; they are never shown.
 const SPECIES_WORDS = {
@@ -67,12 +79,25 @@ const safeUrl = (u) => (u && /^https?:\/\//i.test(u) ? u : null);
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const fold = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
 const byName = (a, b) => a.name.localeCompare(b.name);
-const isPhone = () => window.matchMedia('(max-width: 640px)').matches;
+const plural = (n, one, many = `${one}s`) => `${n.toLocaleString('en-GB')} ${n === 1 ? one : many}`;
+const lower = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+// Cut at a word, for list descriptions.
+const cut = (s, n) => (s && s.length > n ? `${s.slice(0, s.lastIndexOf(' ', n - 2)).replace(/[,;:.]$/, '')}…` : s || '');
+const isPhone = () => window.matchMedia('(max-width: 680px)').matches;
 
 let countryNames = null;
 try { countryNames = new Intl.DisplayNames(['en'], { type: 'region' }); } catch {}
+const COUNTRY = { HK: 'Hong Kong', MO: 'Macao', XK: 'Kosovo', TR: 'Turkey', PS: 'Palestine' };
 function countryName(code) {
+  if (COUNTRY[code]) return COUNTRY[code];
   try { return countryNames?.of(code) || code; } catch { return code; }
+}
+const placeName = (p) => REGION[p] || countryName(p);
+const isCountry = (p) => /^[A-Z]{2}$/.test(p);
+// "in Asia", "in the United Kingdom", "worldwide"
+function inPlace(p) {
+  if (p === 'global') return 'worldwide';
+  return `in ${/^(US|GB|NL|PH|CZ|AE|DO|MV|SC|GM|CD|CG|BS|KM|CF|IM|FO)$/.test(p) || p === 'uk' || p === 'middle-east' ? 'the ' : ''}${placeName(p)}`;
 }
 
 function fmtDate(d, { precise = false } = {}) {
@@ -98,41 +123,35 @@ function money(n, cur) {
   catch { return esc(`${Number(n).toLocaleString('en-GB')} ${cur || ''}`.trim()); }
 }
 
-// Mirrors src/lib/calls.js: a deadline more than a day past closes a call, whatever the data says. The
-// static snapshot and the edge-cached API response were computed earlier than now.
+// Mirrors src/lib/calls.js, because the snapshot was made earlier than now: a call may have opened or closed since.
 function currentCallState(ev, now = Date.now()) {
   if (ev.type !== 'open_call') return ev.call_state ?? null;
-  const ok = typeof ev.deadline === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(ev.deadline);
-  const t = ok ? Date.parse(`${ev.deadline}T00:00:00Z`) : NaN;
-  return !Number.isNaN(t) && t + 86400000 < now ? 'closed' : ev.call_state;
+  const start = (d) => { const m = String(d || '').match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$/); return m ? Date.UTC(+m[1], +(m[2] || 1) - 1, +(m[3] || 1)) : null; };
+  const full = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '');
+  if ((full(ev.deadline) && start(ev.deadline) + 86400000 < now) || ev.call_state === 'closed') return 'closed';
+  if (start(ev.event_date) !== null && start(ev.event_date) > now) return 'forthcoming';
+  return ev.call_state === 'forthcoming' && full(ev.deadline) && full(ev.event_date) ? 'open' : ev.call_state;
 }
-
-// Marker shape = kind of entry.
-function glyph(e) {
-  const s = (inner) => `<svg class="glyph" viewBox="0 0 12 12" aria-hidden="true">${inner}</svg>`;
-  switch (e.kind) {
-    case 'programme': return s('<circle cx="6" cy="6" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>');
-    case 'funder': return s('<path d="M6 .8 11.2 6 6 11.2.8 6Z" fill="currentColor"/>');
-    case 'resource': return s('<rect x="1.5" y="1.5" width="9" height="9" rx="1" fill="currentColor"/>');
-    case 'network': return s('<path d="M6 1 11 10.5H1Z" fill="currentColor"/>');
-    case 'banner': return s('<circle cx="6" cy="6" r="4.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 1.6"/>');
-    default: return s('<circle cx="6" cy="6" r="5" fill="currentColor"/>');
-  }
-}
-
 // ---------------------------------------------------------------------------
 const state = {
-  data: null, live: false, byId: {}, view: null, profile: null, opener: null,
-  changesMode: 'checked', changesLimit: 30, dirSort: ['name', 1], dirLimit: 60,
-  gridCols: 'regions', cell: null, sectionOpen: {},
-  f: { q: '', species: new Set(), region: '', incGlobal: true, intervention: '', kind: '', aquatic: false, direct: true },
+  data: null, world: null, live: false, byId: {}, view: null, sig: null,
+  drawer: null, opener: null, list: [], limit: 24, zoom: 'world', panelAll: false,
+  f: { q: '', area: '', animal: '', place: '', wide: false, work: '', show: '', direct: true },
 };
 
-function isAquatic(e) { return e.section === 'aquatic' || (e.species || []).some((s) => AQUATIC.has(s)); }
-function isDirect(e) { return (e.categories || []).includes('direct-action'); }
+const isDirect = (e) => (e.categories || []).includes('direct-action');
+// Programmes and reports are on the map too, but only these count as groups.
+const isGroup = (e) => e.kind !== 'programme' && e.kind !== 'resource';
+function countLabel(list) {
+  const groups = list.filter(isGroup).length;
+  const rest = [list.some((e) => e.kind === 'programme') && 'programmes', list.some((e) => e.kind === 'resource') && 'reports'].filter(Boolean);
+  if (!rest.length) return plural(groups, 'group');
+  if (list.length === 1) return `1 ${list[0].kind === 'programme' ? 'programme' : 'report'}`;
+  return `${list.length} ${['groups', ...rest].join(', ').replace(/, ([^,]*)$/, ' and $1')}`;
+}
 
 // ---- Search -----------------------------------------------------------------
-// Search reads names and summaries and also every tag (animals, regions, countries, methods, focus, type).
+// Search reads names and summaries and also every tag (animals, places, kinds of work, area, type).
 function indexEntity(e) {
   const parts = [
     e.name, ...(e.aliases || []), e.summary, e.hq, ...(e.countries || []).map(countryName),
@@ -143,6 +162,7 @@ function indexEntity(e) {
     KIND[e.kind], KIND_WORDS[e.kind], e.approach && e.approach !== 'unclear' ? APPROACH[e.approach] : '',
   ];
   e._text = fold(parts.filter(Boolean).join(' '));
+  e._name = fold([e.name, ...(e.aliases || [])].join(' '));
   e._words = [...new Set(e._text.split(/[^a-z0-9]+/).filter((w) => w.length >= 4))];
 }
 
@@ -181,493 +201,558 @@ function matchesQuery(e) {
 }
 
 // ---- Filters ----------------------------------------------------------------
-// 'specific' = tagged with the region (or a part of it); 'wider' = tagged with the region it belongs to;
-// 'global' = worldwide remit. The last two are relevant, but they are labelled so they can't pass as local.
-function regionFit(e, r) {
+// 'specific' = tagged with the place (or a part of it); 'wider' = tagged with the region it belongs to;
+// 'global' = worldwide remit. The last two are left out until asked for, and then labelled.
+function placeFit(e, p) {
   const rs = e.regions || [];
-  if (rs.includes(r)) return 'specific';
-  if (Object.entries(REGION_PARENT).some(([child, parent]) => parent === r && rs.includes(child))) return 'specific';
-  if (REGION_PARENT[r] && rs.includes(REGION_PARENT[r])) return 'wider';
-  if (rs.includes('global')) return 'global';
-  return null;
+  if (isCountry(p)) return (e.countries || []).includes(p) ? 'specific' : rs.includes('global') ? 'global' : null;
+  if (rs.includes(p)) return 'specific';
+  if (Object.entries(REGION_PARENT).some(([child, parent]) => parent === p && rs.includes(child))) return 'specific';
+  if (REGION_PARENT[p] && rs.includes(REGION_PARENT[p])) return 'wider';
+  return rs.includes('global') ? 'global' : null;
 }
-function fitTag(e, r) {
-  const fit = r ? regionFit(e, r) : null;
-  return fit === 'global' ? 'global' : fit === 'wider' ? `${REGION[REGION_PARENT[r]]}-wide` : '';
-}
+const onAnimal = (e, a) => !a || (a === 'aquatic' ? (e.species || []).some((s) => AQUATIC.includes(s)) : (e.species || []).includes(a));
+const animalName = (a) => (a === 'aquatic' ? 'Fish and other aquatic animals' : SPECIES[a]);
 
-function matches(e, { skipTags = false, forceGlobal = false } = {}) {
+// `except` leaves one filter out, to count what each of its options would give.
+function matches(e, { except = '', wide = state.f.wide } = {}) {
   const f = state.f;
   if (!f.direct && isDirect(e)) return false;
-  if (f.aquatic && !isAquatic(e)) return false;
-  if (!skipTags) {
-    if (f.species.size && !(e.species || []).some((s) => f.species.has(s))) return false;
-    if (f.region) {
-      const fit = regionFit(e, f.region);
-      if (!fit || (fit !== 'specific' && !f.incGlobal && !forceGlobal)) return false;
-    }
+  if (f.area && except !== 'area' && e.primary_category !== f.area) return false;
+  if (except !== 'animal' && !onAnimal(e, f.animal)) return false;
+  if (f.work && except !== 'work' && !(e.interventions || []).includes(f.work)) return false;
+  if (f.place && except !== 'place') {
+    const fit = placeFit(e, f.place);
+    if (!fit || (fit !== 'specific' && !wide)) return false;
   }
-  if (f.intervention && !(e.interventions || []).includes(f.intervention)) return false;
-  if (f.kind && e.kind !== f.kind) return false;
-  if (f.q && !matchesQuery(e)) return false;
-  return true;
+  return !f.q || matchesQuery(e);
 }
-function filtersActive() {
-  const f = state.f;
-  return Boolean(f.q || f.species.size || f.region || f.intervention || f.kind || f.aquatic || !f.direct);
-}
-function resetFilters() {
-  Object.assign(state.f, { q: '', species: new Set(), region: '', incGlobal: true, intervention: '', kind: '', aquatic: false, direct: true });
-  state.cell = null;
-}
+const visible = () => state.data.entities.filter((e) => state.f.direct || !isDirect(e));
 
-// Filters live in the link, so a filtered view can be shared and survives a reload.
-function syncUrl() {
-  const f = state.f;
+// ---- Links --------------------------------------------------------------------
+// Every view and filter is a plain link: "?area=funding&animals=pigs#groups".
+function linkTo(view, f = {}) {
   const p = new URLSearchParams();
   if (f.q) p.set('q', f.q);
-  if (f.species.size) p.set('animals', [...f.species].join(','));
-  if (f.region) p.set('region', f.region);
-  if (f.region && !f.incGlobal) p.set('global', '0');
-  if (f.intervention) p.set('method', f.intervention);
-  if (f.kind) p.set('type', f.kind);
-  if (f.aquatic) p.set('scope', 'aquatic');
-  if (!f.direct) p.set('direct', '0');
-  if (state.gridCols === 'methods') p.set('cols', 'methods');
-  if (state.cell) p.set('cell', state.cell.replace('|', '.'));
+  if (f.area) p.set('area', f.area);
+  if (f.animal) p.set('animals', f.animal);
+  if (f.place) p.set(isCountry(f.place) ? 'country' : 'region', f.place);
+  if (f.place && f.wide) p.set('global', '1');
+  if (f.work) p.set('method', f.work);
+  if (f.show) p.set('show', f.show);
   const qs = p.toString();
-  try { history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : '') + location.hash); } catch {}
+  return `${location.pathname}${qs ? `?${qs}` : ''}#${view}`;
 }
 function readUrl() {
   const p = new URLSearchParams(location.search);
   const f = state.f;
   f.q = (p.get('q') || '').slice(0, 120);
-  f.species = new Set((p.get('animals') || '').split(',').filter((s) => SPECIES[s]));
-  f.region = REGION[p.get('region')] ? p.get('region') : '';
-  f.incGlobal = p.get('global') !== '0';
-  f.intervention = INTERVENTION[p.get('method')] ? p.get('method') : '';
-  f.kind = KIND[p.get('type')] ? p.get('type') : '';
-  f.aquatic = p.get('scope') === 'aquatic';
-  if (p.has('direct')) f.direct = p.get('direct') !== '0';
-  else { try { if (localStorage.getItem('amm-direct') === '0') f.direct = false; } catch {} }
-  state.gridCols = p.get('cols') === 'methods' ? 'methods' : 'regions';
-  const cell = (p.get('cell') || '').split('.');
-  state.cell = cell.length === 2 && SPECIES[cell[0]] && (REGION[cell[1]] || INTERVENTION[cell[1]]) ? cell.join('|') : null;
+  f.area = CAT[p.get('area')] ? p.get('area') : '';
+  // Older links could name several animals, or the whole aquatic group as a scope.
+  const animals = (p.get('animals') || '').split(',').filter((s) => SPECIES[s] || s === 'aquatic');
+  f.animal = p.get('scope') === 'aquatic' || (animals.length > 1 && animals.every((s) => AQUATIC.includes(s))) ? 'aquatic' : animals[0] || '';
+  const country = (p.get('country') || '').toUpperCase();
+  f.place = isCountry(country) ? country : REGION[p.get('region')] ? p.get('region') : '';
+  f.wide = p.get('global') === '1';
+  f.work = INTERVENTION[p.get('method')] ? p.get('method') : '';
+  f.show = NEWS.some(([id]) => id && id === p.get('show')) ? p.get('show') : '';
+  if (p.has('direct')) setDirect(p.get('direct') !== '0');
+  else { try { f.direct = localStorage.getItem('amm-direct') !== '0'; } catch {} }
+}
+function setDirect(on) {
+  state.f.direct = on;
+  try { localStorage.setItem('amm-direct', on ? '1' : '0'); } catch {}
+}
+const narrowed = () => { const f = state.f; return Boolean(f.q || f.area || f.animal || f.place || f.work); };
+
+// ---- Shared pieces --------------------------------------------------------------
+function where(e, max = 4) {
+  const cs = (e.countries || []).map(countryName);
+  if (cs.length) return cs.slice(0, max).join(', ') + (cs.length > max ? ` and ${cs.length - max} more` : '');
+  return (e.regions || []).map((r) => REGION[r] || r).join(', ');
+}
+function fitNote(e) {
+  const fit = state.f.place ? placeFit(e, state.f.place) : null;
+  return fit === 'global' ? 'Works worldwide' : fit === 'wider' ? `Works across ${REGION[REGION_PARENT[state.f.place]]}` : '';
+}
+const nameButton = (e) => `<button type="button" class="name" data-id="${esc(e.id)}">${esc(e.name)}</button>`;
+const kindNote = (e) => (e.kind === 'organisation' ? '' : e.kind === 'funder' && e.primary_category === 'funding' ? '' : KIND[e.kind] || '');
+function card(e, { area = true } = {}) {
+  const tags = [kindNote(e), fitNote(e) || where(e)].filter(Boolean).map(esc).join(' · ');
+  return `<li class="card"><h2>${nameButton(e)}</h2>
+    <p class="what">${esc(e.stub ? 'Named in a funding record. Nobody has researched its profile yet.' : cut(e.summary, 190))}</p>
+    <p class="tagline"${area ? ` data-area="${esc(e.primary_category)}"` : ''}>${area ? `<span class="dot"></span>${esc(CAT[e.primary_category]?.label || '')}${tags ? ' · ' : ''}` : ''}${tags}</p></li>`;
+}
+function animalOptions(count) {
+  const f = state.f;
+  const opt = (v, label) => { const n = v ? count(v) : 1; return n || f.animal === v ? `<option value="${v}"${f.animal === v ? ' selected' : ''}>${esc(label)}${v ? ` (${n})` : ''}</option>` : ''; };
+  return opt('', 'Any animal') + opt('aquatic', 'Fish and all aquatic') + Object.keys(SPECIES).map((s) => opt(s, SPECIES[s])).join('');
 }
 
-// ---- Shared pieces ------------------------------------------------------------
-function marker(e, tag = fitTag(e, state.f.region)) {
-  return `<li><button class="marker${e.stub ? ' stub' : ''}" data-id="${esc(e.id)}" title="${esc(KIND[e.kind] || e.kind)}${e.stub ? ' · not yet researched' : ''}">${glyph(e)}<span class="name">${esc(e.name)}</span>${tag ? `<span class="fit">${esc(tag)}</span>` : ''}</button></li>`;
+// ---- Front page: the areas as blocks ----------------------------------------------
+const openCalls = () => state.data.events.filter((ev) => ev.type === 'open_call' && ['open', 'rolling-or-unstated'].includes(ev.call_state));
+function nextDeadline() {
+  return openCalls().map((ev) => ev.deadline).filter(Boolean).sort()[0] || null;
 }
-
-function viewbar(note) {
-  const aq = state.f.aquatic;
-  return `<div class="viewbar">
-    <div class="scope" role="group" aria-label="Scope">
-      <button type="button" data-scope="all" aria-pressed="${!aq}">Whole movement</button>
-      <button type="button" data-scope="aquatic" aria-pressed="${aq}">Fish &amp; aquatic</button>
+// Names people are most likely to know: those with the most records and the widest reach.
+function examples(list) {
+  const reach = (e) => (state.recordCount[e.id] || 0) * 2 + (e.countries || []).length + ((e.regions || []).includes('global') ? 3 : 0);
+  return list.filter((e) => isGroup(e) && e.name.length <= 34).sort((a, b) => reach(b) - reach(a) || byName(a, b)).slice(0, 60).map((e) => e.name);
+}
+function renderHome() {
+  const ents = visible();
+  const by = Object.fromEntries(CATEGORIES.map(([id]) => [id, ents.filter((e) => e.primary_category === id)]));
+  const block = ([id, label, desc]) => {
+    const n = by[id].length;
+    if (!n) return '';
+    const size = n >= 100 ? 'huge' : n >= 30 ? 'big' : '';
+    return `<a class="block ${size}" data-area="${id}" data-n="${n}" href="${esc(linkTo('groups', { area: id }))}">
+      <span class="block-head"><span class="block-name">${esc(label)}</span><span class="num">${n}</span></span>
+      <span class="block-desc">${esc(desc)}</span>
+      ${size ? `<span class="block-names" aria-hidden="true"><span data-names="${esc(JSON.stringify(examples(by[id])))}"></span></span>` : ''}
+    </a>`;
+  };
+  const blocks = [...CATEGORIES].sort((a, b) => by[b[0]].length - by[a[0]].length).map(block).join('');
+  const calls = openCalls().length;
+  const next = nextDeadline();
+  $('#view').innerHTML = `<h1 class="hero">${ents.filter(isGroup).length} groups work for animals. See what each one does.</h1>
+    <div class="starts">
+      <a href="${esc(linkTo('groups'))}"><strong>Find someone to work with</strong><span>Pick an animal, a place and a kind of work.</span></a>
+      <a href="${esc(linkTo('news', { show: 'calls' }))}"><strong>Find funding</strong><span>${calls ? `${plural(calls, 'call')} ${calls === 1 ? 'is' : 'are'} open.${next ? ` The next closes on ${fmtDate(next)}.` : ''}` : 'Funding calls, with deadlines.'}</span></a>
+      <a href="${esc(linkTo('news'))}"><strong>See what changed</strong><span>New grants, laws, reports and launches.</span></a>
     </div>
-    <p class="vnote" role="status">${note}</p>
-  </div>`;
+    <h2 class="areas-title">The movement by area. <span>Bigger means more groups and programmes.</span></h2>
+    <div class="areas">${blocks}</div>
+    ${state.f.direct ? '' : '<p class="hidden-note">Direct action and abolitionist groups are hidden. <button type="button" class="link" data-direct="1">Show them</button></p>'}`;
+  layoutBlocks();
 }
-
-// Says what the list is, and never lets a global group pass as a local one.
-function resultNote(list, what = 'entries') {
-  const f = state.f;
-  const total = state.data.entities.length;
-  const bits = [];
-  if (f.q && queryPlan().fuzzy.length) bits.push(`No exact match for “${esc(queryPlan().fuzzy.join(' '))}”, so close spellings are shown.`);
-  if (f.region) {
-    const all = state.data.entities.filter((e) => matches(e, { forceGlobal: true }));
-    const specific = all.filter((e) => regionFit(e, f.region) === 'specific').length;
-    const wider = all.length - specific;
-    bits.push(`<strong>${specific}</strong> work in ${esc(REGION[f.region])} specifically.`);
-    if (wider) {
-      bits.push(f.incGlobal
-        ? `${wider} more work globally or region-wide. <button class="reset" type="button" data-global="0">Hide those</button>`
-        : `<button class="reset" type="button" data-global="1">Show ${wider} that work globally or region-wide</button>`);
+// A squarified treemap (Bruls, Huizing and van Wijk): lays weights out in a box, in order, as near to squares as it can.
+function treemap(weights, w, h) {
+  const scale = (w * h) / weights.reduce((t, x) => t + x, 0);
+  const areas = weights.map((x) => x * scale);
+  const out = [];
+  let [x, y] = [0, 0];
+  let i = 0;
+  while (i < areas.length) {
+    const side = Math.min(w, h);
+    const worst = (row) => { const sum = row.reduce((t, a) => t + a, 0); return Math.max(...row.map((a) => Math.max((side * side * a) / (sum * sum), (sum * sum) / (side * side * a)))); };
+    const row = [areas[i]];
+    while (i + row.length < areas.length && worst([...row, areas[i + row.length]]) <= worst(row)) row.push(areas[i + row.length]);
+    const thick = row.reduce((t, a) => t + a, 0) / side;
+    let at = 0;
+    for (const a of row) {
+      const len = a / thick;
+      out.push(w >= h ? [x, y + at, thick, len] : [x + at, y, len, thick]);
+      at += len;
     }
-  } else if (filtersActive()) {
-    bits.push(`<strong>${list.length}</strong> of ${total} ${what} match.`);
-  } else {
-    bits.push(`${total} ${what}. A missing name doesn't mean nobody does that work.`);
+    if (w >= h) { x += thick; w -= thick; } else { y += thick; h -= thick; }
+    i += row.length;
   }
-  return bits.join(' ');
+  return out;
+}
+// On a wide screen the size of a block follows its count, damped so the smallest areas stay readable. On a phone the
+// blocks are a plain stack, largest first (styles.css).
+function layoutBlocks() {
+  const box = $('.areas');
+  if (!box) return;
+  const blocks = [...box.querySelectorAll('.block')];
+  const stacked = getComputedStyle(box).display === 'flex';
+  const gap = 8;
+  // Bigger means more, but the smallest areas keep room for their name and count.
+  const sizes = blocks.map((b) => b.dataset.n ** 0.6);
+  const least = sizes.reduce((a, b) => a + b, 0) * 0.036;
+  const rects = stacked ? [] : treemap(sizes.map((n) => Math.max(n, least)), box.clientWidth + gap, box.clientHeight + gap);
+  blocks.forEach((b, k) => {
+    b.classList.remove('tight', 'narrow');
+    b.style.cssText = stacked ? '' : `left:${rects[k][0].toFixed(1)}px;top:${rects[k][1].toFixed(1)}px;width:${(rects[k][2] - gap).toFixed(1)}px;height:${(rects[k][3] - gap).toFixed(1)}px`;
+    // Narrow: the count goes under the name. Tight: the description goes.
+    if (!stacked && rects[k][2] < 230) b.classList.add('narrow');
+    if (b.scrollHeight > b.clientHeight + 1) b.classList.add('tight');
+  });
+  fitNames();
+}
+// Fill each large block with as many whole names as fit.
+function fitNames() {
+  for (const el of document.querySelectorAll('[data-names]')) {
+    const names = JSON.parse(el.dataset.names);
+    const room = el.parentElement.clientHeight;
+    const fits = (n) => { el.textContent = names.slice(0, n).join(', '); return el.scrollHeight <= room + 1; };
+    let lo = 0; let hi = names.length;
+    while (lo < hi) { const mid = Math.ceil((lo + hi) / 2); if (fits(mid)) lo = mid; else hi = mid - 1; }
+    fits(lo);
+  }
 }
 
-const KEY_ORDER = ['organisation', 'programme', 'network', 'funder', 'resource', 'banner'];
-const KEY_LABEL = { organisation: 'Organisation', programme: 'Programme of another organisation', network: 'Network or coalition', funder: 'Funder', resource: 'Resource (report, database, standard)', banner: 'Leaderless banner (not an organisation)' };
-function keyHtml(list) {
-  const kinds = new Set(list.map((e) => e.kind));
-  const items = [
-    ...KEY_ORDER.filter((k) => kinds.has(k)).map((k) => `<span>${glyph({ kind: k })} ${esc(KEY_LABEL[k])}</span>`),
-    list.some((e) => e.stub) ? '<span><span class="stubname">Grey name</span> Named in a grant record; not yet researched</span>' : '',
+// ---- Results: every match, with what it does ----------------------------------------
+function selectBox(id, label, value, options) {
+  return `<label for="${id}">${label}<select id="${id}" data-filter="${id.slice(2)}"${value ? ' class="on"' : ''}>${options}</select></label>`;
+}
+function renderGroups() {
+  const f = state.f;
+  const ents = state.data.entities;
+  const found = ents.filter((e) => matches(e));
+  const q = fold(f.q).trim();
+  const rank = (e) => (q && e._name.includes(q) ? 0 : 1) + (f.place ? { specific: 0, wider: 2, global: 4 }[placeFit(e, f.place)] ?? 6 : 0);
+  found.sort((a, b) => rank(a) - rank(b) || Number(a.stub) - Number(b.stub) || byName(a, b));
+  state.list = found.map((e) => e.id);
+
+  const pool = (k) => ents.filter((e) => matches(e, { except: k }));
+  const [forArea, forAnimal, forPlace, forWork] = ['area', 'animal', 'place', 'work'].map(pool);
+  const opt = (v, label, n, cur) => (n || cur === v ? `<option value="${esc(v)}"${cur === v ? ' selected' : ''}>${esc(label)} (${n})</option>` : '');
+  const inPlaceCount = (p) => forPlace.filter((e) => placeFit(e, p) === 'specific').length;
+  const countries = [...new Set(ents.flatMap((e) => e.countries || []).concat(isCountry(f.place) ? [f.place] : []))].sort((a, b) => countryName(a).localeCompare(countryName(b)));
+  const boxes = [
+    selectBox('f-area', 'Area', f.area, `<option value="">Every area</option>${CATEGORIES.map(([id, label]) => opt(id, label, forArea.filter((e) => e.primary_category === id).length, f.area)).join('')}`),
+    selectBox('f-animal', 'Animals', f.animal, animalOptions((s) => forAnimal.filter((e) => onAnimal(e, s)).length)),
+    selectBox('f-place', 'Place', f.place, `<option value="">Any place</option><optgroup label="Regions">${Object.keys(REGION).map((r) => opt(r, REGION[r], inPlaceCount(r), f.place)).join('')}</optgroup><optgroup label="Countries">${countries.map((c) => opt(c, countryName(c), inPlaceCount(c), f.place)).join('')}</optgroup>`),
+    selectBox('f-work', 'Kind of work', f.work, `<option value="">Any kind of work</option>${Object.keys(INTERVENTION).map((w) => opt(w, INTERVENTION[w], forWork.filter((e) => (e.interventions || []).includes(w)).length, f.work)).join('')}`),
   ].join('');
-  return `<details class="key"${isPhone() ? '' : ' open'}><summary>Key</summary><div class="legend">${items}</div></details>`;
+
+  const title = f.area ? CAT[f.area].label : f.q ? `Results for “${f.q}”` : 'Find someone to work with';
+  const lede = f.area ? CAT[f.area].desc + (f.q ? ` Matching “${f.q}”.` : '') : f.q ? '' : 'Pick an animal, a place and a kind of work.';
+  const wider = f.place && f.place !== 'global' ? ents.filter((e) => matches(e, { wide: true })).length - ents.filter((e) => matches(e, { wide: false })).length : 0;
+  const wideBtn = wider ? `<button type="button" class="link" data-wide="${f.wide ? '0' : '1'}">${f.wide ? `Leave out the ${wider} that work worldwide` : `Add ${wider} that work worldwide`}</button>` : '';
+  const fuzzy = f.q ? queryPlan().fuzzy : [];
+  const shown = found.slice(0, state.limit);
+  const clear = '<button type="button" class="link" data-clear>Clear all</button>';
+
+  $('#view').innerHTML = `<a class="crumb" href="${esc(linkTo('home'))}">‹ All areas</a>
+    <div class="bar"${f.area ? ` data-area="${f.area}"` : ''}><h1 class="page-title">${esc(title)}</h1>${lede ? `<p class="lede">${esc(lede)}</p>` : ''}</div>
+    ${f.area === 'direct-action' ? '<p class="note">Listed so the picture is complete. Being on the map is not endorsement, and implies no link to other groups. <button type="button" class="link" data-direct="0">Hide these groups everywhere</button></p>' : ''}
+    <div class="filters">${boxes}</div>
+    <p class="count"><span role="status"><strong>${countLabel(found)}</strong>${f.place ? ` ${esc(inPlace(f.place))}${f.wide && wider ? ' or worldwide' : ''}` : ''}${fuzzy.length ? `. Nothing contains “${esc(fuzzy.join(' '))}”, so close spellings are shown` : ''}</span>
+      ${wideBtn}${narrowed() ? clear : ''}${found.length && !f.q && !f.area && !f.work ? `<a href="${esc(linkTo('world', { animal: f.animal, place: f.place }))}">See the world map</a>` : ''}</p>
+    ${found.length ? `<ul class="cards">${shown.map((e) => card(e, { area: !f.area })).join('')}</ul>` : `<div class="empty"><p><strong>Nobody on the map fits yet.</strong> That can be a real gap, or a gap in the map.</p><p>${clear} or <button type="button" class="link" data-suggest>suggest a group</button>.</p></div>`}
+    ${found.length > shown.length ? `<p class="more-row"><button type="button" class="btn" data-more>Show ${Math.min(24, found.length - shown.length)} more</button></p>` : ''}`;
 }
 
-const emptyHtml = () => '<p class="muted empty">Nothing matches. <button class="reset" type="button" data-clear>Clear search and filters</button></p>';
-
-// ---- Map ----------------------------------------------------------------------
-function renderMap() {
+// ---- World map ------------------------------------------------------------------------
+const level = (n) => (n ? STEPS.findIndex(([a, b]) => n >= a && n <= b) + 1 : 0);
+function renderWorld() {
   const f = state.f;
-  const ents = state.data.entities.filter((e) => matches(e));
-  const rank = (e) => (f.region ? { specific: 0, wider: 1, global: 2 }[regionFit(e, f.region)] ?? 3 : 0);
-  const order = (a, b) => rank(a) - rank(b) || Number(a.stub) - Number(b.stub) || byName(a, b);
-  // On a phone the full map is several screens of names, so sections start closed and show the overview first.
-  const autoOpen = !isPhone() || filtersActive() || ents.length <= 40;
-  const blocks = CATEGORIES.map(([id, label, desc]) => {
-    const primary = ents.filter((e) => e.primary_category === id).sort(order);
-    // Each entry appears once, under its main focus. Its profile lists the other areas it works in.
-    if (!primary.length) return null;
-    const open = state.sectionOpen[id] ?? autoOpen;
-    const wide = primary.length > 24;
-    return { wide, html: `<details class="territory${wide ? ' wide' : ''}" data-cat="${id}"${open ? ' open' : ''}>
-      <summary><h2>${esc(label)}</h2><span class="count">${primary.length}</span></summary>
-      <p class="desc">${esc(desc)}</p>
-      ${id === 'direct-action' ? '<p class="desc review">Included to test coverage. Listing is not endorsement and implies no link to other groups here.</p>' : ''}
-      <ul class="markers">${primary.map((e) => marker(e)).join('')}</ul>
-    </details>` };
-  }).filter(Boolean);
-  // Long sections span the page with their own columns; short ones pack into columns below them.
-  const html = [...blocks.filter((b) => b.wide), ...blocks.filter((b) => !b.wide)].map((b) => b.html).join('');
+  const all = visible().filter((e) => e.kind !== 'resource');
+  const list = all.filter((e) => onAnimal(e, f.animal));
+  const n = {};
+  for (const e of list) for (const c of new Set(e.countries || [])) n[c] = (n[c] || 0) + 1;
+  const picked = isCountry(f.place) ? f.place : '';
+  const chips = ANIMAL_CHIPS.concat(f.animal && !ANIMAL_CHIPS.includes(f.animal) ? [f.animal] : []);
+  const chipLabel = (a) => (a === '' ? 'All animals' : a === 'aquatic' ? 'Fish and aquatic' : a === 'fur-animals' ? 'Fur' : SPECIES[a]);
+  const count = (a) => all.filter((e) => onAnimal(e, a)).length;
+  const total = Object.keys(n).length;
+  const nowhere = list.filter((e) => !(e.countries || []).length).length;
+  const range = ([a, b]) => (b === Infinity ? `${a} or more` : `${a}–${b}`);
 
-  $('#view').innerHTML = `${viewbar(resultNote(ents))}
-    ${ents.length ? `${keyHtml(ents)}<div class="chart">${html}</div>` : emptyHtml()}`;
+  $('#view').innerHTML = `<h1 class="page-title">${esc(countLabel(list))}${f.animal ? ` for ${esc(lower(animalName(f.animal)))}` : ''}, in ${plural(total, 'country', 'countries')}</h1>
+    <div class="chips wide-only" role="group" aria-label="Animals">${chips.map((a) => `<button type="button" class="chip" data-animal="${a}" aria-pressed="${f.animal === a}">${esc(chipLabel(a))} <span>${count(a)}</span></button>`).join('')}</div>
+    <div class="phone-select"><label class="vh" for="w-animal">Animals</label><select id="w-animal" data-filter="animal">${animalOptions(count)}</select></div>
+    <div class="world">
+      <div class="sea">
+        <div class="zooms" role="group" aria-label="Zoom to">${ZOOMS.map(([id, label]) => `<button type="button" data-zoom="${id}" aria-pressed="${state.zoom === id}">${label}</button>`).join('')}</div>
+        <div id="map">${mapSvg(n, picked)}</div>
+        <div class="tip" id="tip" hidden></div>
+        <div class="legend"><span>Working in the country:</span><span><i class="l0"></i>none found</span>${STEPS.map((s, i) => `<span><i class="l${i + 1}"></i>${range(s)}</span>`).join('')}</div>
+        <p class="sea-note">White means we have not found anyone there yet, not that nobody is working there.${nowhere ? ` ${nowhere} more work worldwide or list no country, so they are not on the map.` : ''}</p>
+      </div>
+      <aside class="panel" aria-label="${picked ? esc(countryName(picked)) : 'Countries'}">${picked ? countryPanel(list, picked) : countriesPanel(n)}</aside>
+    </div>`;
+  state.counts = n;
 }
-
-// ---- Coverage grid ----------------------------------------------------------------
-// Animals down the side, regions (or methods) across the top, a count in every cell. Shade = one hue,
-// light to dark; the number is always printed, so shade is never the only way to read a cell.
-function renderCoverage() {
+function mapSvg(n, picked) {
+  const w = state.world;
+  if (!w) return '<p class="loading">Drawing the map…</p>';
+  const [x, y, width] = w.zoom[state.zoom] || w.zoom.world;
+  const r = (4.2 * width) / 1000 + 0.6;
+  const cls = (c) => (c && c === picked ? 'picked' : `l${level(n[c])}`);
+  const land = w.land.map((l) => `<path${l.c ? ` data-c="${l.c}"` : ''} class="${cls(l.c)}" d="${l.d}"/>`);
+  // The chosen country goes last, so its outline is not drawn over by its neighbours.
+  const i = w.land.findIndex((l) => l.c && l.c === picked);
+  if (i >= 0) land.push(land.splice(i, 1)[0]);
+  // Places too small to see get a dot, shown when someone works there, with a larger area to tap.
+  const dots = w.dots.filter((d) => n[d.c] || d.c === picked).map((d) => `<g class="spot" data-c="${d.c}"><circle class="${cls(d.c)}" cx="${d.x}" cy="${d.y}" r="${r.toFixed(2)}"/><circle class="hit" cx="${d.x}" cy="${d.y}" r="${(r * 2).toFixed(2)}"/></g>`);
+  return `<svg viewBox="${x} ${y} ${width} ${(width * 0.49).toFixed(1)}" role="img" aria-label="World map. Darker countries have more groups. The list of countries gives the same information.">${land.join('')}${dots.join('')}</svg>`;
+}
+function countryPanel(list, c) {
   const f = state.f;
-  const byMethod = state.gridCols === 'methods';
-  const colKey = byMethod ? 'interventions' : 'regions';
-  const colDict = byMethod ? INTERVENTION : REGION;
-  const colLabel = (c) => (byMethod ? INTERVENTION[c] : c === 'asia' ? 'Asia-wide' : REGION[c]);
-  const has = (e, key, v) => (e[key] || []).includes(v);
-  const base = state.data.entities.filter((e) => matches(e, { skipTags: true }));
-  const rows = Object.keys(SPECIES).filter((s) => (!f.species.size || f.species.has(s)) && base.some((e) => has(e, 'species', s)));
-  let cols = Object.keys(colDict).filter((c) => base.some((e) => has(e, colKey, c)));
-  if (!byMethod) {
-    const hasGlobal = cols.includes('global');
-    cols = cols.filter((c) => c !== 'global' && (!f.region || c === f.region));
-    if (hasGlobal) cols.push('global');
+  // Those working in the fewest countries first: they know this one best.
+  const here = list.filter((e) => (e.countries || []).includes(c)).sort((a, b) => a.countries.length - b.countries.length || byName(a, b));
+  state.list = here.map((e) => e.id);
+  const max = state.panelAll ? here.length : 6;
+  return `<div class="panel-head" id="panel-head"><div><h2>${esc(countryName(c))}</h2>
+      <p class="panel-note" role="status">${here.length ? `${esc(countLabel(here))}${f.animal ? ` for ${esc(lower(animalName(f.animal)))}` : ''}.${here.length > 2 ? ' The most local come first.' : ''}` : `Nobody found yet${f.animal ? ` for ${esc(lower(animalName(f.animal)))}` : ''}. <button type="button" class="link" data-suggest>Know someone?</button>`}</p></div>
+      <button type="button" class="btn small" data-country="">All countries</button></div>
+    <ul class="rows">${here.slice(0, max).map((e) => `<li>${nameButton(e)}<p class="what">${esc(cut(e.summary, 130))}</p><p class="tagline" data-area="${esc(e.primary_category)}"><span class="dot"></span>${esc(CAT[e.primary_category]?.label || '')}${kindNote(e) ? ` · ${esc(kindNote(e))}` : ''}</p></li>`).join('')}</ul>
+    ${here.length > max ? `<button type="button" class="btn" data-panel-all>Show all ${here.length}</button>` : ''}`;
+}
+function countriesPanel(n) {
+  state.list = [];
+  const top = Object.entries(n).sort((a, b) => b[1] - a[1] || countryName(a[0]).localeCompare(countryName(b[0])));
+  if (!top.length) return '<h2>Countries</h2><p class="panel-note">Nobody on the map works on these animals in a named country yet.</p>';
+  const max = state.panelAll ? top.length : 14;
+  return `<h2>Countries</h2><p class="panel-note">Pick one here or on the map.</p>
+    <div>${top.slice(0, max).map(([c, v]) => `<button type="button" class="country" data-country="${c}"><span>${esc(countryName(c))}</span><i style="width:${Math.max(3, (v / top[0][1]) * 100).toFixed(1)}%"></i><b>${v}</b></button>`).join('')}</div>
+    ${top.length > max ? `<p class="more-row"><button type="button" class="btn" data-panel-all>Show all ${top.length}</button></p>` : ''}`;
+}
+async function loadWorld() {
+  if (state.world || state.worldAsked) return;
+  state.worldAsked = true;
+  try {
+    const r = await fetch('world.json');
+    if (!r.ok) throw new Error(String(r.status));
+    state.world = await r.json();
+  } catch {
+    state.worldAsked = false;
+    if ($('#map')) $('#map').innerHTML = '<p class="loading">The map shapes didn’t load. The country list still works; reload to try again.</p>';
+    return;
   }
-  const cellList = (s, c) => base.filter((e) => has(e, 'species', s) && has(e, colKey, c));
-  const counts = {};
-  let max = 0;
-  for (const s of rows) for (const c of cols) { const n = cellList(s, c).length; counts[`${s}|${c}`] = n; if (n > max) max = n; }
-  const bin = (n) => (n ? Math.max(1, Math.ceil(5 * Math.sqrt(n / max))) : 0);
-  if (state.cell && !(state.cell in counts)) state.cell = null;
-
-  const table = `<div class="grid-wrap"><table class="grid${byMethod ? ' methods' : ''}">
-    <caption class="vh">Number of entries by animal and ${byMethod ? 'method' : 'region'}</caption>
-    <thead><tr><td></td>${cols.map((c) => `<th scope="col"><span>${esc(colLabel(c))}</span></th>`).join('')}</tr></thead>
-    <tbody>${rows.map((s) => `<tr><th scope="row">${esc(SPECIES[s])}</th>${cols.map((c) => {
-      const n = counts[`${s}|${c}`];
-      const names = n ? cellList(s, c).slice(0, 6).map((e) => e.name).join(', ') + (n > 6 ? `, and ${n - 6} more` : '') : 'None in this sample';
-      return `<td><button type="button" class="cell h${bin(n)}" data-cell="${s}|${c}" aria-pressed="${state.cell === `${s}|${c}`}"
-        aria-label="${esc(SPECIES[s])}, ${esc(colLabel(c))}: ${n} ${n === 1 ? 'entry' : 'entries'}" title="${esc(names)}">${n || '·'}</button></td>`;
-    }).join('')}</tr>`).join('')}</tbody>
-  </table></div>
-  <div class="heat-legend" aria-hidden="true"><span>Fewer</span><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i><i class="h5"></i><span>More</span><span class="sep">Empty cell: none in this sample, which is not proof that nobody does that work.</span></div>`;
-
-  let panel = '<p class="muted cellhint">Select a cell to see who is in it.</p>';
-  if (state.cell) {
-    const [s, c] = state.cell.split('|');
-    const list = cellList(s, c).sort(byName);
-    const extra = !byMethod && c !== 'global' ? base.filter((e) => has(e, 'species', s) && !has(e, 'regions', c) && has(e, 'regions', 'global')).sort(byName) : [];
-    panel = `<section class="cellpanel" aria-live="polite">
-      <h2>${esc(SPECIES[s])} · ${esc(colLabel(c))}</h2>
-      ${list.length
-        ? `<p class="vnote">${list.length} ${list.length === 1 ? 'entry is' : 'entries are'} tagged with both.</p><ul class="markers cols">${list.map((e) => marker(e, '')).join('')}</ul>`
-        : '<p class="vnote">Nothing in this sample is tagged with both. That can be a real gap or a gap in the map.</p>'}
-      ${extra.length ? `<h3 class="also">${extra.length} more work on ${esc(SPECIES[s].toLowerCase())} globally</h3><ul class="markers cols">${extra.map((e) => marker(e, 'global')).join('')}</ul>` : ''}
-    </section>`;
-  }
-
-  const seg = (m, l) => `<button type="button" data-cols="${m}" aria-pressed="${state.gridCols === m}">${l}</button>`;
-  $('#view').innerHTML = `${viewbar(`${base.length} entries counted under every animal and ${byMethod ? 'method' : 'region'} they are tagged with.`)}
-    <div class="seg" role="group" aria-label="Columns">${seg('regions', 'By region')}${seg('methods', 'By method')}</div>
-    ${rows.length && cols.length ? table + panel : emptyHtml()}`;
+  if (state.view === 'world') renderWorld();
+}
+// Choosing a country from the list while zoomed elsewhere: zoom out so it can be seen.
+function keepInView(c) {
+  const w = state.world;
+  const shape = $(`#map [data-c="${c}"]`);
+  if (!w || !shape || state.zoom === 'world') return;
+  const b = shape.getBBox();
+  const [x, y, width] = w.zoom[state.zoom];
+  const [cx, cy] = [b.x + b.width / 2, b.y + b.height / 2];
+  if (cx < x || cx > x + width || cy < y || cy > y + width * 0.49) state.zoom = 'world';
 }
 
-// ---- Directory ------------------------------------------------------------------
-function tagList(arr, dict, aqSet) {
-  return `<span class="tags">${(arr || []).map((t) => `<span class="tag${aqSet && aqSet.has(t) ? ' aq' : ''}">${esc(dict[t] || t)}</span>`).join('')}</span>`;
-}
-
-function renderDirectory() {
-  const f = state.f;
-  const [key, dir] = state.dirSort;
-  const val = (e) => (key === 'category' ? CAT[e.primary_category]?.label : key === 'checked' ? e.last_checked || '' : e.name);
-  const all = state.data.entities.filter((e) => matches(e)).sort((a, b) => String(val(a) || '').localeCompare(String(val(b) || '')) * dir || byName(a, b));
-  const rows = all.slice(0, state.dirLimit);
-  const th = (k, label) => `<th scope="col" aria-sort="${key === k ? (dir > 0 ? 'ascending' : 'descending') : 'none'}"><button data-sort="${k}">${label}${key === k ? (dir > 0 ? ' ↑' : ' ↓') : ''}</button></th>`;
-  const opt = (k, d, label) => `<option value="${k}:${d}"${key === k && dir === d ? ' selected' : ''}>${label}</option>`;
-  $('#view').innerHTML = `${viewbar(resultNote(all))}
-    <label class="sortsel">Sort by <select id="dir-sort">${opt('name', 1, 'Name')}${opt('category', 1, 'Main focus')}${opt('checked', -1, 'Most recently checked')}</select></label>
-    ${all.length ? `<div class="table-wrap"><table class="dir">
-      <thead><tr>${th('name', 'Name')}${th('category', 'Main focus')}<th scope="col">Animals</th><th scope="col">Regions</th>${th('checked', 'Last checked')}</tr></thead>
-      <tbody>${rows.map((e) => `<tr>
-        <td><button class="rowlink" data-id="${esc(e.id)}">${esc(e.name)}</button><div class="sub">${esc(KIND[e.kind] || e.kind)}${e.stub ? ' · not yet researched' : ''}${e.aliases?.length ? ` · ${esc(e.aliases.slice(0, 2).join(', '))}` : ''}</div></td>
-        <td>${esc(CAT[e.primary_category]?.label || e.primary_category)}</td>
-        <td>${tagList(e.species, SPECIES, AQUATIC)}</td>
-        <td>${tagList(e.regions, REGION)}${fitTag(e, f.region) ? ` <span class="fit">${esc(fitTag(e, f.region))}</span>` : ''}</td>
-        <td class="mono checked">${fmtDate(e.last_checked)}${e.stale ? ' <span class="pill stale">stale</span>' : ''}</td>
-      </tr>`).join('')}</tbody>
-    </table></div>
-    ${all.length > rows.length ? `<p class="more-row"><button class="btn secondary" type="button" data-more="dir">Show ${Math.min(60, all.length - rows.length)} more</button> <span class="muted">${rows.length} of ${all.length} shown</span></p>` : ''}` : emptyHtml()}`;
-}
-
-// ---- Changes -----------------------------------------------------------------------
+// ---- News ---------------------------------------------------------------------------------
 function entityLinks(ids) {
-  return `<span class="entity-links">${(ids || []).map((id) => state.byId[id]).filter(Boolean)
-    .map((e) => `<button class="elink" data-id="${esc(e.id)}">${esc(e.name)}</button>`).join('<span class="muted">·</span>')}</span>`;
+  return (ids || []).map((id) => state.byId[id]).filter(Boolean).map((e) => `<button type="button" class="elink" data-id="${esc(e.id)}">${esc(e.name)}</button>`).join('<span>·</span>');
 }
-
-function changeItems(mode) {
-  const active = filtersActive();
-  const ok = (ids) => !active || ids.some((id) => state.byId[id] && matches(state.byId[id]));
-  const today = new Date().toISOString().slice(0, 10);
-  // Order by when the change became knowable: future-dated records (forthcoming calls, laws taking
-  // effect later) sort by their publication or check date, not by the future date.
-  const items = mode === 'auto'
-    ? (state.data.changes || []).filter((c) => c.meaningful && ok([c.entity_id, ...(c.mentions || [])].filter(Boolean))).map((c) => ({ kind: 'auto', date: c.published || c.first_seen, c }))
-    : state.data.events.filter((ev) => ok(ev.entity_ids)).map((ev) => ({ kind: 'checked', date: ev.event_date && ev.event_date <= today ? ev.event_date : ev.source_published || ev.last_checked || ev.event_date, ev }));
-  return items.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
-}
-
+const today = () => new Date().toISOString().slice(0, 10);
+// Order by when a record became knowable: a law that takes effect next year sorts by its publication or check date.
+const recordDate = (ev) => (ev.event_date && ev.event_date <= today() ? ev.event_date : ev.source_published || ev.last_checked || ev.event_date);
 function monthGroup(d) {
   if (!d) return 'Date not stated';
   if (d.length < 7) return `${d.slice(0, 4)}, month not stated`;
   return new Date(`${d.slice(0, 7)}-01T00:00:00Z`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 }
-function weekGroup(d) {
-  const t = Date.parse(d);
-  if (Number.isNaN(t)) return 'Date not stated';
-  const monday = (ms) => { const x = new Date(ms); x.setUTCHours(0, 0, 0, 0); x.setUTCDate(x.getUTCDate() - ((x.getUTCDay() + 6) % 7)); return x.getTime(); };
-  const weeks = Math.round((monday(Date.now()) - monday(t)) / (7 * 86400000));
-  if (weeks <= 0) return 'This week';
-  if (weeks === 1) return 'Last week';
-  return `Week of ${new Date(monday(t)).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' })}`;
-}
-
-// The three dates every record keeps apart. A date the source doesn't state is left out, not shown as a dash.
-function datesLine(ev) {
-  const today = new Date().toISOString().slice(0, 10);
-  const verb = ev.type === 'open_call' ? (ev.event_date > today ? 'Opens' : 'Listed') : ev.event_date > today ? 'Due' : 'Happened';
+// The three dates every record keeps apart. A date the source doesn't state is left out.
+function datesLine(ev, deadline = true) {
+  const verb = ev.type === 'open_call' ? (ev.event_date > today() ? 'Opens' : 'Listed') : ev.event_date > today() ? 'Due' : 'Happened';
   return [
-    ev.event_date ? `${verb} <span class="mono">${fmtDate(ev.event_date)}</span>` : '',
-    ev.deadline ? `deadline <span class="mono">${fmtDate(ev.deadline)}</span>` : '',
-    ev.source_published ? `source published <span class="mono">${fmtDate(ev.source_published)}</span>` : '',
-    ev.last_checked ? `last checked <span class="mono">${fmtDate(ev.last_checked)}</span>` : '',
-  ].filter(Boolean).join(' · ');
+    deadline && ev.deadline ? `${ev.call_state === 'closed' ? 'Closed' : 'Closes'} ${fmtDate(ev.deadline)}` : '', ev.event_date ? `${verb} ${fmtDate(ev.event_date)}` : '', ev.source_published ? `Source published ${fmtDate(ev.source_published)}` : '',
+    ev.last_checked ? `Last checked ${fmtDate(ev.last_checked)}` : '',
+  ].filter(Boolean).map((x) => `<span>${x}</span>`).join('');
+}
+function whenCell(ev, byDeadline) {
+  if (byDeadline && ev.call_state !== 'closed') {
+    if (!ev.deadline) return `<div class="when">${ev.call_state === 'forthcoming' ? `Opens ${fmtDate(ev.event_date)}` : 'No deadline stated'}</div>`;
+    const days = Math.round((Date.parse(`${ev.deadline}T00:00:00Z`) - Date.parse(`${today()}T00:00:00Z`)) / 86400000);
+    const left = days <= 0 ? 'closes today' : days === 1 ? 'closes tomorrow' : days <= 60 ? `closes in ${days} days` : 'closing date';
+    return `<div class="when${days <= 14 ? ' soon' : ''}">${fmtDate(ev.deadline)}<small>${left}</small></div>`;
+  }
+  return `<div class="when">${fmtDate(byDeadline ? ev.deadline || recordDate(ev) : recordDate(ev))}</div>`;
+}
+function eventRow(ev, { type = true, byDeadline = false } = {}) {
+  const others = (ev.conflicts_with || []).map((id) => state.data.events.find((x) => x.id === id)?.title || id);
+  return `<li class="row">${whenCell(ev, byDeadline)}<div>
+    <h3>${safeUrl(ev.source_url) ? `<a href="${esc(ev.source_url)}" target="_blank" rel="noopener">${esc(ev.title)}</a>` : esc(ev.title)}${ev.amount != null ? ` <span class="money">${money(ev.amount, ev.currency)}</span>` : ''}</h3>
+    ${ev.summary ? `<p>${esc(ev.summary)}</p>` : ''}
+    ${others.length ? `<p class="note">Another source reports this differently: ${others.map(esc).join('; ')}</p>` : ''}
+    <div class="meta">${type ? `<span class="pill">${esc(EVENT_TYPE[ev.type] || ev.type)}</span>` : ''}${ev.status !== 'confirmed' ? `<span class="pill ${ev.status === 'disputed' ? 'bad' : 'warn'}" title="${esc(STATUS_HELP[ev.status] || '')}">${esc(ev.status)}</span>` : ''}${entityLinks(ev.entity_ids)}</div>
+    <div class="meta">${datesLine(ev, !byDeadline)}</div>
+    ${ev.notes ? `<details class="rnote"><summary>Research note</summary>${esc(ev.notes)}</details>` : ''}
+  </div></li>`;
+}
+function postRow(c) {
+  return `<li class="row"><div class="when">${fmtDate(c.published || c.first_seen)}</div><div>
+    <h3>${safeUrl(c.link) ? `<a href="${esc(c.link)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}</h3>
+    ${c.excerpt ? `<p>${esc(cut(c.excerpt, 180))}</p>` : ''}
+    <div class="meta">${c.signal ? `<span class="pill" title="Picked by keyword rules; nobody has checked it">Possibly ${esc(SIGNAL[c.signal] || c.signal)}</span>` : ''}${entityLinks([c.entity_id])}${c.mentions?.length ? `<span>mentions</span>${entityLinks(c.mentions)}` : ''}</div>
+  </div></li>`;
+}
+const section = (title, rows) => (rows.length ? `<h2 class="group-title">${esc(title)}</h2><ul class="plain">${rows.join('')}</ul>` : '');
+function renderNews() {
+  const f = state.f;
+  const show = f.show;
+  const about = (ids) => ids.some((id) => { const e = state.byId[id]; return e && (f.direct || !isDirect(e)) && onAnimal(e, f.animal); });
+  const free = !f.animal && f.direct;
+  const events = state.data.events.filter((ev) => free || about(ev.entity_ids));
+  const posts = (state.data.changes || []).filter((c) => c.meaningful && (free || about([c.entity_id, ...(c.mentions || [])].filter(Boolean))));
+  const inTab = ([id, , types]) => (id === 'posts' ? posts : id === 'calls' ? events.filter((ev) => ev.type === 'open_call' && ev.call_state !== 'closed') : types ? events.filter((ev) => types.includes(ev.type)) : events.filter((ev) => ev.call_state !== 'closed'));
+  const tab = NEWS.find(([id]) => id === show);
+  const items = inTab(tab);
+
+  let body = '';
+  let total = items.length;
+  if (show === 'calls') {
+    const by = (s) => items.filter((ev) => ev.call_state === s).sort((a, b) => String(a.deadline || '9999').localeCompare(String(b.deadline || '9999')));
+    const row = (ev) => eventRow(ev, { type: false, byDeadline: true });
+    const dated = by('open').filter((ev) => ev.deadline);
+    const undated = by('open').filter((ev) => !ev.deadline).concat(by('rolling-or-unstated'));
+    const closed = events.filter((ev) => ev.type === 'open_call' && ev.call_state === 'closed').sort((a, b) => String(b.deadline || '').localeCompare(String(a.deadline || '')));
+    body = section('Open, soonest deadline first', dated.map(row)) + section('Open, no deadline stated', undated.map(row)) + section('Not open yet', by('forthcoming').map(row))
+      + (closed.length ? `<details class="closed-calls"><summary>Closed (${closed.length})</summary><ul class="plain">${closed.map(row).join('')}</ul></details>` : '');
+    total = 0;
+  } else {
+    const date = (x) => (show === 'posts' ? x.published || x.first_seen : recordDate(x));
+    const sorted = [...items].sort((a, b) => String(date(b) || '').localeCompare(String(date(a) || ''))).slice(0, state.limit);
+    const groups = new Map();
+    for (const x of sorted) { const g = monthGroup(date(x)); if (!groups.has(g)) groups.set(g, []); groups.get(g).push(show === 'posts' ? postRow(x) : eventRow(x, { type: !show || show === 'campaigns' })); }
+    body = [...groups].map(([g, rows]) => section(g, rows)).join('');
+  }
+  const calls = openCalls().length;
+  const next = nextDeadline();
+  $('#view').innerHTML = `<h1 class="page-title">News</h1>
+    <p class="lede">${show === 'posts' ? 'Posts from groups’ own feeds, picked out by keyword rules. Nobody has checked them, and some labels will be wrong.' : 'Grants, funding calls, laws, reports and launches, each checked against its source.'}</p>
+    <div class="newsbar"><div class="chips" role="group" aria-label="Show">${NEWS.map((t) => `<button type="button" class="chip" data-show="${t[0]}" aria-pressed="${show === t[0]}">${t[1]} <span>${inTab(t).length}</span></button>`).join('')}</div>
+      <label for="n-animal">Animals <select id="n-animal" data-filter="animal"${f.animal ? ' class="on"' : ''}>${animalOptions((s) => state.data.events.filter((ev) => ev.entity_ids.some((id) => state.byId[id] && onAnimal(state.byId[id], s))).length)}</select></label></div>
+    <div class="news">
+      ${!show && calls && free ? `<a class="callout" href="${esc(linkTo('news', { show: 'calls' }))}">${plural(calls, 'funding call')} ${calls === 1 ? 'is' : 'are'} open${next ? `. The next closes on ${fmtDate(next)}` : ''}.</a>` : ''}
+      ${body || `<div class="empty"><p>${show === 'posts' && !state.live ? 'Posts appear here on the live site.' : 'Nothing here for these animals yet.'}</p></div>`}
+      ${total > state.limit ? `<p class="more-row"><button type="button" class="btn" data-more>Show ${Math.min(24, total - state.limit)} more</button></p>` : ''}
+    </div>`;
 }
 
-function eventRow(ev, sortDate) {
-  const amount = ev.amount != null ? ` · <span class="mono">${money(ev.amount, ev.currency)}</span>` : '';
-  const state_ = ev.call_state ? `<span class="pill ${esc(ev.call_state)}">${ev.call_state === 'rolling-or-unstated' ? 'rolling / no deadline stated' : esc(ev.call_state)}</span>` : '';
-  return `<li class="tl-item">
-    <div class="tl-date">${fmtDate(sortDate || ev.event_date || ev.source_published)}</div>
-    <div>
-      <div class="meta kind"><span class="pill type">${esc(EVENT_TYPE[ev.type] || ev.type)}</span>${ev.status !== 'confirmed' ? `<span class="pill ${esc(ev.status)}" title="${esc(STATUS_HELP[ev.status] || '')}">${esc(ev.status)}</span>` : ''}${state_}</div>
-      <h3>${safeUrl(ev.source_url) ? `<a href="${esc(ev.source_url)}" target="_blank" rel="noopener">${esc(ev.title)}</a>` : esc(ev.title)}${amount}</h3>
-      ${ev.summary ? `<p>${esc(ev.summary)}</p>` : ''}
-      <div class="meta">${entityLinks(ev.entity_ids)}</div>
-      <div class="meta dates">${datesLine(ev)}</div>
-      ${ev.conflicts_with?.length ? `<div class="note review">Another source reports this differently: ${ev.conflicts_with.map((id) => esc(state.data.events.find((x) => x.id === id)?.title || id)).join('; ')}</div>` : ''}
-      ${ev.notes ? `<details class="rnote"><summary>Research note</summary><p>${esc(ev.notes)}</p></details>` : ''}
-    </div></li>`;
-}
-
-function feedRow(c) {
-  const e = state.byId[c.entity_id];
-  return `<li class="tl-item">
-    <div class="tl-date">${fmtDate(c.published || c.first_seen)}</div>
-    <div>
-      ${c.signal ? `<div class="meta kind"><span class="pill auto" title="Picked by keyword rules; nobody has checked it">Possibly: ${esc((SIGNAL[c.signal] || c.signal).toLowerCase())}</span></div>` : ''}
-      <h3>${safeUrl(c.link) ? `<a href="${esc(c.link)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}</h3>
-      ${c.excerpt ? `<p>${esc(c.excerpt.slice(0, 180))}${c.excerpt.length > 180 ? '…' : ''}</p>` : ''}
-      <div class="meta">${e ? `From ${entityLinks([e.id])}` : ''}${c.mentions?.length ? ` · mentions ${entityLinks(c.mentions)}` : ''}${c.species?.length ? ` · ${c.species.map((s) => esc(SPECIES[s] || s)).join(', ')}` : ''}</div>
-    </div></li>`;
-}
-
-function renderChanges() {
-  const mode = state.changesMode;
-  const nChecked = changeItems('checked').length;
-  const nAuto = changeItems('auto').length;
-  const all = changeItems(mode);
-  const items = all.slice(0, state.changesLimit);
-  let last = null;
-  const rows = items.map((i) => {
-    const g = mode === 'auto' ? weekGroup(i.date) : monthGroup(i.date);
-    const head = g !== last ? `<li class="tl-group"><h2>${esc(g)}</h2></li>` : '';
-    last = g;
-    return head + (i.kind === 'checked' ? eventRow(i.ev, i.date) : feedRow(i.c));
-  }).join('');
-  const seg = (m, l) => `<button type="button" data-mode="${m}" aria-pressed="${mode === m}">${l}</button>`;
-  const intro = mode === 'auto'
-    ? 'Posts from organisations’ own feeds, picked out by keyword rules. Nobody has checked them, and some labels will be wrong.'
-    : 'Grants, funding calls, reports and legal developments, each checked against its source.';
-  $('#view').innerHTML = `${viewbar(esc(intro))}
-    <div class="seg" role="group" aria-label="Which changes">${seg('checked', `Checked records (${nChecked})`)}${seg('auto', `Unchecked feed posts (${nAuto})`)}</div>
-    <ul class="timeline">${rows || `<li class="muted empty">${mode === 'auto' && !state.live ? 'Feed posts appear here on the live site.' : 'Nothing matches these filters.'}</li>`}</ul>
-    ${all.length > items.length ? `<p class="more-row"><button class="btn secondary" type="button" data-more="changes">Show ${Math.min(30, all.length - items.length)} more</button> <span class="muted">${items.length} of ${all.length} shown</span></p>` : ''}`;
-}
-
-// ---- About -------------------------------------------------------------------------
+// ---- About ----------------------------------------------------------------------------------
+const refreshDelayed = () => state.live && state.data.refresher?.status === 'degraded';
 function renderAbout() {
   const d = state.data;
   const lr = d.last_refresh;
   const feeds = d.source_health.feeds;
   const pages = d.source_health.total - feeds;
   $('#view').innerHTML = `<div class="prose">
-    <h2>What this is</h2>
-    <p>A working prototype of a field map for the animal movement, modelled on the AISafety.com field map. It shows who works on which animals, where and how, and what has changed recently. Every profile and record links to its sources.</p>
-    <h2>What's in it</h2>
+    <h1 class="page-title">About this map</h1>
+    <p class="lede">Who works for animals, on what and where, and what changed recently. Every profile and record links to its sources. The idea comes from the AISafety.com field map.</p>
+    <h2>What’s in it</h2>
     <ul>
-      <li><strong>In depth:</strong> organisations, programmes, funders and resources working on farmed fish, wild-caught fish, shrimp and other crustaceans, and octopus and other cephalopods.</li>
-      <li><strong>The wider movement:</strong> a lighter sample across every area, so the map shows the overall shape of the field.</li>
-      <li><strong>Funding:</strong> disclosed grants and open funding calls, shown in each profile and on the Changes page.</li>
-      <li><strong>Direct action and abolitionist groups</strong> are included for now so we can see how including them works. Their profiles are encyclopedic only. Being listed is not endorsement and implies no link to anyone else on the map. The filter hides them.</li>
-    </ul>
-    <h2>The four views</h2>
-    <ul>
-      <li><strong>Map:</strong> everyone grouped by main focus. Each entry appears once; its profile lists the other areas it works in.</li>
-      <li><strong>Coverage:</strong> a grid of animals against regions or methods, to see where work overlaps and where the sample is thin.</li>
-      <li><strong>Directory:</strong> one sortable list.</li>
-      <li><strong>Changes:</strong> checked records, and separately the unchecked posts from organisations' feeds.</li>
+      <li>${esc(countLabel(d.entities))}, and ${d.events.length} checked records such as grants, funding calls, laws and reports.</li>
+      <li>Fish and other aquatic animals are covered in most depth. The rest of the movement is a lighter sample.</li>
+      <li>Direct action and abolitionist groups are included for now, to see how that works. Their profiles describe them neutrally. ${state.f.direct ? '<button type="button" class="link" data-direct="0">Hide them</button>' : 'You have hidden them. <button type="button" class="link" data-direct="1">Show them</button>'}</li>
     </ul>
     <h2>How to read it</h2>
     <ul>
-      <li>A missing organisation does not mean nobody does that work. This is a sample.</li>
-      <li>How often an organisation posts says nothing about its activity or effectiveness.</li>
-      <li>A group tagged “global” appears in every region filter, marked <span class="fit">global</span>, so it can't pass as a local group.</li>
-      <li>Every record keeps three dates apart: when something happened, when the source published it and when we last checked it.</li>
-      <li>Grants awarded are kept separate from funding calls, and announced plans separate from active projects. A funding total is not money still available.</li>
-      <li>When sources disagree, both versions are kept and marked <span class="pill disputed">disputed</span>. Profiles not checked in six months are marked stale.</li>
+      <li>A group that is missing here may still exist. This is a sample, not a census.</li>
+      <li>Being listed is not endorsement, and says nothing about how effective a group is or who it works with. Neither does how often it posts.</li>
+      <li>Each group sits in one area, its main one, even when it works in several.</li>
+      <li>When you pick a place, you see the groups that work there. Groups that work worldwide are added only if you ask, and are labelled.</li>
+      <li>Every record keeps three dates apart: when it happened, when the source published it, and when we last checked.</li>
+      <li>Grants already made are kept apart from open calls, and announced plans from active projects. A past grant is not money still available.</li>
+      <li>When sources disagree, both versions stay and are marked <span class="pill bad">disputed</span>.</li>
     </ul>
     <h2>The areas</h2>
-    <ul>${CATEGORIES.map(([, label, desc]) => `<li><strong>${esc(label)}:</strong> ${esc(desc)}</li>`).join('')}</ul>
+    <ul class="arealist">${CATEGORIES.map(([id, label, desc]) => `<li data-area="${id}"><span class="dot"></span><a href="${esc(linkTo('groups', { area: id }))}"><strong>${esc(label)}</strong></a>. ${esc(desc)}</li>`).join('')}</ul>
     <h2>Where the information comes from</h2>
-    <p>Public sources only: organisation websites and RSS feeds, published grant records and public announcements. No Slack or other private community content is used.</p>
-    <p><strong>Checked records</strong> are grants, calls, reports and legal developments checked against a source by a person or a research pass. <strong>Unchecked feed posts</strong> come from organisations' public feeds; keyword rules pick out likely funding news, calls, reports, campaign outcomes, legal news and launches, and nobody has reviewed those picks.</p>
-    <p>${feeds} feeds are checked daily and ${pages} homepages monthly, a few every hour. A source that fails is retried less and less often. ${lr ? `The last check ran ${esc(ago(lr.finished_at))}.` : ''} ${d.source_health.failing} sources are failing at the moment.${refreshDelayed() ? ` <strong>Checks are delayed:</strong> ${esc(d.refresher.detail)}` : ''}</p>
-    <h3>People</h3>
-    <p>The map lists organisations, not individuals, and links only to organisations' own public pages.</p>
+    <p>Public sources only: groups’ websites and news feeds, published grant records and public announcements. No Slack or other private community content is used. The map lists organisations, not individuals.</p>
+    <p>${feeds} feeds are checked daily and ${pages} homepages monthly. ${lr ? `The last check ran ${esc(ago(lr.finished_at))}.` : ''} ${d.source_health.failing} of these sources are failing at the moment, and are retried less and less often.${refreshDelayed() ? ` <span class="delayed">Checks are delayed: ${esc(d.refresher.detail)}</span>` : ''}</p>
     <h2>Corrections</h2>
-    <p>Open any profile and use “Suggest a correction”. Corrections, missing organisations and removal requests go to a review queue, and nothing changes until a maintainer accepts it.</p>
-    <p class="muted mono small">Data: ${d.entities.length} entries · ${d.events.length} records · generated ${fmtDate(d.generated_at, { precise: true })} UTC${d.static ? ' · static snapshot' : ''}</p>
+    <p>Open any profile and choose “Suggest a correction”, or <button type="button" class="link" data-suggest>suggest a group</button>. Suggestions and removal requests go to a review queue; nothing changes until a maintainer accepts it.</p>
   </div>`;
 }
 
-// ---- Profile drawer ----------------------------------------------------------
-function openProfile(id, push = true) {
-  const e = state.byId[id];
-  if (!e) return;
-  if (!state.profile) state.opener = id;
-  state.profile = id;
-  if (push && location.hash !== `#p-${id}`) history.pushState(null, '', `#p-${id}`);
-  const events = state.data.events.filter((ev) => ev.entity_ids.includes(id))
-    .sort((a, b) => String(b.event_date || b.source_published || '').localeCompare(String(a.event_date || a.source_published || '')));
-  const titleCount = {};
-  for (const ev of events) titleCount[ev.title] = (titleCount[ev.title] || 0) + 1;
-  const feed = (state.data.changes || []).filter((c) => c.entity_id === id || (c.mentions || []).includes(id)).slice(0, 6);
-  const programmes = state.data.entities.filter((x) => x.parent_id === id);
-  const parent = e.parent_id && state.byId[e.parent_id];
-  const others = (e.categories || []).slice(1).map((c) => CAT[c]?.label || c);
-  const home = safeUrl(e.website);
-  // Stub notes are build bookkeeping ("referenced by record …"), not something a reader needs.
-  const notes = e.notes && !/^stub:/i.test(e.notes) ? e.notes : '';
-  const countries = (e.countries || []).map(countryName);
-  const checks = (e.monitoring || []).map((m) => `<li><span class="dot ${m.healthy ? (m.last_checked ? 'ok' : '') : 'bad'}"></span>${m.kind === 'feed' ? 'Its news feed' : 'Its homepage'}, checked ${esc(m.cadence)}${m.last_checked ? ` (last ${esc(ago(m.last_checked))})` : ' (not yet)'}${m.error ? `: <span class="err">${esc(m.error)}</span>` : ''}</li>`).join('');
-
+// ---- Profile and suggestion drawer ----------------------------------------------------------
+function openDrawer(html, area) {
   $('#drawer-root').innerHTML = `<div class="scrim" data-close></div>
-  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="p-title" tabindex="-1">
-    <button class="xbtn close" type="button" data-close aria-label="Close profile">×</button>
-    <div class="eyebrow">${esc(KIND[e.kind] || e.kind)} · ${esc(CAT[e.primary_category]?.label || '')}</div>
-    <h2 id="p-title">${esc(e.name)}</h2>
-    ${e.aliases?.length ? `<p class="aka">Also known as ${esc(e.aliases.join(', '))}</p>` : ''}
-    ${isDirect(e) ? '<div class="note review">Included to test coverage. This profile is encyclopedic: it is not endorsement and implies no link to other groups on the map.</div>' : ''}
-    ${e.stub ? '<div class="note">Listed because a grant or funding record names it. Nobody has researched its profile yet.</div>' : ''}
-    ${e.summary ? `<p class="summary">${esc(e.summary)}</p>` : ''}
-    <dl>
-      ${home ? `<dt>Website</dt><dd><a href="${esc(home)}" target="_blank" rel="noopener">${esc(host(home))}</a></dd>` : ''}
-      ${parent ? `<dt>Part of</dt><dd><button class="elink" data-id="${esc(parent.id)}">${esc(parent.name)}</button></dd>` : ''}
-      ${programmes.length ? `<dt>Programmes</dt><dd>${entityLinks(programmes.map((p) => p.id))}</dd>` : ''}
-      ${e.species?.length ? `<dt>Animals</dt><dd>${tagList(e.species, SPECIES, AQUATIC)}</dd>` : ''}
-      ${e.regions?.length ? `<dt>Works in</dt><dd>${tagList(e.regions, REGION)}${countries.length ? `<div class="sub">${esc(countries.join(', '))}</div>` : ''}</dd>` : ''}
-      ${e.interventions?.length ? `<dt>Methods</dt><dd>${tagList(e.interventions, INTERVENTION)}</dd>` : ''}
-      ${others.length ? `<dt>Also works in</dt><dd>${esc(others.join(', '))}</dd>` : ''}
-      ${e.approach && e.approach !== 'unclear' ? `<dt>Stance</dt><dd>${esc(APPROACH[e.approach] || e.approach)}</dd>` : ''}
-      ${e.hq ? `<dt>Based in</dt><dd>${esc(e.hq)}</dd>` : ''}
-      ${e.founded ? `<dt>Founded</dt><dd class="mono">${esc(e.founded)}</dd>` : ''}
-      ${e.status && e.status !== 'active' ? `<dt>Status</dt><dd>${esc(STATUS[e.status] || e.status)}</dd>` : ''}
-    </dl>
-    ${events.length ? `<h3>Grants and other records (${events.length})</h3><ul class="list">${events.map((ev) => `<li>
-      <div class="meta"><span class="pill type">${esc(EVENT_TYPE[ev.type])}</span>${ev.status !== 'confirmed' ? `<span class="pill ${esc(ev.status)}">${esc(ev.status)}</span>` : ''}<span class="mono">${fmtDate(ev.event_date)}</span></div>
-      <div>${safeUrl(ev.source_url) ? `<a href="${esc(ev.source_url)}" target="_blank" rel="noopener">${esc(ev.title)}</a>` : esc(ev.title)}${ev.amount != null ? ` · <span class="mono">${money(ev.amount, ev.currency)}</span>` : ''}</div>
-      ${titleCount[ev.title] > 1 && ev.summary ? `<div class="sub">${esc(ev.summary)}</div>` : ''}
-    </li>`).join('')}</ul>` : ''}
-    ${feed.length ? `<h3>Recent posts from its feed</h3><ul class="list">${feed.map((c) => `<li>
-      <div class="meta"><span class="mono">${fmtDate(c.published || c.first_seen)}</span>${c.entity_id !== id ? '<span>mentions this entry</span>' : ''}</div>
-      <div>${safeUrl(c.link) ? `<a href="${esc(c.link)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}</div></li>`).join('')}</ul>` : ''}
-    <details class="more">
-      <summary>Sources and checks</summary>
-      ${e.sources?.length ? `<ul class="list">${e.sources.map((s) => `<li>${safeUrl(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || host(s.url))}</a>` : esc(s.title || s.url)}
-        <div class="meta">${s.published ? `<span>Published <span class="mono">${fmtDate(s.published)}</span></span>` : ''}${s.accessed ? `<span>Read <span class="mono">${fmtDate(s.accessed)}</span></span>` : ''}</div></li>`).join('')}</ul>` : '<p class="sub">No sources recorded yet.</p>'}
-      <p class="sub">Profile last checked <span class="mono">${fmtDate(e.last_checked)}</span>${e.stale ? ' <span class="pill stale">stale</span>' : ''}</p>
-      ${checks ? `<p class="sub">Kept current by checking:</p><ul class="checks">${checks}</ul>` : ''}
-      ${notes ? `<p class="sub"><strong>Research notes.</strong> ${esc(notes)}</p>` : ''}
-    </details>
-    <details class="more">
-      <summary>Suggest a correction</summary>
-      <form class="correct" id="correct-form" novalidate>
-        <label for="c-kind">What kind of change?
-          <select id="c-kind" name="kind">
-            <option value="correction">Something here is wrong or out of date</option>
-            <option value="missing-entity">A related organisation or programme is missing</option>
-            <option value="removal-request">I represent this organisation and request removal or limits</option>
-            <option value="access-concern">This shares information that shouldn't be public</option>
-          </select></label>
-        <label for="c-field">Which part? <input id="c-field" name="field" placeholder="e.g. summary, region, a grant amount" maxlength="80"></label>
-        <label for="c-note">What should change, and why? <textarea id="c-note" name="note" required minlength="10" maxlength="4000"></textarea></label>
-        <label for="c-evidence">Link to evidence <input id="c-evidence" name="evidence_url" type="url" placeholder="https://"></label>
-        <label for="c-contact">Your email (optional; only maintainers see it) <input id="c-contact" name="contact" maxlength="200" autocomplete="email"></label>
-        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn" type="submit">Send for review</button>
-        <div class="form-msg" id="c-msg" role="status"></div>
-      </form>
-    </details>
-  </aside>`;
-  lockScroll();
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="p-title" tabindex="-1"${area ? ` data-area="${esc(area)}"` : ''}>${html}</aside>`;
+  document.documentElement.classList.add('locked');
   $('.drawer').focus();
-  $('#correct-form').addEventListener('submit', (ev) => submitCorrection(ev, id));
 }
-
-function closeProfile(push = true, restoreFocus = true) {
-  const wasOpen = Boolean(state.profile);
-  state.profile = null;
+function closeDrawer({ restoreFocus = true } = {}) {
+  const open = state.drawer;
+  if (!open) return;
+  state.drawer = null;
   $('#drawer-root').innerHTML = '';
-  lockScroll();
-  if (push && location.hash.startsWith('#p-')) history.pushState(null, '', `#${state.view}`);
-  // Put keyboard focus back on the name that opened the profile, not at the top of the page.
-  if (wasOpen && restoreFocus) {
-    const back = state.opener && $('#view').querySelector(`[data-id="${CSS.escape(state.opener)}"]`);
-    (back || $('#view')).focus({ preventScroll: true });
+  document.documentElement.classList.remove('locked');
+  // Put keyboard focus back on the name that was open, not at the top of the page.
+  if (restoreFocus) {
+    const back = [open, state.opener].map((id) => id && $('#view').querySelector(`[data-id="${CSS.escape(id)}"]`)).find(Boolean);
+    (back || $('#view')).focus({ preventScroll: !back || isInView(back) });
   }
   state.opener = null;
 }
+const isInView = (el) => { const r = el.getBoundingClientRect(); return r.top >= 0 && r.bottom <= window.innerHeight; };
 
-// Tab stays inside the open profile.
+function openProfile(id, { push = true } = {}) {
+  const e = state.byId[id];
+  if (!e) return;
+  // Opening a profile adds one step to the history; moving on to another from inside it does not, so Back closes it.
+  if (push && state.drawer) history.replaceState(history.state, '', `#p-${id}`);
+  else if (push) history.pushState({ profile: true }, '', `#p-${id}`);
+  if (!state.drawer) state.opener = id;
+  state.drawer = id;
+  const f = state.f;
+  const events = state.data.events.filter((ev) => ev.entity_ids.includes(id)).sort((a, b) => String(b.event_date || b.source_published || '').localeCompare(String(a.event_date || a.source_published || '')));
+  const titleCount = {};
+  for (const ev of events) titleCount[ev.title] = (titleCount[ev.title] || 0) + 1;
+  const posts = (state.data.changes || []).filter((c) => c.entity_id === id || (c.mentions || []).includes(id)).slice(0, 6);
+  const programmes = state.data.entities.filter((x) => x.parent_id === id && (f.direct || !isDirect(x)));
+  const parent = e.parent_id && state.byId[e.parent_id];
+  const home = safeUrl(e.website);
+  // Stub notes are build bookkeeping ("referenced by record …"), not something a reader needs.
+  const notes = e.notes && !/^stub:/i.test(e.notes) ? e.notes : '';
+  const list = (arr, dict) => esc((arr || []).map((t) => dict[t] || t).join(', '));
+  const countries = (e.countries || []).map(countryName).join(', ');
+  const checks = (e.monitoring || []).map((m) => `<li>${m.kind === 'feed' ? 'Its news feed' : 'Its homepage'}, ${esc(m.cadence)}${m.last_checked ? `, last ${esc(ago(m.last_checked))}` : ', not yet'}${m.error ? `. Failing: ${esc(m.error)}` : ''}</li>`).join('');
+  const at = state.list.indexOf(id);
+  const step = (i, label, sign) => `<button type="button" class="icon-btn" data-step="${i >= 0 && i < state.list.length ? esc(state.list[i]) : ''}" aria-label="${label}"${i >= 0 && i < state.list.length ? '' : ' disabled'}>${sign}</button>`;
+
+  openDrawer(`<div class="drawer-top">${at >= 0 && state.list.length > 1 ? `${step(at - 1, 'Previous group', '‹')}${step(at + 1, 'Next group', '›')}<span class="place num">${at + 1} of ${state.list.length}</span>` : '<span class="place"></span>'}
+      <button type="button" class="icon-btn x" data-close aria-label="Close">×</button></div>
+    <p class="kind">${esc(KIND[e.kind] || e.kind)} · <a href="${esc(linkTo('groups', { area: e.primary_category }))}">${esc(CAT[e.primary_category]?.label || '')}</a></p>
+    <h2 id="p-title">${esc(e.name)}</h2>
+    ${e.aliases?.length ? `<p class="aka">Also known as ${esc(e.aliases.join(', '))}</p>` : ''}
+    ${e.summary && !e.stub ? `<p class="summary">${esc(e.summary)}</p>` : ''}
+    ${e.stub ? '<p class="note">Listed because a grant or funding record names it. Nobody has researched its profile yet.</p>' : ''}
+    ${isDirect(e) ? '<p class="note">Listed so the picture is complete. That is not endorsement, and implies no link to other groups.</p>' : ''}
+    ${home ? `<a class="btn solid visit" href="${esc(home)}" target="_blank" rel="noopener">Visit ${esc(host(home))}</a>` : ''}
+    <dl>
+      ${parent ? `<dt>Part of</dt><dd>${entityLinks([parent.id])}</dd>` : ''}
+      ${programmes.length ? `<dt>Programmes</dt><dd class="linklist">${entityLinks(programmes.map((p) => p.id))}</dd>` : ''}
+      ${e.species?.length ? `<dt>Animals</dt><dd>${list(e.species, SPECIES)}</dd>` : ''}
+      ${e.interventions?.length ? `<dt>Work</dt><dd>${list(e.interventions, INTERVENTION)}</dd>` : ''}
+      ${countries || e.regions?.length ? `<dt>Works in</dt><dd>${countries ? esc(countries) + ((e.regions || []).includes('global') ? ', and worldwide' : '') : list(e.regions, REGION)}</dd>` : ''}
+      ${e.approach && e.approach !== 'unclear' && !['research', 'neutral-infrastructure'].includes(e.approach) ? `<dt>Stance</dt><dd>${esc(APPROACH[e.approach] || e.approach)}</dd>` : ''}
+      ${e.hq ? `<dt>Based in</dt><dd>${esc(e.hq)}</dd>` : ''}
+      ${e.founded ? `<dt>Founded</dt><dd>${esc(e.founded)}</dd>` : ''}
+      ${e.status && e.status !== 'active' ? `<dt>Status</dt><dd>${esc(STATUS[e.status] || e.status)}</dd>` : ''}
+    </dl>
+    ${events.length ? `<h3>Grants and other records</h3><ul class="rows">${events.map((ev) => `<li>${safeUrl(ev.source_url) ? `<a href="${esc(ev.source_url)}" target="_blank" rel="noopener">${esc(ev.title)}</a>` : esc(ev.title)}${ev.amount != null ? ` <span class="money">${money(ev.amount, ev.currency)}</span>` : ''}
+      ${titleCount[ev.title] > 1 && ev.summary ? `<p class="sub">${esc(ev.summary)}</p>` : ''}
+      <p class="sub">${esc(EVENT_TYPE[ev.type] || ev.type)}, ${fmtDate(ev.event_date || ev.source_published)}${ev.call_state ? ` · ${ev.call_state === 'rolling-or-unstated' ? 'open, no deadline stated' : esc(ev.call_state)}` : ''}${ev.status !== 'confirmed' ? ` · <span class="pill ${ev.status === 'disputed' ? 'bad' : 'warn'}">${esc(ev.status)}</span>` : ''}</p></li>`).join('')}</ul>` : ''}
+    ${posts.length ? `<h3>Recent posts</h3><ul class="rows">${posts.map((c) => `<li>${safeUrl(c.link) ? `<a href="${esc(c.link)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}<p class="sub">${fmtDate(c.published || c.first_seen)}${c.entity_id !== id && state.byId[c.entity_id] ? `, from ${esc(state.byId[c.entity_id].name)}` : ''}</p></li>`).join('')}</ul>` : ''}
+    <details><summary>Sources and checks</summary>
+      ${e.sources?.length ? `<ul class="rows">${e.sources.map((s) => `<li>${safeUrl(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || host(s.url))}</a>` : esc(s.title || s.url)}<p class="sub">${[s.published ? `Published ${fmtDate(s.published)}` : '', s.accessed ? `Read ${fmtDate(s.accessed)}` : ''].filter(Boolean).join(' · ')}</p></li>`).join('')}</ul>` : '<p class="sub">No sources recorded yet.</p>'}
+      <p class="sub">Profile last checked ${fmtDate(e.last_checked)}${e.stale ? ' <span class="pill warn">over six months ago</span>' : ''}</p>
+      ${checks ? `<ul class="sub">${checks}</ul>` : ''}
+      ${notes ? `<p class="note">${esc(notes)}</p>` : ''}
+    </details>
+    <details><summary>Suggest a correction</summary>${suggestForm(e)}</details>`, e.primary_category);
+  $('#correct-form').addEventListener('submit', (ev) => submitCorrection(ev, id));
+}
+
+function suggestForm(e) {
+  return `<form class="correct" id="correct-form" novalidate>
+    ${e ? `<label for="c-kind">What kind of change?<select id="c-kind" name="kind">
+      <option value="correction">Something here is wrong or out of date</option>
+      <option value="missing-entity">A related group or programme is missing</option>
+      <option value="removal-request">I represent this organisation and request removal or limits</option>
+      <option value="access-concern">This shares information that shouldn’t be public</option></select></label>
+    <label for="c-field">Which part?<input id="c-field" name="field" placeholder="For example: summary, region, a grant amount" maxlength="80"></label>` : '<input type="hidden" name="kind" value="missing-entity"><label for="c-field">Name of the group<input id="c-field" name="field" maxlength="80"></label>'}
+    <label for="c-note">${e ? 'What should change, and why?' : 'What does it do, on which animals and where?'}<textarea id="c-note" name="note" required minlength="10" maxlength="4000"></textarea></label>
+    <label for="c-evidence">${e ? 'Link to evidence' : 'Its website'}<input id="c-evidence" name="evidence_url" type="url" placeholder="https://"></label>
+    <label for="c-contact">Your email (optional; only maintainers see it)<input id="c-contact" name="contact" maxlength="200" autocomplete="email"></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn solid" type="submit">Send for review</button>
+    <div class="form-msg" id="c-msg" role="status"></div></form>`;
+}
+function openSuggest() {
+  state.opener = null;
+  state.drawer = '~suggest';
+  openDrawer(`<div class="drawer-top"><span class="place"></span><button type="button" class="icon-btn x" data-close aria-label="Close">×</button></div>
+    <h2 id="p-title">Suggest a group</h2><p class="summary">A maintainer reviews every suggestion before it goes on the map.</p>${suggestForm(null)}`);
+  $('#correct-form').addEventListener('submit', (ev) => submitCorrection(ev, ''));
+}
+
+// Tab stays inside the open drawer.
 function trapTab(ev) {
   const d = $('.drawer');
   if (!d) return;
   // Controls inside a collapsed section still have layout boxes, so test for the closed <details> itself.
   const collapsed = (el) => { const det = el.closest('details:not([open])'); return Boolean(det) && !(el.tagName === 'SUMMARY' && el.parentElement === det); };
-  const items = [...d.querySelectorAll('a[href], button:not([disabled]), input:not([tabindex="-1"]), select, textarea, summary')].filter((el) => !collapsed(el));
+  const items = [...d.querySelectorAll('a[href], button:not([disabled]), input:not([tabindex="-1"]):not([type="hidden"]), select, textarea, summary')].filter((el) => !collapsed(el));
   if (!items.length) return;
   const first = items[0];
   const last = items[items.length - 1];
@@ -680,139 +765,112 @@ async function submitCorrection(ev, entityId) {
   ev.preventDefault();
   const form = ev.target;
   const msg = $('#c-msg');
+  const say = (cls, text) => { msg.className = `form-msg ${cls}`; msg.textContent = text; };
   const body = Object.fromEntries(new FormData(form).entries());
-  body.entity_id = entityId;
-  if ((body.note || '').trim().length < 10) { msg.className = 'form-msg err'; msg.textContent = 'Describe the change in at least 10 characters.'; return; }
-  if (!state.live) { msg.className = 'form-msg err'; msg.textContent = 'This copy of the map is read-only. Corrections can be sent from the deployed site.'; return; }
-  msg.className = 'form-msg'; msg.textContent = 'Sending…';
+  if (entityId) body.entity_id = entityId;
+  if (!entityId && !(body.field || '').trim()) return say('err', 'Give the name of the group.');
+  if ((body.note || '').trim().length < 10) return say('err', entityId ? 'Describe the change in at least 10 characters.' : 'Describe the group in at least 10 characters.');
+  if (!state.live) return say('err', 'This copy of the map is read-only. Suggestions can be sent from the live site.');
+  say('', 'Sending…');
   try {
     const r = await fetch('/api/corrections', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
     const out = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(out.error || `The server answered ${r.status}.`);
     form.reset();
-    msg.className = 'form-msg ok';
-    msg.textContent = `Sent for review (reference #${out.id}). Nothing on the map changes until a maintainer accepts it.`;
+    say('ok', `Sent for review (reference #${out.id}). Nothing on the map changes until a maintainer accepts it.`);
   } catch (err) {
-    msg.className = 'form-msg err';
-    msg.textContent = `Not sent: ${err.message} Try again in a minute.`;
+    say('err', `Not sent: ${err.message} Try again in a minute.`);
   }
 }
 
-// ---- Shell ---------------------------------------------------------------
-const VIEWS = { map: renderMap, coverage: renderCoverage, directory: renderDirectory, changes: renderChanges, about: renderAbout };
+// ---- Moving around ---------------------------------------------------------------------------
+const VIEWS = { home: renderHome, groups: renderGroups, world: renderWorld, news: renderNews, about: renderAbout };
+// Links from before the redesign.
+const OLD_VIEWS = { map: 'home', directory: 'groups', coverage: 'world', changes: 'news' };
+const TITLES = { home: 'Animal Movement Map', groups: 'Find groups', world: 'World map', news: 'News', about: 'About' };
 
-function filtersOpen() { return !$('#filters').classList.contains('collapsed'); }
-// The page behind a profile, or behind the filter sheet on a phone, must not scroll.
-function lockScroll() {
-  document.documentElement.classList.toggle('locked', Boolean(state.profile) || (filtersOpen() && isPhone()));
-}
-function setFiltersOpen(open) {
-  $('#filters').classList.toggle('collapsed', !open);
-  $('#filter-toggle').setAttribute('aria-expanded', String(open));
-  $('#filter-scrim').hidden = !(open && isPhone());
-  lockScroll();
-  if (open && isPhone()) $('#filters').focus({ preventScroll: true });
-}
-
-// Everything on the toolbar that mirrors the filter state: the count, the removable chips, the controls.
-function updateFilterUi() {
+// Draws the view the link describes, unless it is already on screen. Returns whether it drew.
+function draw({ saved = null, force = false } = {}) {
   const f = state.f;
-  const chips = [];
-  for (const s of f.species) chips.push([`species:${s}`, SPECIES[s]]);
-  if (f.region) chips.push(['region', `Region: ${REGION[f.region]}`]);
-  if (f.intervention) chips.push(['intervention', `Method: ${INTERVENTION[f.intervention]}`]);
-  if (f.kind) chips.push(['kind', `Type: ${KIND[f.kind]}`]);
-  if (!f.direct) chips.push(['direct', 'Without direct-action groups']);
-  $('#filter-count').textContent = chips.length ? `(${chips.length})` : '';
-  const box = $('#active-filters');
-  box.hidden = !chips.length || state.view === 'about';
-  box.innerHTML = chips.map(([k, l]) => `<button type="button" class="achip" data-rm="${esc(k)}" aria-label="Remove filter: ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join('')
-    + '<button class="reset" type="button" data-clear>Clear all</button>';
-  document.querySelectorAll('[data-species]').forEach((b) => b.setAttribute('aria-pressed', String(f.species.has(b.dataset.species))));
-  $('#f-region').value = f.region; $('#f-intervention').value = f.intervention; $('#f-kind').value = f.kind;
-  $('#f-direct').checked = f.direct;
-  if ($('#q').value.trim() !== f.q) $('#q').value = f.q;
-  const n = state.data.entities.filter((e) => matches(e)).length;
-  $('#filters-done').textContent = `Show ${n} ${n === 1 ? 'entry' : 'entries'}`;
-}
+  const sig = [state.view, location.search, f.direct].join('|');
+  if (sig === state.sig && !force) return false;
+  const page = [state.view, f.area, f.show].join('|');
+  const newPage = page !== state.page;
+  if (!force) { state.limit = saved?.limit || 24; state.panelAll = false; }
+  if (newPage && state.view === 'world') state.zoom = !f.place || isCountry(f.place) || f.place === 'global' ? 'world' : ZOOM_FOR[f.place] || f.place;
+  state.sig = sig;
+  state.page = page;
+  if (state.view !== 'groups') state.list = [];
 
-function render() {
-  updateFilterUi();
-  document.querySelectorAll('.tabs a').forEach((a) => a.setAttribute('aria-current', a.dataset.view === state.view ? 'page' : 'false'));
-  $('#filter-toggle').hidden = state.view === 'about';
-  if (state.view === 'about' && filtersOpen()) setFiltersOpen(false);
+  const back = focusKey();
   VIEWS[state.view]();
-}
-
-// A filter changed: remember it in the link, then redraw.
-function update() {
-  try { localStorage.setItem('amm-direct', state.f.direct ? '1' : '0'); } catch {}
-  state.dirLimit = 60; state.changesLimit = 30;
-  syncUrl();
-  render();
-}
-
-function route() {
-  const h = location.hash.slice(1);
-  if (h.startsWith('p-')) {
-    if (!state.view) state.view = 'map';
-    render();
-    openProfile(h.slice(2), false);
-    return;
-  }
-  const next = VIEWS[h] ? h : 'map';
-  const changed = next !== state.view;
-  if (changed && filtersOpen() && isPhone()) setFiltersOpen(false);
-  state.view = next;
-  closeProfile(false, !changed);
-  render();
-  // A new view starts at its top, not wherever the last one was scrolled to.
-  if (changed) window.scrollTo(0, 0);
-}
-
-function setupFilters() {
-  const ents = state.data.entities;
-  const present = (key) => new Set(ents.flatMap((e) => e[key] || []));
-  const sp = present('species');
-  $('#species-chips').innerHTML = Object.keys(SPECIES).filter((s) => sp.has(s))
-    .map((s) => `<button type="button" class="chip${AQUATIC.has(s) ? ' water' : ''}" data-species="${s}" aria-pressed="false">${esc(SPECIES[s])}</button>`).join('');
-  const fill = (sel, dict, set) => { $(sel).insertAdjacentHTML('beforeend', Object.keys(dict).filter((k) => set.has(k)).map((k) => `<option value="${k}">${esc(dict[k])}</option>`).join('')); };
-  fill('#f-region', REGION, present('regions'));
-  fill('#f-intervention', INTERVENTION, present('interventions'));
-  fill('#f-kind', KIND, new Set(ents.map((e) => e.kind)));
-
-  $('#species-chips').addEventListener('click', (ev) => {
-    const b = ev.target.closest('[data-species]'); if (!b) return;
-    const s = b.dataset.species;
-    state.f.species.has(s) ? state.f.species.delete(s) : state.f.species.add(s);
-    update();
+  if (state.view === 'world') loadWorld();
+  if (document.activeElement?.id !== 'q' && $('#q').value.trim() !== f.q) $('#q').value = f.q;
+  document.querySelectorAll('[data-nav]').forEach((a) => {
+    const on = a.dataset.nav === state.view || (a.dataset.nav === 'home' && state.view === 'groups');
+    if (on && !a.classList.contains('brand')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
-  let t;
-  $('#q').addEventListener('input', (ev) => { clearTimeout(t); t = setTimeout(() => { state.f.q = ev.target.value.trim(); update(); }, 150); });
-  $('#f-region').addEventListener('change', (ev) => { state.f.region = ev.target.value; state.f.incGlobal = true; update(); });
-  $('#f-intervention').addEventListener('change', (ev) => { state.f.intervention = ev.target.value; update(); });
-  $('#f-kind').addEventListener('change', (ev) => { state.f.kind = ev.target.value; update(); });
-  $('#f-direct').addEventListener('change', (ev) => { state.f.direct = ev.target.checked; update(); });
-  $('#reset').addEventListener('click', () => { resetFilters(); update(); });
-  $('#filter-toggle').addEventListener('click', () => setFiltersOpen(!filtersOpen()));
-  $('#filters-done').addEventListener('click', () => setFiltersOpen(false));
-  $('#filters-close').addEventListener('click', () => setFiltersOpen(false));
-  $('#filter-scrim').addEventListener('click', () => setFiltersOpen(false));
+  const name = state.view === 'groups' && f.area ? CAT[f.area].label : TITLES[state.view];
+  document.title = state.view === 'home' ? name : `${name} · Animal Movement Map`;
+
+  if (newPage) {
+    window.scrollTo(0, saved?.y || 0);
+    if (state.ready && document.activeElement?.id !== 'q') $('#view').focus({ preventScroll: true });
+  } else if (back) $(back)?.focus({ preventScroll: true });
+  state.ready = true;
+  return true;
+}
+// A redraw replaces the control that was used: remember which one, to give it the focus back.
+function focusKey() {
+  const el = document.activeElement;
+  if (!el || !$('#view').contains(el)) return null;
+  if (el.id) return `#${el.id}`;
+  for (const k of ['animal', 'zoom', 'show']) if (el.dataset[k] !== undefined) return `[data-${k}="${CSS.escape(el.dataset[k])}"]`;
+  if (el.dataset.country !== undefined) return el.dataset.country ? '#panel-head .btn' : '.country';
+  if (el.dataset.wide !== undefined) return '[data-wide]';
+  return null;
 }
 
-// The Worker reports whether the hourly refresher is keeping up (src/index.js refresherHealth).
-function refreshDelayed() {
-  return state.live && state.data.refresher?.status === 'degraded';
+function route(saved = null) {
+  readUrl();
+  const h = location.hash.slice(1);
+  const id = h.startsWith('p-') ? h.slice(2) : '';
+  if (id && state.byId[id]) {
+    if (!state.view) state.view = narrowed() ? 'groups' : 'home';
+    draw({ saved });
+    if (state.drawer !== id) openProfile(id, { push: false });
+    return false;
+  }
+  let view = VIEWS[h] ? h : OLD_VIEWS[h] || 'home';
+  if (view === 'home' && narrowed()) view = 'groups';
+  const same = view === state.view;
+  state.view = view;
+  const hadDrawer = Boolean(state.drawer);
+  closeDrawer({ restoreFocus: same });
+  return draw({ saved }) || hadDrawer;
+}
+function go(url, { replace = false } = {}) {
+  if (replace) history.replaceState(history.state, '', url);
+  else {
+    if (!state.drawer) history.replaceState({ ...history.state, y: window.scrollY, limit: state.limit }, '');
+    history.pushState({}, '', url);
+  }
+  if (!route()) window.scrollTo(0, 0);
+}
+const setFilter = (patch, opts) => go(linkTo(state.view, { ...state.f, ...patch }), opts);
+
+function requestClose() {
+  if (!state.drawer) return;
+  if (state.drawer === '~suggest') closeDrawer();
+  else if (history.state?.profile) history.back();
+  else { history.replaceState({}, '', `${location.pathname}${location.search}#${state.view}`); route(); }
 }
 
 function renderFreshness() {
   const d = state.data;
   const lr = d.last_refresh;
-  const health = d.source_health;
-  const delayed = refreshDelayed();
-  const cls = !state.live ? '' : delayed || health.failing > health.total * 0.25 ? 'warn' : 'ok';
-  const when = lr ? `updated ${ago(lr.finished_at)}` : state.live ? 'waiting for the first refresh' : `snapshot from ${fmtDate(d.generated_at)}`;
-  $('#freshness').innerHTML = `<span class="dot ${cls}"></span>${d.entities.length} entries · ${d.events.length} records · ${health.total} public sources monitored · ${esc(when)}${delayed ? ` · <b class="delayed">refresh delayed</b>${d.refresher?.detail ? `: ${esc(d.refresher.detail)}` : ''}` : ''}`;
+  const when = lr ? `Sources last checked ${ago(lr.finished_at)}.` : state.live ? 'Waiting for the first check of sources.' : `Copy from ${fmtDate(d.generated_at)}.`;
+  $('#freshness').innerHTML = `${esc(when)}${refreshDelayed() ? ` <span class="delayed">Checks are delayed${d.refresher?.detail ? `: ${esc(d.refresher.detail)}` : '.'}</span>` : ''}`;
 }
 
 async function load() {
@@ -825,83 +883,115 @@ async function load() {
   return r.json();
 }
 
-function removeFilter(key) {
-  const f = state.f;
-  if (key.startsWith('species:')) f.species.delete(key.slice(8));
-  else if (key === 'region') { f.region = ''; f.incGlobal = true; }
-  else if (key === 'intervention') f.intervention = '';
-  else if (key === 'kind') f.kind = '';
-  else if (key === 'direct') f.direct = true;
+function onClick(ev) {
+  const el = (sel) => ev.target.closest(sel);
+  const plain = ev.button === 0 && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey;
+  if (el('#skip')) { ev.preventDefault(); $('#view').focus(); return; }
+  const a = el('a[href]');
+  if (a) {
+    // Links within the page change the view without a reload; the rest behave as links.
+    const url = new URL(a.href);
+    if (plain && !a.target && url.origin === location.origin && url.pathname === location.pathname && url.hash) { ev.preventDefault(); go(url.href); }
+    return;
+  }
+  const step = el('[data-step]');
+  if (step) {
+    const label = step.getAttribute('aria-label');
+    if (step.dataset.step) { openProfile(step.dataset.step); $(`.drawer [aria-label="${label}"]:not(:disabled)`)?.focus(); }
+    return;
+  }
+  const named = el('[data-id]');
+  if (named) { openProfile(named.dataset.id); return; }
+  if (el('[data-close]')) { requestClose(); return; }
+  if (el('[data-suggest]')) { openSuggest(); return; }
+  if (el('[data-clear]')) { go(linkTo('groups')); return; }
+  const wide = el('[data-wide]');
+  if (wide) { setFilter({ wide: wide.dataset.wide === '1' }, { replace: true }); return; }
+  const direct = el('[data-direct]');
+  if (direct) {
+    setDirect(direct.dataset.direct === '1');
+    if (!state.f.direct && state.f.area === 'direct-action') go(linkTo('home')); else draw({ force: true });
+    return;
+  }
+  const chip = el('[data-animal]');
+  if (chip) { setFilter({ animal: chip.dataset.animal }, { replace: true }); return; }
+  const zoom = el('[data-zoom]');
+  if (zoom) { state.zoom = zoom.dataset.zoom; draw({ force: true }); return; }
+  const country = el('[data-country]') || el('#map [data-c]');
+  if (country) {
+    const c = country.dataset.country ?? country.dataset.c;
+    if (country.dataset.country) keepInView(c);
+    setFilter({ place: c });
+    const head = $('#panel-head');
+    if (head && head.getBoundingClientRect().top > window.innerHeight - 200) head.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    return;
+  }
+  if (el('[data-panel-all]')) { state.panelAll = true; draw({ force: true }); return; }
+  const show = el('[data-show]');
+  if (show) { setFilter({ show: show.dataset.show }); return; }
+  if (el('[data-more]')) {
+    const from = state.limit;
+    state.limit += 24;
+    draw({ force: true });
+    $('#view').querySelectorAll('.card .name, .row h3 a')[from]?.focus({ preventScroll: true });
+  }
+}
+
+function hover(ev) {
+  const tip = $('#tip');
+  if (!tip) return;
+  const shape = ev.pointerType === 'mouse' && ev.target.closest?.('#map [data-c]');
+  tip.hidden = !shape;
+  if (!shape) return;
+  const box = tip.parentElement.getBoundingClientRect();
+  const n = state.counts?.[shape.dataset.c] || 0;
+  tip.textContent = `${countryName(shape.dataset.c)}: ${n || 'none found'}`;
+  tip.style.left = `${Math.min(Math.max(ev.clientX - box.left, 70), box.width - 70)}px`;
+  tip.style.top = `${ev.clientY - box.top}px`;
 }
 
 async function main() {
   try {
     state.data = await load();
   } catch (err) {
-    $('#view').innerHTML = `<div class="banner">The map data didn't load (${esc(err.message)}). Reload the page; if that fails, the data service may be down.</div>`;
-    $('#freshness').textContent = 'Data unavailable';
+    $('#view').innerHTML = `<div class="empty"><p><strong>The map didn’t load.</strong> ${esc(err.message)}</p><p>Reload the page. If that fails, the data service may be down.</p></div>`;
     return;
   }
   state.byId = Object.fromEntries(state.data.entities.map((e) => [e.id, e]));
+  state.recordCount = {};
   for (const e of state.data.entities) indexEntity(e);
-  for (const ev of state.data.events) ev.call_state = currentCallState(ev);
-  readUrl();
-  setupFilters();
+  for (const ev of state.data.events) {
+    ev.call_state = currentCallState(ev);
+    for (const id of ev.entity_ids) state.recordCount[id] = (state.recordCount[id] || 0) + 1;
+  }
   renderFreshness();
 
-  document.addEventListener('click', (ev) => {
-    const el = (sel) => ev.target.closest(sel);
-    if (el('#skip')) { ev.preventDefault(); $('#view').focus(); return; }
-    // Remember which map sections the reader opened or closed, so a redraw keeps them.
-    const sum = el('.territory > summary');
-    if (sum) { state.sectionOpen[sum.parentElement.dataset.cat] = !sum.parentElement.open; return; }
-    const idEl = el('[data-id]');
-    if (idEl) { ev.preventDefault(); openProfile(idEl.dataset.id); return; }
-    if (el('[data-close]')) { closeProfile(); return; }
-    const sort = el('[data-sort]');
-    if (sort) { const k = sort.dataset.sort; state.dirSort = [k, state.dirSort[0] === k ? -state.dirSort[1] : 1]; renderDirectory(); return; }
-    const scope = el('[data-scope]');
-    if (scope) { state.f.aquatic = scope.dataset.scope === 'aquatic'; update(); return; }
-    if (el('[data-clear]')) { resetFilters(); update(); return; }
-    const rm = el('[data-rm]');
-    if (rm) { removeFilter(rm.dataset.rm); update(); return; }
-    const glob = el('[data-global]');
-    if (glob) { state.f.incGlobal = glob.dataset.global === '1'; update(); return; }
-    const cell = el('[data-cell]');
-    if (cell) {
-      state.cell = state.cell === cell.dataset.cell ? null : cell.dataset.cell;
-      syncUrl(); renderCoverage();
-      const again = state.cell && $(`[data-cell="${CSS.escape(state.cell)}"]`);
-      if (again) again.focus({ preventScroll: true });
-      if (state.cell) $('.cellpanel')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-      return;
-    }
-    const cols = el('[data-cols]');
-    if (cols) { state.gridCols = cols.dataset.cols; state.cell = null; syncUrl(); renderCoverage(); return; }
-    const more = el('[data-more]');
-    if (more) {
-      if (more.dataset.more === 'dir') { state.dirLimit += 60; renderDirectory(); } else { state.changesLimit += 30; renderChanges(); }
-      return;
-    }
-    const mode = el('[data-mode]');
-    if (mode) { state.changesMode = mode.dataset.mode; state.changesLimit = 30; renderChanges(); }
-  });
+  document.addEventListener('click', onClick);
+  document.addEventListener('pointermove', hover);
   document.addEventListener('change', (ev) => {
-    if (ev.target.id !== 'dir-sort') return;
-    const [k, d] = ev.target.value.split(':');
-    state.dirSort = [k, Number(d)];
-    renderDirectory();
+    const k = ev.target.dataset?.filter;
+    if (k) setFilter(k === 'place' ? { place: ev.target.value, wide: false } : { [k]: ev.target.value }, { replace: true });
   });
   document.addEventListener('keydown', (ev) => {
-    if (ev.key === 'Escape') {
-      if (state.profile) closeProfile();
-      else if (filtersOpen() && isPhone()) setFiltersOpen(false);
-    } else if (ev.key === 'Tab' && state.profile) trapTab(ev);
+    if (ev.key === 'Escape') requestClose();
+    else if (ev.key === 'Tab' && state.drawer) trapTab(ev);
   });
-  window.addEventListener('hashchange', route);
-  // Crossing the phone breakpoint changes the layout (accordion, filter sheet), so redraw.
-  window.matchMedia('(max-width: 640px)').addEventListener('change', () => { setFiltersOpen(false); render(); });
-  route();
+  let typing;
+  $('#q').addEventListener('input', (ev) => {
+    clearTimeout(typing);
+    typing = setTimeout(() => {
+      const q = ev.target.value.trim();
+      if (state.view === 'groups') setFilter({ q }, { replace: true });
+      else if (q) go(linkTo('groups', { q }));
+    }, 150);
+  });
+  window.addEventListener('popstate', (ev) => route(ev.state));
+  window.addEventListener('hashchange', () => route());
+  let resizing;
+  window.addEventListener('resize', () => { cancelAnimationFrame(resizing); resizing = requestAnimationFrame(layoutBlocks); });
+  document.fonts?.ready.then(layoutBlocks);
+  history.scrollRestoration = 'manual';
+  route(history.state);
 }
 
 main();

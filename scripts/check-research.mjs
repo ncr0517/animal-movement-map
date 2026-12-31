@@ -22,7 +22,7 @@ const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } 
 
 const onMap = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/snapshot.json'), 'utf8')).entities;
 const ids = new Map(onMap.map((e) => [e.id, e.id]));
-const names = new Map(onMap.flatMap((e) => [e.name, ...(e.aliases || [])].map((n) => [fold(n), e.id])));
+const names = new Map(onMap.flatMap((e) => [e.name, ...(e.aliases || [])].map((n) => [fold(n), e.id])).filter(([n]) => n)); // a name in another alphabet folds to nothing
 const hosts = new Map(onMap.filter((e) => e.website && !/wikipedia/.test(e.website)).map((e) => [host(e.website), e.id]));
 
 const [entFile, evFile] = process.argv.slice(2);

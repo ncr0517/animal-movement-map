@@ -1,4 +1,4 @@
-// Whether the hourly refresher is keeping up. A stopped refresher must not look like "Live data".
+// Whether the refresher (every 20 minutes) is keeping up. A stopped refresher must not look like "Live data".
 // Reported in /api/snapshot (`refresher`) and /api/health; the page turns its status dot amber on "degraded".
 
 const MINUTE = 60_000;

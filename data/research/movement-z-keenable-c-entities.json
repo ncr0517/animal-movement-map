@@ -1,0 +1,3374 @@
+[
+  {
+    "id": "arusha-society-for-the-protection-of-animals",
+    "name": "Arusha Society for the Protection of Animals",
+    "aliases": [
+      "ASPA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "TZ"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "Animal protection society based in Arusha, Tanzania. It advocates for animal-related public policies, educates the public about animal issues and runs rabies vaccination. Member of the Open Wing Alliance and the Aquatic Animal Alliance.",
+    "website": "https://www.aspa.co.tz/",
+    "hq": "Tanzania",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.aspa.co.tz/",
+        "title": "Arusha Society for the Protection of Animals",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Open Wing Alliance membership is from that alliance's member list. Founding year not stated on the pages read."
+  },
+  {
+    "id": "humane-africa-trust",
+    "name": "Humane Africa Trust",
+    "aliases": [
+      "Humane Africa"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "companion-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZW"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "diet-change",
+      "legislation-policy"
+    ],
+    "approach": "mixed",
+    "summary": "Trust working in Victoria Falls and elsewhere in Zimbabwe. It campaigns against cages for laying hens, promotes plant-based diets, teaches communities the five freedoms of animals and seeks stronger animal protection law.",
+    "website": "https://humaneafricatrust.org.zw/",
+    "hq": "Zimbabwe",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://humaneafricatrust.org.zw/about/",
+        "title": "About Us – Humane Africa Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://humaneafricatrust.org.zw/",
+        "title": "Humane Africa Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Most recent dated activity seen on the site is November 2024. Listed as an Open Wing Alliance member."
+  },
+  {
+    "id": "liberia-animal-welfare-and-conservation-society",
+    "name": "Liberia Animal Welfare and Conservation Society",
+    "aliases": [
+      "LAWCS"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "LR",
+      "GN"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "diet-change"
+    ],
+    "approach": "unclear",
+    "summary": "Animal welfare organisation in Voinjama, Lofa County, Liberia. It runs school kindness clubs and other humane education, promotes plant-based eating and works on dog and donkey welfare, including with donkey owners in Guinea.",
+    "website": "https://liberiaanimalwelfaresociety.org/",
+    "hq": "Liberia",
+    "founded": "2000",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://liberiaanimalwelfaresociety.org/",
+        "title": "Liberia Animal Welfare and Conservation Society",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://liberiaanimalwelfaresociety.org/94-2/",
+        "title": "About Us – LAWCS",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.spcai.org/our-work/shelter-support-fund/shelter-list/liberia-animal-welfare-conservation-society",
+        "title": "Liberia Animal Welfare & Conservation Society – SPCA International",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "SPCA International gives 2000 as the founding year; the organisation's own pages say efforts began in 2000 and one page dates the establishment to late 2001. Newest post seen: August 2026."
+  },
+  {
+    "id": "national-youth-network-on-climate-change-malawi",
+    "name": "National Youth Network on Climate Change",
+    "aliases": [
+      "NYNCC"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "MW"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Malawian youth climate network that also campaigns for cage-free egg production. It trains journalists and students on hen welfare and calls for a review of Malawi's animal protection laws.",
+    "website": null,
+    "hq": "Malawi",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.maravipost.com/malawis-outdated-laws-hindering-animal-welfare-governance-nyncc/",
+        "title": "Malawi's outdated laws hindering animal welfare governance – NYNCC (The Maravi Post)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://atlasmalawi.com/embrace-animal-welfare-malawians-told/",
+        "title": "Embrace animal welfare, Malawians told (Atlas Malawi)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "A climate organisation whose animal work is the cage-free campaign; supported financially by the Open Wing Alliance. No website found, only a Facebook page. Press coverage read dates from 2024."
+  },
+  {
+    "id": "nurture-imvelo-trust",
+    "name": "Nurture Imvelo Trust",
+    "aliases": [
+      "Nature Imvelo Trust"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "companion-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZW"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Zimbabwean animal welfare trust. It runs a campaign and university seminars on battery cages for hens, treats working donkeys and advises their owners, and holds dog rabies vaccination and education drives.",
+    "website": "https://nurtureimveloorg.wordpress.com/",
+    "hq": "Zimbabwe",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://nurtureimveloorg.wordpress.com/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://nurtureimveloorg.wordpress.com/",
+        "title": "Nurture Imvelo Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalcharityevaluators.org/movement-grants/past-movement-grants-recipients/",
+        "title": "Past Movement Grants Recipients – Animal Charity Evaluators",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Received ACE Movement Grants in rounds 6 and 7 (one listed as \"Nature Imvelo Trust\"). Newest blog post: October 2024."
+  },
+  {
+    "id": "rwanda-animal-welfare-organization",
+    "name": "Rwanda Animal Welfare Organization",
+    "aliases": [
+      "RAWO"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "RW"
+    ],
+    "interventions": [
+      "education",
+      "legislation-policy",
+      "public-awareness",
+      "research",
+      "diet-change"
+    ],
+    "approach": "unclear",
+    "summary": "Rwandan NGO that teaches communities the five freedoms of animals and presses for animal welfare to be considered in local and national decisions. It works on farm animals, humane dog population management and plant-based diet education.",
+    "website": "https://rawo.org.rw/",
+    "hq": "Rwanda",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://rawo.org.rw/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://rawo.org.rw/",
+        "title": "Rwanda Animal Welfare Organization",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Registered with the Rwanda Governance Board (certificate dated December 2021)."
+  },
+  {
+    "id": "somali-animal-welfare-society",
+    "name": "Somali Animal Welfare Society",
+    "aliases": [
+      "SAWS"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "SO"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "Somali non-profit that offers rescue, veterinary care and community education on the humane treatment of animals, and advocates for a One Health approach linking animal and human wellbeing.",
+    "website": "https://saws.org.so/",
+    "hq": "Somalia",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://saws.org.so/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://saws.org.so/",
+        "title": "Somali Animal Welfare Society",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://saws.org.so/about-3/",
+        "title": "About – SAWS",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Small organisation (its site reports 56 animals rescued and 15 volunteers). Newest post: December 2024. Listed as an Open Wing Alliance member."
+  },
+  {
+    "id": "safcei",
+    "name": "Southern African Faith Communities' Environment Institute",
+    "aliases": [
+      "SAFCEI",
+      "Cage-Free SA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Multi-faith environmental justice organisation in Southern Africa. Its Animal Justice programme runs Cage-Free SA, which asks the food industry to move to cage-free eggs and seeks an end to cages for laying hens by 2030.",
+    "website": "https://safcei.org/",
+    "hq": "South Africa",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://safcei.org/what-we-do/cage-free",
+        "title": "Animal Justice – SAFCEI",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://safcei.org/",
+        "title": "SAFCEI",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Animal work is one of several programmes (others: energy, food and climate justice). Member of the Aquatic Animal Alliance and Open Wing Alliance."
+  },
+  {
+    "id": "lawyers-for-animal-protection-in-africa",
+    "name": "Lawyers for Animal Protection in Africa",
+    "aliases": [
+      "LAPA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "wild-animals",
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "interventions": [
+      "litigation",
+      "legislation-policy",
+      "capacity-building",
+      "data-tools"
+    ],
+    "approach": "unclear",
+    "summary": "Non-profit registered in Kenya that uses law to advance animal welfare and conservation. It works with communities, enforcement agencies and policymakers and runs a tracking system following wildlife crime cases from seizure to conviction.",
+    "website": "https://lapa.africa/",
+    "hq": "Kenya",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://lapa.africa/about-us/",
+        "title": "About us – Lawyers for Animal Protection in Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://lapa.africa/",
+        "title": "Lawyers for Animal Protection in Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Listed as a World Federation for Animals member and in Animal Advocacy Africa's directory."
+  },
+  {
+    "id": "african-institute-for-animal-welfare",
+    "name": "African Institute for Animal Welfare",
+    "aliases": [
+      "AIFAW"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-fish",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education",
+      "diet-change",
+      "legislation-policy"
+    ],
+    "approach": "mixed",
+    "summary": "Ugandan organisation that works with schools, local governments and health institutions to bring animal welfare into policy and teaching. It advocates a move from battery cages to cage-free egg systems and promotes plant-based meals.",
+    "website": "https://aifaw.org/",
+    "hq": "Uganda",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://aifaw.org/african-institute-for-animal-welfare-approach/",
+        "title": "Our Approach – African Institute for Animal Welfare",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aifaw.org/cage-free-poultry-welfare-program/",
+        "title": "Cage-Free Poultry Welfare Program – African Institute for Animal Welfare",
+        "accessed": "2026-12-30",
+        "published": "2025-01-27"
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The country comes from Animal Advocacy Africa's directory (self-reported). Parts of the website still show theme placeholder text, including a placeholder address."
+  },
+  {
+    "id": "amis-de-lafrique-francophone-benin",
+    "name": "Amis de l'Afrique Francophone – Bénin",
+    "aliases": [
+      "AMAF-BENIN",
+      "AMAF Bénin"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "BJ"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Beninese environment and development NGO. With ACE Movement Grants it trains school cooks in plant-based meals, runs workshops on farmed animals in schools and lobbies local authorities for plant-based options.",
+    "website": "https://amafbj.wixsite.com/amafbj",
+    "hq": "Benin",
+    "founded": "2008",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animalcharityevaluators.org/blog/movement-grants-round-6-update/",
+        "title": "Movement Grants: Round 6 Grantee Updates – Animal Charity Evaluators",
+        "accessed": "2026-12-30",
+        "published": "2024-04-12"
+      },
+      {
+        "url": "https://amafbj.wixsite.com/amafbj/qui-sommes-nous",
+        "title": "Qui sommes-nous – AMAF-BENIN",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalcharityevaluators.org/movement-grants/past-movement-grants-recipients/",
+        "title": "Past Movement Grants Recipients – Animal Charity Evaluators",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Mainly an environment and development organisation; the farmed animal work is the school-meals programme funded in ACE rounds 6 and 7."
+  },
+  {
+    "id": "associacao-vegetariana-angolana",
+    "name": "Associação Vegetariana Angolana",
+    "aliases": [
+      "AVA",
+      "Angolan Vegetarian Association"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "AO"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "Angolan vegetarian association that promotes plant-based eating as healthier and more sustainable. Its listing in Animal Advocacy Africa's directory covers institutional outreach, community building and policy advocacy.",
+    "website": "https://associacaovegangolana.com/",
+    "hq": "Angola",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://associacaovegangolana.com/",
+        "title": "AVA – Associação Vegetariana Angolana",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Only the tagline of the website could be read; activities are as self-reported to the directory. Founding year not verified."
+  },
+  {
+    "id": "awenet-tanzania",
+    "name": "Animal Welfare and Environment Network for Tanzania",
+    "aliases": [
+      "AWENET",
+      "AWANET"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "TZ"
+    ],
+    "interventions": [
+      "public-awareness",
+      "research",
+      "education"
+    ],
+    "approach": "unclear",
+    "summary": "Arusha-based Tanzanian network promoting, advocating for and researching animal welfare and conservation under a One Welfare and One Health approach. It also works on tree planting, healthy diets and pollution.",
+    "website": "https://awanet.org/",
+    "hq": "Tanzania",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://awanet.org/",
+        "title": "AWENET",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://awanet.org/about",
+        "title": "About – AWENET",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalcharityevaluators.org/movement-grants/past-movement-grants-recipients/",
+        "title": "Past Movement Grants Recipients – Animal Charity Evaluators",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The site uses AWENET as the acronym on the domain awanet.org. Received an ACE Movement Grant in round 7. Known gaps listed it as \"AWANET (Tanzania)\"."
+  },
+  {
+    "id": "ashers-farm-sanctuary",
+    "name": "Asher's Farm Sanctuary",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "cows",
+      "pigs",
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "diet-change"
+    ],
+    "approach": "abolitionist",
+    "summary": "Farm animal sanctuary on 8.5 hectares in Pretoria East, South Africa, open to visitors. It houses rescued cows, pigs, chickens, goats and sheep and promotes plant-based living, including through a vegan restaurant on site.",
+    "website": "https://www.ashersfarmsanctuary.org/",
+    "hq": "South Africa",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.ashersfarmsanctuary.org/about",
+        "title": "About – Asher's Farm Sanctuary",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "ippe-asbl",
+    "name": "Initiative pour le Progrès et la Protection de l'Environnement",
+    "aliases": [
+      "IPPE",
+      "IPPE/Asbl",
+      "Association IPPE"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "CD"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Environmental association in Goma, eastern Democratic Republic of the Congo. Alongside conservation education around Virunga National Park, it promotes vegan eating in schools and communities and speaks up for animals affected by conflict.",
+    "website": "https://ippeasbl.wixsite.com/ippe-asbl",
+    "hq": "Democratic Republic of the Congo",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://ippeasbl.wixsite.com/ippe-asbl",
+        "title": "IPPE-RDC",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://ippeasbl.wixsite.com/ippe-asbl/copie-de-accueil",
+        "title": "Association IPPE/Asbl – Présentation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://ippeasbl.wixsite.com/ippe-asbl/club-cpn-gorilla",
+        "title": "Protection and defense of animal welfare – IPPE-RDC",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Registered in Goma in 2015. Animal advocacy is one of several aims."
+  },
+  {
+    "id": "compassion-in-world-farming-southern-africa",
+    "name": "Compassion in World Farming Southern Africa",
+    "aliases": [
+      "CIWF Southern Africa",
+      "Compassion in World Farming Africa"
+    ],
+    "kind": "programme",
+    "parent_id": "compassion-in-world-farming",
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "chickens",
+      "farmed-fish",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "corporate-campaigns",
+      "investigations",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Southern African office of Compassion in World Farming, opened in July 2024. It campaigns against factory farming and joined 35 African NGOs in opposing proposals to standardise battery cages for laying hens across the continent.",
+    "website": "https://ciwf.org/za",
+    "hq": "South Africa",
+    "founded": "2024",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://ciwf.org/za",
+        "title": "CIWF Southern Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Before the office opened, The Humane Education Trust represented CIWF in South Africa."
+  },
+  {
+    "id": "greyton-farm-animal-sanctuary",
+    "name": "Greyton Farm Animal Sanctuary",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "pigs",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "producer-engagement"
+    ],
+    "approach": "mixed",
+    "summary": "Accredited farm animal sanctuary in the Western Cape, South Africa, with about 200 residents. Its Pigs to Plants programme helps small pig farmers switch to growing vegetables and mushrooms, and it teaches humane education in schools.",
+    "website": "https://greytonfarmsanctuary.org/",
+    "hq": "South Africa",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://greytonfarmsanctuary.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://greytonfarmsanctuary.org/our-story/",
+        "title": "Our Story – Greyton Farm Animal Sanctuary",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://sanctuaryfederation.org/sanctuaries/greyton-farm-animal-sanctuary/",
+        "title": "Greyton Farm Animal Sanctuary – Global Federation of Animal Sanctuaries",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Accredited by the Global Federation of Animal Sanctuaries (page shows 21 April 2026). Newest feed item: 2023."
+  },
+  {
+    "id": "luv4all-foundation",
+    "name": "Luv4All Foundation",
+    "aliases": [
+      "LFA",
+      "Luv4all Uganda Foundation",
+      "Love For All Uganda"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "farmed-fish",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG",
+      "ZM"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "farm-practices",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Non-profit in Uganda and Zambia. It runs a fully plant-based primary school, helps schools and hospitals serve plant-based meals, trains drivers in humane handling of farmed animals and teaches fishers about aquatic animals.",
+    "website": "https://www.lfaufoundation.org/",
+    "hq": "Uganda",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.lfaufoundation.org/about-us",
+        "title": "About Us – Luv4All",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.lfaufoundation.org/programs-overview",
+        "title": "Programs Overview – Luv4All",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Its Zambia presence dates from 2026. The Aquatic Animal Alliance page links an older domain (loveforalluganda.org) that did not load."
+  },
+  {
+    "id": "organization-for-creative-impact",
+    "name": "Organization for Creative Impact",
+    "aliases": [
+      "OCI",
+      "Organisation for Creative Impact"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "farmed-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "TZ"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Tanzanian non-profit working in the drought-prone districts of Dodoma and in Singida, mainly on the welfare of working donkeys. With international partners it provides treatment during disease outbreaks and feed during drought.",
+    "website": null,
+    "hq": "Tanzania",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.workinganimals.org/campaigns/urgent-appeal-help-save-donkeys-in-tanzania-2/",
+        "title": "Urgent appeal: Help save donkeys in Tanzania – Working Animals International",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalsfirstaid.org/cause-details/your-help-can-save-1267-starving-donkeys-in-tanzania-act-now",
+        "title": "Your help can save 1267 starving donkeys in Tanzania – Animals First Aid",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No working website found; facts are from two partner charities. The feed support is described in a partner's fundraising appeal."
+  },
+  {
+    "id": "pan-south-africa",
+    "name": "Physicians Association for Nutrition South Africa",
+    "aliases": [
+      "PAN South Africa",
+      "PAN SA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "capacity-building",
+      "legislation-policy"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "South African office of a global medical non-profit. It teaches nutrition to health science students at four universities, promotes healthier hospital food and advocates for plant-forward national dietary guidelines.",
+    "website": "https://www.pan-sa.org/",
+    "hq": "South Africa",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.pan-sa.org/",
+        "title": "PAN South Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.pan-sa.org/impact-southafrica",
+        "title": "Initiatives – PAN South Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "A health organisation: animals are not its stated aim, but it lists itself in Animal Advocacy Africa's directory. The parent, PAN International, is not on the map."
+  },
+  {
+    "id": "podrska-foundation",
+    "name": "Podrska Foundation",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Ugandan foundation that promotes plant-based living and animal rights alongside support for orphans, young people and single mothers. Its Conscious Choices programme advocates free plant-based lunches in schools.",
+    "website": "https://podrskafoundation.org/",
+    "hq": "Uganda",
+    "founded": "2018",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://podrskafoundation.org/about",
+        "title": "Who We Are – Podrska Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://podrskafoundation.org/",
+        "title": "Podrska Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalcharityevaluators.org/movement-grants/past-movement-grants-recipients/",
+        "title": "Past Movement Grants Recipients – Animal Charity Evaluators",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Received an ACE Movement Grant in round 7."
+  },
+  {
+    "id": "quality-life-without-borders",
+    "name": "Quality Life Without Borders",
+    "aliases": [
+      "QLWB"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals",
+      "insects"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "interventions": [
+      "alt-proteins",
+      "diet-change",
+      "capacity-building",
+      "education"
+    ],
+    "approach": "unclear",
+    "summary": "Women-led Kenyan organisation supporting plant-based protein enterprises, training for the sustainable food sector and plant-based nutrition education for low-income households. It also works to protect wild honey bees.",
+    "website": "https://qualitylifewithoutborders.org/",
+    "hq": "Kenya",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://qualitylifewithoutborders.org/about/",
+        "title": "About – Quality Life Without Borders",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://qualitylifewithoutborders.org/programs/",
+        "title": "Programs – Quality Life Without Borders",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalcharityevaluators.org/movement-grants/past-movement-grants-recipients/",
+        "title": "Past Movement Grants Recipients – Animal Charity Evaluators",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Received an ACE Movement Grant in round 6."
+  },
+  {
+    "id": "humane-education-trust",
+    "name": "The Humane Education Trust",
+    "aliases": [
+      "HET",
+      "Animal Voice"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "community-media"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "education",
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "South African trust that develops humane education for schools and publishes the magazine Animal Voice. In December 2025 it made a submission opposing the African Organisation for Standardisation's plan to standardise battery cages.",
+    "website": "https://animalvoice.org/",
+    "hq": "South Africa",
+    "founded": "1998",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animalvoice.org/het--history",
+        "title": "History – The Humane Education Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.animalvoice.org/submission-to-arso",
+        "title": "Submission to ARSO – Animal Voice",
+        "accessed": "2026-12-30",
+        "published": "2025-12-19"
+      },
+      {
+        "url": "https://www.sundaytimes.timeslive.co.za/news/2026-07-13-south-african-activists-fight-for-animals-earns-oxfords-highest-honour/",
+        "title": "South African activist's fight for animals earns Oxford's highest honour – Sunday Times",
+        "accessed": "2026-12-30",
+        "published": "2026-07-13"
+      }
+    ],
+    "notes": "1998 is when the trust says it began raising funds. It has also represented Compassion in World Farming in South Africa."
+  },
+  {
+    "id": "vibrant-vegan-society-of-ghana",
+    "name": "Vibrant Vegan Society of Ghana",
+    "aliases": [
+      "VVESOG",
+      "Vibrant Vegan Association of Ghana"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "GH"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Vegan organisation in Ghana, launched in January 2017, that promotes plant-based diets and vegan living, with an emphasis on young people. It holds public outreach events in Accra with food, talks and performances.",
+    "website": "http://vvesog.org",
+    "hq": "Ghana",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "http://vvesog.org",
+        "title": "Vibrant Vegan Society of Ghana",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://gna.org.gh/2023/12/coalition-for-cruelty-free-africa-supports-vibrant-vegan-societys-plant-based-outreach/",
+        "title": "Coalition For Cruelty Free Africa supports Vibrant Vegan Society's Plant-Based outreach – Ghana News Agency",
+        "accessed": "2026-12-30",
+        "published": "2023-12-09"
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Three other Ghanaian directory listings (Accra Animal Save, Plantbased Vegan Market, Animal Rights Organization of Ghana) could not be verified separately and were not added."
+  },
+  {
+    "id": "viva-uganda",
+    "name": "Viva! Uganda",
+    "aliases": [],
+    "kind": "programme",
+    "parent_id": "viva",
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Ugandan non-profit in the Viva! network that promotes plant-based diets. Its projects include vegan school lunches, a university campaign on farmed animals, kindness education for children and support for volunteers protecting mountain gorillas.",
+    "website": "https://viva.ug/",
+    "hq": "Uganda",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://viva.ug/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://viva.ug/about-viva/about-viva-uganda/",
+        "title": "About Viva! Uganda",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://viva.ug/our-projects/",
+        "title": "Our projects – Viva! Uganda",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://viva.org.uk/viva-uganda-projects/",
+        "title": "Viva! Uganda Projects – Viva!",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Leads its own projects; Viva! UK raises funds and provides resources."
+  },
+  {
+    "id": "veghub-zimbabwe",
+    "name": "The VegHub Zimbabwe",
+    "aliases": [
+      "The Veg Hub Zimbabwe",
+      "Veg Hub Zim"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZW"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness",
+      "capacity-building"
+    ],
+    "approach": "abolitionist",
+    "summary": "Zimbabwean organisation that advocates plant-based diets and lower use of animal products. In late 2024 it held a two-day National Vegan Indaba bringing together advocates, nutritionists and vegans to build a national network.",
+    "website": null,
+    "hq": "Zimbabwe",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://newsday.co.zw/southerneye/local/article/200050614/veg-hub-zim-champions-plant-based-revolution",
+        "title": "Veg Hub Zim champions plant-based revolution – Southern Eye",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://communitypodiumnews.org.zw/seeds-of-change-zimbabwes-vegan-movement-takes-root/",
+        "title": "Seeds of Change: Zimbabwe's Vegan Movement Takes Root – Community Podium News",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No website found. The event was funded by Thrive grants."
+  },
+  {
+    "id": "rukungiri-pamoja-farmers-association",
+    "name": "Rukungiri Pamoja Farmers Association",
+    "aliases": [
+      "RUPFA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "interventions": [
+      "producer-engagement",
+      "diet-change",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "Community organisation in Rukungiri, Uganda, that helps farmers earn a living from crops while promoting compassion for farmed animals. It raises awareness of alternatives to factory farming and trains schools to serve plant-based lunches.",
+    "website": "https://rupfauganda.org/",
+    "hq": "Uganda",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://rupfauganda.org/",
+        "title": "RUPFA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://rupfauganda.org/index.php/about-us/",
+        "title": "About Us – RUPFA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "earn-africa",
+    "name": "EARN Africa",
+    "aliases": [
+      "Effective Animal Researchers Network Africa"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "welfare-science",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [],
+    "interventions": [
+      "research",
+      "capacity-building"
+    ],
+    "approach": "research",
+    "summary": "Pan-African network of researchers working on animal welfare. It holds quarterly online meetings where members share projects and find collaborators, and is drawing up a shared list of priority research questions for the region.",
+    "website": null,
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://luma.com/5topqsop",
+        "title": "Effective Animal Researchers Network Africa – Quarterly Meeting (Luma)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for",
+        "title": "Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Grew out of an Animal Advocacy Africa alumni retreat. No standalone website found; the LinkedIn page itself could not be fetched."
+  },
+  {
+    "id": "sanuvia",
+    "name": "Sanuvia",
+    "aliases": [
+      "Sanuvia Food Systems Wellbeing Initiative"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "research"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Nigerian non-profit researching the regulation of industrial livestock farming and seeking policy reform. It interviewed regulators, vets and farmers in 2025 and held a national workshop in Abuja that November.",
+    "website": "https://www.sanuvia.org/",
+    "hq": "Nigeria",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.sanuvia.org/",
+        "title": "Sanuvia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.sanuvia.org/about",
+        "title": "About – Sanuvia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for",
+        "title": "Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Incubated and part-funded by Animal Advocacy Africa, which also reports a later EA Animal Welfare Fund grant. The research results are as reported by Animal Advocacy Africa."
+  },
+  {
+    "id": "action-for-veganism-and-climate",
+    "name": "Action for Veganism and Climate",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness",
+      "research"
+    ],
+    "approach": "unclear",
+    "summary": "Ugandan group, described by The Vegan Society as a think tank, that works on sustainable food systems, farmed animal advocacy and climate action. It encourages restaurants and hotels to add plant-based options through Vegan Restaurant Week.",
+    "website": null,
+    "hq": "Uganda",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.vegansociety.com/news/blog/what-it-be-vegan-uganda",
+        "title": "What is it like to be vegan in Uganda? – The Vegan Society",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No website found, only a LinkedIn page that could not be read."
+  },
+  {
+    "id": "uganda-vegan-society",
+    "name": "Uganda Vegan Society",
+    "aliases": [
+      "Vegan Network Uganda"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens",
+      "farmed-fish"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Grassroots Ugandan non-profit promoting veganism and cage-free farming. It runs vegan school lunch programmes and Vegan Restaurant Week, and advocates for less aquaculture and for plant-based dietary guidelines.",
+    "website": "https://ugandavegansociety.org/",
+    "hq": "Uganda",
+    "founded": "2019",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://ugandavegansociety.org/",
+        "title": "Uganda Vegan Society",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalcharityevaluators.org/movement-grants/past-movement-grants-recipients/",
+        "title": "Past Movement Grants Recipients – Animal Charity Evaluators",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Registered in June 2021 as Vegan Network Uganda. Received an ACE Movement Grant in round 7."
+  },
+  {
+    "id": "eco-space-foundation-uganda",
+    "name": "Eco Space Foundation",
+    "aliases": [
+      "EcoSpace Foundation",
+      "Eco Space Foundation Uganda"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "legislation-policy",
+      "producer-engagement"
+    ],
+    "approach": "abolitionist",
+    "summary": "Grassroots Ugandan organisation promoting veganism, animal rights and food system change since 2023. It runs school vegan clubs, works with restaurants and institutions on plant-based menus and helps people leave animal farming.",
+    "website": "https://www.ecospacefoundation.org/",
+    "hq": "Uganda",
+    "founded": "2023",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.ecospacefoundation.org/",
+        "title": "EcoSpace Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.ecospacefoundation.org/about-us",
+        "title": "About Us – EcoSpace Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.ecospacefoundation.org/programs",
+        "title": "Programs – EcoSpace Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "2023 is the year the site says its work began."
+  },
+  {
+    "id": "vegan-society-of-kenya",
+    "name": "Vegan Society of Kenya",
+    "aliases": [
+      "VSoK",
+      "Kenyan Vegans"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "Volunteer organisation that began in 2013 as Kenyan Vegans and registered under its current name in 2020. It does public outreach on veganism, endorses products and supports people who choose a vegan lifestyle.",
+    "website": "https://vegansocietyofkenya.co.ke/",
+    "hq": "Kenya",
+    "founded": "2013",
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://vegansocietyofkenya.co.ke/about-us/",
+        "title": "About Us – Vegan Society of Kenya",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Newest feed item is from 2021, so the feed is not listed and current activity is unclear."
+  },
+  {
+    "id": "four-paws-south-africa",
+    "name": "FOUR PAWS South Africa",
+    "aliases": [
+      "FOUR PAWS in South Africa"
+    ],
+    "kind": "programme",
+    "parent_id": "four-paws",
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "wild-animals",
+      "pigs",
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "public-awareness",
+      "legislation-policy",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "South African office of FOUR PAWS. It campaigns for a ban on the commercial trade in big cats and, through its LiveKinder campaign and other work, for reform of South Africa's farm animal welfare rules.",
+    "website": "https://www.four-paws.org.za/",
+    "hq": "South Africa",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.four-paws.org.za/campaigns-topics/campaigns",
+        "title": "Our Ongoing Campaigns – FOUR PAWS in South Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.four-paws.org.za/campaigns-topics/topics/farm-animals/world-farm-animals-day-sa-should-ring-in-the-reforms",
+        "title": "World Farm Animal Day: Time for Reform in South Africa – FOUR PAWS",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "the-root-alliance",
+    "name": "The Root Alliance",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "alt-protein"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "GH",
+      "NG"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "alt-proteins",
+      "diet-change"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Works with African governments to draft and adopt national plant-based action plans. It partnered with Ghana's climate change ministry on a draft plan, validated by stakeholders in October 2026, and is repeating the model in Nigeria.",
+    "website": null,
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://kickstartingforgood.org/the-root-alliance/",
+        "title": "The Root Alliance – Kickstarting for Good",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://theghanaianfarmer.org/ghana-must-embrace-local-plant-based-foods-to-cut-import-dependence-minister/",
+        "title": "Ghana must embrace local plant-based foods to cut import dependence – Minister (The Ghanaian Farmer)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Came through the Kickstarting for Good incubator, whose page is the first source. No website of its own was found, and no founding year is stated on the pages read."
+  },
+  {
+    "id": "veterinarians-for-animal-welfare-initiative",
+    "name": "Veterinarians for Animal Welfare Initiative",
+    "aliases": [
+      "VAWI",
+      "VAW Initiative"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "movement-infrastructure"
+    ],
+    "species": [
+      "farmed-animals",
+      "farmed-fish",
+      "companion-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "interventions": [
+      "capacity-building",
+      "education",
+      "research",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Nigerian non-profit advancing animal welfare and One Health through veterinarians. Its projects include a 2023 cage-free campaign with poultry farms in Bauchi, rabies vaccination, and a six-week pilot in 2026 helping vets become advocates.",
+    "website": "https://vawinitiative.org/",
+    "hq": "Nigeria",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://vawinitiative.org/",
+        "title": "Veterinarians for Animal Welfare Initiative",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://manifund.org/projects/building-ai-powered-animal-welfare-advocates-in-nigeria",
+        "title": "Using AI to Train Animal-Welfare Advocates in Nigeria – Manifund",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://africafarmedanimals.info/",
+        "title": "Farmed Animal Advocacy Directory (Animal Advocacy Africa)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The Manifund page is a proposal for AI-supported advocate training that was not funded."
+  },
+  {
+    "id": "kenya-society-for-the-protection-and-care-of-animals",
+    "name": "Kenya Society for the Protection and Care of Animals",
+    "aliases": [
+      "KSPCA",
+      "Kenya SPCA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "policy-law"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "interventions": [
+      "humane-slaughter",
+      "investigations",
+      "education",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Kenyan animal welfare charity with bases in Nairobi, Naivasha, Nanyuki, Watamu and Mombasa. It rescues animals, investigates cruelty and monitors more than 100 slaughterhouses a year, training staff and supplying humane slaughter equipment.",
+    "website": "https://kspca.or.ke/",
+    "hq": "Kenya",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://kspca.or.ke/about-us/",
+        "title": "About – KSPCA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://kspca.or.ke/humane-slaughter/",
+        "title": "Humane Slaughter – KSPCA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Established \"over a century ago\"; no year on the pages read. Its former domain kspca-kenya.org now shows gambling content: do not link to it."
+  },
+  {
+    "id": "uganda-society-for-the-protection-and-care-of-animals",
+    "name": "Uganda Society for the Protection and Care of Animals",
+    "aliases": [
+      "USPCA",
+      "Uganda SPCA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Kampala charity that runs The Haven, a shelter for more than 350 dogs and cats. Its outreach covers animal welfare education, rabies vaccination, spay and neuter clinics and the reporting of cruelty.",
+    "website": "https://www.uganda-spca.org/",
+    "hq": "Uganda",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.uganda-spca.org/",
+        "title": "Uganda SPCA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://kcca.go.ug/kabd/listings/uganda-society-for-the-protection-care-of-animals-uspca",
+        "title": "USPCA – Kampala Capital City Authority directory",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "humane-global-network",
+    "name": "The Humane Global Network",
+    "aliases": [
+      "Humane Global Network"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "diet-change",
+      "protest"
+    ],
+    "approach": "mixed",
+    "summary": "Volunteer-run Nigerian organisation providing humane education in secondary schools through talks, films and student campaigns. It also promotes plant-based diets and environmental awareness.",
+    "website": "http://humaneglobalnetwork.com.ng",
+    "hq": "Nigeria",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "http://humaneglobalnetwork.com.ng",
+        "title": "The Humane Global Network",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://worldanimalday.org/humane-education-in-nigeria",
+        "title": "Humane Education in Nigeria – World Animal Day",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Site pages carry no dates; it is on the Aquatic Animal Alliance member list, but no specific aquatic work was found."
+  },
+  {
+    "id": "beauty-without-cruelty-south-africa",
+    "name": "Beauty Without Cruelty South Africa",
+    "aliases": [
+      "BWC SA",
+      "BWCSA",
+      "Beauty Without Cruelty SA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "animals-in-research",
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "public-awareness",
+      "legislation-policy",
+      "litigation",
+      "protest",
+      "certification-standards"
+    ],
+    "approach": "abolitionist",
+    "summary": "South African animal rights organisation established in 1975. It campaigns against animal testing, factory farming, animal entertainment and the wildlife trade, and endorses cosmetics and household brands that do not test on animals.",
+    "website": "https://bwcsa.co.za/",
+    "hq": "South Africa",
+    "founded": "1975",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://bwcsa.co.za/about",
+        "title": "About Us – Beauty Without Cruelty South Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://bwcsa.co.za/",
+        "title": "Beauty Without Cruelty South Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "ems-foundation",
+    "name": "EMS Foundation",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "litigation",
+      "research",
+      "public-awareness"
+    ],
+    "approach": "abolitionist",
+    "summary": "South African trust that campaigns for wild animals, opposing the live trade, captivity, culling and trophy hunting. It also works for the welfare of children, older people and other vulnerable groups.",
+    "website": "https://emsfoundation.org.za/",
+    "hq": "South Africa",
+    "founded": "2014",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://emsfoundation.org.za/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://emsfoundation.org.za/who-we-are/",
+        "title": "Who We Are – EMS Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://emsfoundation.org.za/projects",
+        "title": "Projects – EMS Foundation",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "damishu-animal-welfare",
+    "name": "Damishu Animal Welfare",
+    "aliases": [
+      "DAW"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ET"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "unclear",
+    "summary": "Ethiopian initiative that uses humane education to encourage care and respect for animals and promotes a legal framework for how animals are treated.",
+    "website": "https://damishuanimalwelfare.com/",
+    "hq": "Ethiopia",
+    "founded": null,
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://damishuanimalwelfare.com",
+        "title": "Damishu Animal Welfare",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The site has no dated content and no second source was found, so current activity is unclear."
+  },
+  {
+    "id": "born-free-ethiopia",
+    "name": "Born Free Ethiopia",
+    "aliases": [
+      "Born Free Foundation Ethiopia",
+      "BFFE",
+      "Ensessa Kotteh"
+    ],
+    "kind": "programme",
+    "parent_id": "born-free-foundation",
+    "categories": [
+      "sanctuary-rescue",
+      "policy-law"
+    ],
+    "species": [
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ET"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education",
+      "capacity-building"
+    ],
+    "approach": "mixed",
+    "summary": "Ethiopian operation of the wildlife charity Born Free, set up in 2008. It runs the Ensessa Kotteh rescue, conservation and education centre near Addis Ababa and helps the wildlife authority tackle illegal trade and keeping of wild animals.",
+    "website": "https://www.bornfree.org.uk/rescue/ensessa-kotteh/",
+    "hq": "Ethiopia",
+    "founded": "2008",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.bornfree.org.uk/rescue/ensessa-kotteh/",
+        "title": "Ensessa Kotteh – Born Free",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.bornfree.org.uk/news/born-free-receives-award-from-president-of-ethiopia/",
+        "title": "Born Free receives award from President of Ethiopia",
+        "accessed": "2026-12-30",
+        "published": "2026-08-07"
+      },
+      {
+        "url": "http://bornfree.org.uk/about-us/born-free-ethiopia",
+        "title": "Born Free Ethiopia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "mawa-morocco",
+    "name": "Association Marocaine pour le Bien-être Animal",
+    "aliases": [
+      "MAWA",
+      "Moroccan Animal Welfare Association"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals",
+      "companion-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "MA"
+    ],
+    "interventions": [
+      "farm-practices",
+      "research",
+      "education",
+      "legislation-policy"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Moroccan animal welfare association with two priorities: better welfare conditions in livestock farming, and ethical, science-based management of stray dogs. It works through research, training, awareness and advocacy.",
+    "website": "https://mawaassociation.org/",
+    "hq": "Morocco",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://mawaassociation.org/",
+        "title": "MAWA – Association Marocaine pour le Bien-être Animal",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Founding date not found and only the home page could be read. \"Moroccan Animal Welfare Association\" is a translation inferred from the acronym."
+  },
+  {
+    "id": "ampana",
+    "name": "Association Marocaine de Protection des Animaux et de la Nature",
+    "aliases": [
+      "AMPANA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "MA"
+    ],
+    "interventions": [
+      "public-awareness",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Moroccan association working for the health and wellbeing of animals, people and the environment under a One Health approach. It promotes trapping, neutering and returning stray animals as an alternative way to manage their numbers.",
+    "website": "https://www.ampana.ma/",
+    "hq": "Morocco",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.ampana.ma/",
+        "title": "AMPANA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The site's feed contains only template posts, so it is not listed."
+  },
+  {
+    "id": "spana-maroc",
+    "name": "Société Protectrice des Animaux et de la Nature (Maroc)",
+    "aliases": [
+      "SPANA du Maroc",
+      "SPANA Maroc",
+      "SPA de Rabat"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "MA"
+    ],
+    "interventions": [
+      "education",
+      "farm-practices"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Moroccan association, first registered in 1959, that runs five centres treating working donkeys, mules and horses owned by people on low incomes. It also works on nature protection and has agreements with government ministries.",
+    "website": "https://www.spana.org.ma/",
+    "hq": "Morocco",
+    "founded": "1959",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.spana.org.ma/bienvenue-a-la-spana-du-maroc.html",
+        "title": "Bienvenue à la SPANA du Maroc",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.spana.org.ma/",
+        "title": "SPANA du Maroc",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "A Moroccan association in its own right; its working-animal funds come mainly from Working Animals International (formerly SPANA, UK), which is not its parent."
+  },
+  {
+    "id": "veg-morocco",
+    "name": "Veg'Morocco",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "MA"
+    ],
+    "interventions": [
+      "diet-change",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "Vegan association founded in Casablanca in June 2019 to raise awareness of plant-based nutrition, animal welfare and ecological living in Morocco.",
+    "website": null,
+    "hq": "Morocco",
+    "founded": "2019",
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://diriddik.ma/ar/associations/vegmorocco",
+        "title": "Veg'Morocco – Diriddik",
+        "accessed": "2026-12-30",
+        "published": "2022-04-18"
+      }
+    ],
+    "notes": "No website found, only a Facebook page; the directory entry dates from 2022, so current activity is unclear."
+  },
+  {
+    "id": "society-for-the-protection-of-animal-rights-in-egypt",
+    "name": "Society for the Protection of Animal Rights in Egypt",
+    "aliases": [
+      "SPARE",
+      "S.P.A.R.E."
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "EG"
+    ],
+    "interventions": [
+      "public-awareness",
+      "legislation-policy",
+      "sanctuary"
+    ],
+    "approach": "mixed",
+    "summary": "Cairo animal protection society founded in 2001. It has run kennels, clinics and neutering for dogs, cats and donkeys and has campaigned on conditions at the Cairo zoo and on private zoos.",
+    "website": "https://sparelives.org/",
+    "hq": "Egypt",
+    "founded": "2001",
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Society_for_Protection_of_Animal_Rights_in_Egypt",
+        "title": "Society for Protection of Animal Rights in Egypt – Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=313158",
+        "title": "Animal rights and tourism – Ahram Online",
+        "accessed": "2026-12-30",
+        "published": "2018-10-12"
+      }
+    ],
+    "notes": "The website is online but in an old format with little readable text; the most recent independent mention read is from 2018, so current activity is unclear."
+  },
+  {
+    "id": "oipa-cameroon",
+    "name": "OIPA Cameroon",
+    "aliases": [
+      "International Organization for Animal Protection Cameroon"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals",
+      "farmed-animals",
+      "wild-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness"
+    ],
+    "approach": "mixed",
+    "summary": "Cameroonian branch of the International Organization for Animal Protection, recognised by the government in January 2017. It works on stray and working animals, wildlife, vaccination drives and community education.",
+    "website": "https://oipacameroon.org/",
+    "hq": "Cameroon",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.oipa.org/international/oipain-cameroon/",
+        "title": "OIPA in Cameroon",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://oipacameroon.org/",
+        "title": "OIPA Cameroon",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The international OIPA is not on the map, so no parent is set. 2017 is the year of official recognition. The site's feed holds template posts and is not listed."
+  },
+  {
+    "id": "catholic-concern-for-animals-cameroon",
+    "name": "Catholic Concern for Animals – Cameroon",
+    "aliases": [
+      "CCA-Cam"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "alt-proteins"
+    ],
+    "approach": "mixed",
+    "summary": "Cameroonian charity that opposes animal cruelty through education, advocacy and community outreach, with a particular interest in companion animals. It also promotes biodiversity and alternative proteins.",
+    "website": "https://cca-cam.org/",
+    "hq": "Cameroon",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://cca-cam.org/",
+        "title": "Catholic Concern for Animals – Cameroon",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://cca-cam.org/about",
+        "title": "About – CCA-Cam",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Despite the name, the site says it is not a Catholic organisation and has no ties to Catholic agencies."
+  },
+  {
+    "id": "comite-de-protection-des-animaux-cote-divoire",
+    "name": "Comité de Protection des Animaux de Côte d'Ivoire",
+    "aliases": [
+      "CPA-CI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "CI"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Animal protection association active across Côte d'Ivoire since 2017. It rescues, treats and rehomes abandoned animals, raises awareness, especially among young people, and lobbies public authorities on animal protection.",
+    "website": "https://www.cpa-ci.com/",
+    "hq": "Côte d'Ivoire",
+    "founded": "2017",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.cpa-ci.com/l-association",
+        "title": "L'association – CPA-CI",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.cpa-ci.com/nos-missions",
+        "title": "Nos Missions – CPA-CI",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "afana-animal-futures",
+    "name": "AFANA Animal Futures",
+    "aliases": [
+      "AFANA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-science"
+    ],
+    "species": [
+      "insects",
+      "farmed-fish",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "interventions": [
+      "research",
+      "producer-engagement"
+    ],
+    "approach": "research",
+    "summary": "Nigerian research organisation founded in 2025 that studies the welfare of farmed animals and invertebrates. Its first funded projects look at farmed insect welfare and at the environmental and antimicrobial-resistance effects of fish farms.",
+    "website": "https://afanaanimals.org/",
+    "hq": "Nigeria",
+    "founded": "2025",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://afanaanimals.org/",
+        "title": "AFANA Animal Futures",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://afanaanimals.org/about",
+        "title": "About AFANA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for",
+        "title": "Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Funding details are as reported by Animal Advocacy Africa: EA Animal Welfare Fund (insects) and an NYU centre (fish farms)."
+  },
+  {
+    "id": "metricfauna",
+    "name": "MetricFauna Research Institute",
+    "aliases": [
+      "MetricFauna"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals",
+      "insects"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [],
+    "interventions": [
+      "research"
+    ],
+    "approach": "research",
+    "summary": "African research organisation that identifies and tests practical ways to improve farmed animal welfare. Early projects examine a planned expansion of the meat company JBS into Nigeria and black soldier fly farming in Kenya.",
+    "website": "https://metricfauna.org/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://metricfauna.org/",
+        "title": "MetricFauna",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for",
+        "title": "Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Headquarters and founding year are not stated on the page read. Project details are from Animal Advocacy Africa's review."
+  },
+  {
+    "id": "effective-animal-advocacy-nigeria",
+    "name": "Effective Animal Advocacy Nigeria",
+    "aliases": [
+      "EAAN"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "interventions": [
+      "capacity-building",
+      "careers-talent",
+      "education",
+      "research"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Builds a community of animal advocates in Nigeria through an introductory fellowship, training and collaboration. It was the local partner for Animal Advocacy Africa's 2026 Nigeria Fellowship.",
+    "website": "https://www.effectiveanimaladvocacynigeria.org/",
+    "hq": "Nigeria",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.effectiveanimaladvocacynigeria.org/",
+        "title": "Effective Animal Advocacy Nigeria",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.effectiveanimaladvocacynigeria.org/about",
+        "title": "About EAAN",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for",
+        "title": "Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Funded by the EA Animal Welfare Fund, according to Animal Advocacy Africa."
+  },
+  {
+    "id": "effective-animal-advocacy-kenya",
+    "name": "Effective Animal Advocacy Kenya",
+    "aliases": [
+      "EAAK"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "movement-infrastructure",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "chickens",
+      "cows"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "interventions": [
+      "capacity-building",
+      "education",
+      "public-awareness",
+      "research"
+    ],
+    "approach": "mixed",
+    "summary": "Kenyan non-profit focused on farmed animals. It trains individuals and institutions, runs community outreach with farmers and educators, and seeks to influence policy on farm animal welfare.",
+    "website": "https://effectiveanimaladvocacykenya.org/",
+    "hq": "Kenya",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://effectiveanimaladvocacykenya.org/",
+        "title": "Effective Animal Advocacy Kenya",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://effectiveanimaladvocacykenya.org/index.php/about-14/",
+        "title": "Our Journey – EAAK",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Only its own site was found as a source. No link to Effective Animal Advocacy Nigeria is stated."
+  },
+  {
+    "id": "integrated-animal-welfare-kenya",
+    "name": "Integrated Animal Welfare",
+    "aliases": [
+      "IAW Kenya"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "chickens",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "farm-practices",
+      "research",
+      "producer-engagement"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Registered Kenyan non-profit that works on animal welfare policy with county and national authorities, helps smallholder poultry cooperatives move to cage-free systems and publishes research on the economics of livestock welfare.",
+    "website": "https://iawelfare.org/",
+    "hq": "Kenya",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://iawelfare.org/",
+        "title": "Integrated Animal Welfare",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Only its own site was found as a source; founding year not stated."
+  },
+  {
+    "id": "animal-advocates-international",
+    "name": "Animal Advocates International",
+    "aliases": [
+      "AAI"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law"
+    ],
+    "species": [
+      "chickens",
+      "pigs",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZW"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "litigation",
+      "public-awareness",
+      "education"
+    ],
+    "approach": "mixed",
+    "summary": "Zimbabwean legal advocacy organisation founded in 2022. It drafts and lobbies for animal protection laws, including a ban on cages, takes on legal cases involving animals and teaches communities about animal law.",
+    "website": "https://animaladvocatesinternational.org/",
+    "hq": "Zimbabwe",
+    "founded": "2022",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://animaladvocatesinternational.org/",
+        "title": "Animal Advocates International",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animaladvocatesinternational.org/our-work/",
+        "title": "Our Work – Animal Advocates International",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animaladvocacyafrica.org/animal-advocates-international",
+        "title": "Animal Advocates International – Animal Advocacy Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://animalcharityevaluators.org/movement-grants/past-movement-grants-recipients/",
+        "title": "Past Movement Grants Recipients – Animal Charity Evaluators",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Received an ACE Movement Grant in round 7."
+  },
+  {
+    "id": "action-for-protection-of-animals-africa",
+    "name": "Action for Protection of Animals Africa",
+    "aliases": [
+      "APAA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "policy-law",
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals",
+      "wild-animals",
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [],
+    "interventions": [
+      "legislation-policy",
+      "capacity-building"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Pan-African organisation working on animals in disasters, dog vaccination and population management, and wildlife. It combines policy work with training and direct response, including rabies control near wildlife areas.",
+    "website": "https://www.actionprotectionanimalsafrica.org/",
+    "hq": null,
+    "founded": null,
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://actionprotectionanimalsafrica.org",
+        "title": "Action for Protection of Animals Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://vc4a.com/ventures/action-for-protection-of-animals-africa/",
+        "title": "Action for Protection of Animals Africa – VC4A",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Headquarters country not stated on the pages read. The site is undated and describes some of the work as planned, so current activity is unclear."
+  },
+  {
+    "id": "my-vegan-africa",
+    "name": "My Vegan Africa",
+    "aliases": [
+      "MVA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "community-media",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "interventions": [
+      "diet-change",
+      "education",
+      "capacity-building"
+    ],
+    "approach": "unclear",
+    "summary": "Organisation supporting vegan communities in Africa. It connects people with nutrition specialists, trains food businesses in plant-based cooking and brings vegan groups together. It is active in Nigeria.",
+    "website": "https://myveganafrica.com/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://myveganafrica.com/",
+        "title": "My Vegan Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://forum.effectivealtruism.org/posts/eps45KGFt4ZWf8pfr/animal-advocacy-africa-s-2025-26-review-and-strategy-for",
+        "title": "Animal Advocacy Africa's 2025/26 Review and Strategy for 2026/27",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Named among Nigerian organisations at Animal Advocacy Africa's 2026 strategy day in Abuja; headquarters not stated on its own site."
+  },
+  {
+    "id": "proveg-south-africa",
+    "name": "ProVeg South Africa",
+    "aliases": [
+      "Vegilicious"
+    ],
+    "kind": "programme",
+    "parent_id": "proveg-international",
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "ZA"
+    ],
+    "interventions": [
+      "diet-change",
+      "corporate-campaigns",
+      "public-awareness"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "First African chapter of ProVeg International, formed when the Cape Town vegan group Vegilicious joined it. It is Veganuary's partner in South Africa and works with food companies and restaurants on plant-based options.",
+    "website": "https://proveg.org/za/",
+    "hq": "South Africa",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://proveg.org/za/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://proveg.org/za/news/proveg-south-africa-formerly-vegilicious/",
+        "title": "ProVeg South Africa, formerly Vegilicious",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://proveg.org/za/advocacy/",
+        "title": "Advocacy – ProVeg South Africa",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Vegilicious began as a University of Cape Town student project in 2011. Newest feed item: February 2025."
+  },
+  {
+    "id": "sierra-leone-animal-welfare-society",
+    "name": "Sierra Leone Animal Welfare Society",
+    "aliases": [
+      "SLAWS"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "SL"
+    ],
+    "interventions": [
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Freetown non-profit founded by a veterinarian in 1988. It reports having treated thousands of dogs as part of efforts to reduce the city's stray population humanely.",
+    "website": "http://slaws.org",
+    "hq": "Sierra Leone",
+    "founded": "1988",
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "http://slaws.org",
+        "title": "Sierra Leone Animal Welfare Society",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Site text is undated, so current activity is unclear. A second site exists at slawss.org."
+  },
+  {
+    "id": "botswana-society-for-the-prevention-of-cruelty-to-animals",
+    "name": "Botswana Society for the Prevention of Cruelty to Animals",
+    "aliases": [
+      "BSPCA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "BW"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness",
+      "sanctuary"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Botswana non-profit that shelters and rehomes neglected animals, runs awareness campaigns on the five freedoms in schools and shopping centres, and works to see the country's animal protection law upheld.",
+    "website": "https://spca.org.bw/",
+    "hq": "Botswana",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://spca.org.bw/about.html",
+        "title": "About Us – BSPCA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "spca-namibia",
+    "name": "SPCA Namibia",
+    "aliases": [
+      "Society for the Prevention of Cruelty to Animals Namibia"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue"
+    ],
+    "species": [
+      "companion-animals",
+      "all-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "NA"
+    ],
+    "interventions": [
+      "sanctuary",
+      "education"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Namibian charity established in 1949 to prevent cruelty to animals. From its Windhoek headquarters and eight other branches it rescues mistreated animals, provides care and education and finds homes for them.",
+    "website": "https://www.spcanamibia.org.na/",
+    "hq": "Namibia",
+    "founded": "1949",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.spcanamibia.org.na/who-we-are",
+        "title": "Who We Are – SPCA Namibia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "gambia-horse-and-donkey-trust",
+    "name": "Gambia Horse and Donkey Trust",
+    "aliases": [
+      "GHDT"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "sanctuary-rescue",
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-animals"
+    ],
+    "regions": [
+      "africa"
+    ],
+    "countries": [
+      "GM",
+      "GB"
+    ],
+    "interventions": [
+      "education",
+      "farm-practices"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Charity registered in the UK and The Gambia that improves the welfare of working horses and donkeys. It trains owners in care and management, provides veterinary treatment and works on better nutrition, carts and harness.",
+    "website": "https://gambiahorseanddonkey.org.uk/",
+    "hq": "The Gambia",
+    "founded": "2002",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://gambiahorseanddonkey.org.uk/",
+        "title": "Gambia Horse and Donkey Trust",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/3997533/full-print",
+        "title": "The Gambia Horse and Donkey Trust – Charity Commission",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "UK charity number 1096814. Registered in both countries; field work is in The Gambia."
+  }
+]

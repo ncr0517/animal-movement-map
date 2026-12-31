@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "accion-oceanos",
+    "name": "Acción Océanos",
+    "aliases": [
+      "Accion Oceanos"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "community-media"
+    ],
+    "species": [
+      "cephalopods",
+      "wild-fish",
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [],
+    "interventions": [
+      "public-awareness",
+      "education",
+      "legislation-policy"
+    ],
+    "approach": "unclear",
+    "summary": "Spanish-language volunteer group that explains marine science to the public to help protect oceans and marine life. It campaigns against octopus farming and seeks a stronger legal position for octopuses at European and national level.",
+    "website": "https://www.accionoceanos.org/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.accionoceanos.org/",
+        "title": "Acción Océanos",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.accionoceanos.org/take-action",
+        "title": "Participa – Acción Océanos",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The country is not stated on the pages read."
+  },
+  {
+    "id": "kyma-sea-conservation",
+    "name": "KYMA sea conservation & research",
+    "aliases": [
+      "KYMA"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "cephalopods",
+      "wild-fish",
+      "wild-animals"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "CH"
+    ],
+    "interventions": [
+      "public-awareness",
+      "corporate-campaigns",
+      "research",
+      "diet-change"
+    ],
+    "approach": "mixed",
+    "summary": "Swiss marine protection association founded in 2019. It joined the campaign against a planned octopus farm in Gran Canaria, publishes a guide to plant-based alternatives to seafood and asks Swiss retailers to stop selling trawl-caught cephalopods.",
+    "website": "https://kyma-sea.org/",
+    "hq": "Switzerland",
+    "founded": "2019",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://kyma-sea.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kyma-sea.org/",
+        "title": "KYMA sea conservation & research",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://kyma-sea.org/wer-wir-sind/",
+        "title": "Wer wir sind – KYMA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://kyma-sea.org/plaene-fuer-erste-tintenfischfarm-der-welt-gestoppt/",
+        "title": "Pläne für erste Tintenfischfarm der Welt gestoppt – KYMA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "the-dark-hobby",
+    "name": "The Dark Hobby",
+    "aliases": [
+      "Aquariums: The Dark Hobby"
+    ],
+    "kind": "resource",
+    "parent_id": null,
+    "categories": [
+      "community-media",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-fish",
+      "companion-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "Documentary film about the aquarium trade and the capture of reef fish in Hawaiʻi for home tanks. It follows Native Hawaiians, conservationists, scientists, collectors and breeders in the dispute over the trade.",
+    "website": "https://aquariumsthedarkhobby.com/",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://aquariumsthedarkhobby.com/about",
+        "title": "About the Film – Aquariums: The Dark Hobby",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.earthworksfilms.com/the-dark-hobby/",
+        "title": "The Dark Hobby – Earthworks Films",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aquaticanimalalliance.org/",
+        "title": "Aquatic Animal Alliance: coalition members",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Listed as a member of the Aquatic Animal Alliance."
+  },
+  {
+    "id": "humane-harvest-blue-north",
+    "name": "Humane Harvest Initiative",
+    "aliases": [
+      "Blue North Humane Harvest",
+      "Blue North Fisheries"
+    ],
+    "kind": "programme",
+    "parent_id": null,
+    "categories": [
+      "welfare-technology"
+    ],
+    "species": [
+      "wild-fish"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "humane-slaughter",
+      "producer-engagement",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Initiative launched in 2015 by the US fishing company Blue North to win recognition in the industry that fish are sentient. On its Alaska cod vessel, fish are brought in singly through an opening inside the ship and stunned on a table instead of suffocating.",
+    "website": "http://humaneharvest.com",
+    "hq": "United States",
+    "founded": "2015",
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "http://humaneharvest.com",
+        "title": "Humane Harvest",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://fishchoice.com/business/blue-north-fisheries-inc",
+        "title": "Blue North Fisheries, Inc. – FishChoice",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Run by a commercial fishing company. Neither page carries a recent date, so current activity is unclear."
+  },
+  {
+    "id": "imr-animal-welfare-research-group",
+    "name": "Animal Welfare Research Group, Institute of Marine Research",
+    "aliases": [
+      "Havforskningsinstituttet Dyrevelferd",
+      "IMR Animal Welfare"
+    ],
+    "kind": "programme",
+    "parent_id": null,
+    "categories": [
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-fish"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NO"
+    ],
+    "interventions": [
+      "research",
+      "farm-practices"
+    ],
+    "approach": "research",
+    "summary": "Research group at Norway's Institute of Marine Research that studies the welfare of farmed fish: conditions in sea cages, what environments fish prefer, and how they cope with handling and treatments against salmon lice.",
+    "website": "https://www.hi.no/en/hi/forskning/research-groups-1/animal-welfare",
+    "hq": "Norway",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.hi.no/en/hi/forskning/research-groups-1/animal-welfare",
+        "title": "Animal welfare – Institute of Marine Research",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.hi.no/en/hi/nettrapporter/rapport-fra-havforskningen-en-2025-40",
+        "title": "Laksvel – Rapport fra havforskningen 2025-40",
+        "accessed": "2026-12-30",
+        "published": "2025-06-20"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "laksvel",
+    "name": "Laksvel",
+    "aliases": [],
+    "kind": "resource",
+    "parent_id": "imr-animal-welfare-research-group",
+    "categories": [
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-fish"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "NO"
+    ],
+    "interventions": [
+      "farm-practices",
+      "certification-standards",
+      "research"
+    ],
+    "approach": "research",
+    "summary": "Standard protocol for monitoring the welfare of farmed Atlantic salmon in sea cages. It scores three environmental, three group and fourteen individual indicators in four levels, with example images to guide scoring.",
+    "website": "https://www.hi.no/en/hi/nettrapporter/rapport-fra-havforskningen-en-2025-40",
+    "hq": "Norway",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.hi.no/en/hi/nettrapporter/rapport-fra-havforskningen-en-2025-40",
+        "title": "Laksvel – A standardised, operational welfare monitoring protocol for Atlantic salmon held in sea cages",
+        "accessed": "2026-12-30",
+        "published": "2025-06-20"
+      },
+      {
+        "url": "https://nofima.com/publication/2391282/",
+        "title": "Laksvel – Nofima publication record",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Funded by the Norwegian Seafood Research Fund (FHF). The English edition was published in June 2025. Authors include researchers listed by Nofima."
+  },
+  {
+    "id": "baader",
+    "name": "BAADER",
+    "aliases": [],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-technology"
+    ],
+    "species": [
+      "farmed-fish"
+    ],
+    "regions": [
+      "europe",
+      "global"
+    ],
+    "countries": [
+      "DE",
+      "NO"
+    ],
+    "interventions": [
+      "humane-slaughter"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Food-processing equipment maker whose BAADER 101 system stuns salmon with a percussive blow and bleeds them. The company says about half of industrially farmed salmon are harvested with its equipment.",
+    "website": "https://www.baader.com/",
+    "hq": "Germany",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.baader.com/product/baader-101",
+        "title": "BAADER 101 – Stunning and Bleeding of Salmon",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.baader.com/magazine/baader-harvesting-solutions",
+        "title": "BAADER Harvesting Solutions",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.baader.com/legal/imprint",
+        "title": "Imprint – BAADER",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "A commercial supplier, included for its fish stunning equipment. Welfare and market-share claims are the company's own."
+  },
+  {
+    "id": "rethink-fish",
+    "name": "Rethink Fish",
+    "aliases": [
+      "CIWF Rethink Fish"
+    ],
+    "kind": "programme",
+    "parent_id": "compassion-in-world-farming",
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "farmed-fish",
+      "wild-fish",
+      "cephalopods"
+    ],
+    "regions": [
+      "europe",
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "legislation-policy",
+      "humane-slaughter",
+      "certification-standards",
+      "public-awareness",
+      "investigations"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Compassion in World Farming's fish campaign. It seeks stronger protection for fish in EU law and humane slaughter rules, opposes the growth of intensive fish farming and the start of octopus farming, and presses certification schemes on fish welfare.",
+    "website": "https://ciwf.org/our-work/public-campaigns/rethink-fish",
+    "hq": null,
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://ciwf.org/our-work/public-campaigns/rethink-fish",
+        "title": "Rethink Fish – Compassion in World Farming",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://aa-ft.org/document/octopus-farming-over-140-organisations-call-on-the-eu-for-a-preventive-ban/",
+        "title": "Octopus farming: over 140 organisations call on the EU for a preventive ban – AAFT",
+        "accessed": "2026-12-30",
+        "published": "2026-10-08"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "coalition-for-aquatic-conservation",
+    "name": "Coalition for Aquatic Conservation",
+    "aliases": [
+      "CAC"
+    ],
+    "kind": "network",
+    "parent_id": "aquatic-life-institute",
+    "categories": [
+      "movement-infrastructure",
+      "policy-law"
+    ],
+    "species": [
+      "farmed-fish",
+      "wild-fish",
+      "crustaceans",
+      "cephalopods"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "legislation-policy",
+      "capacity-building"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Coalition convened by Aquatic Life Institute that brings together ocean conservation and animal welfare groups. Members share resources, meet in working groups and lobby decision-makers jointly on farmed and wild fisheries.",
+    "website": "https://www.protect.fish/",
+    "hq": null,
+    "founded": null,
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.protect.fish/",
+        "title": "Coalition for Aquatic Conservation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.protect.fish/about",
+        "title": "About Us – Coalition for Aquatic Conservation",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.ali.fish/coalitions",
+        "title": "Coalitions – Aquatic Life Institute",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "The pages carry no dates, so current activity is unclear."
+  },
+  {
+    "id": "well4catch",
+    "name": "Well4Catch",
+    "aliases": [],
+    "kind": "programme",
+    "parent_id": "fishethogroup",
+    "categories": [
+      "welfare-science",
+      "welfare-technology"
+    ],
+    "species": [
+      "wild-fish"
+    ],
+    "regions": [
+      "europe",
+      "global"
+    ],
+    "countries": [
+      "PT"
+    ],
+    "interventions": [
+      "research",
+      "humane-slaughter",
+      "certification-standards",
+      "producer-engagement"
+    ],
+    "approach": "research",
+    "summary": "Research project coordinated by FishEthoGroup on the welfare of wild-caught fish, running from January 2026 to October 2029. It develops tools to assess welfare during capture, better slaughter practices and a welfare classification for fisheries.",
+    "website": "https://ccmar.ualg.pt/project/advancing-animal-welfare-fisheries",
+    "hq": null,
+    "founded": "2026",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://fishethogroup.net/whatwedo/research",
+        "title": "Research projects – FishEthoGroup",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://ccmar.ualg.pt/project/advancing-animal-welfare-fisheries",
+        "title": "Advancing animal welfare in fisheries – CCMAR",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "FishEthoGroup names the funder as Open Philanthropy, which is now called Coefficient Giving."
+  },
+  {
+    "id": "cerebal",
+    "name": "CEREBAL",
+    "aliases": [
+      "Hacia un Centro de Referencia en Bienestar Animal de Especies Acuáticas en Latinoamérica y el Caribe"
+    ],
+    "kind": "programme",
+    "parent_id": null,
+    "categories": [
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-fish",
+      "crustaceans",
+      "cephalopods"
+    ],
+    "regions": [
+      "latin-america",
+      "europe"
+    ],
+    "countries": [
+      "ES"
+    ],
+    "interventions": [
+      "research",
+      "capacity-building",
+      "legislation-policy",
+      "farm-practices"
+    ],
+    "approach": "research",
+    "summary": "Project to set up a reference centre for the welfare of farmed aquatic species in Latin America and the Caribbean. It is led by the Institut de Ciències del Mar in Spain, with authorities, universities and producers from the region.",
+    "website": "https://icm.csic.es/en/projects/hacia-un-centro-de-referencia-en-bienestar-animal-de-especies-acuaticas-en-latinoamerica-y",
+    "hq": "Spain",
+    "founded": "2024",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://icm.csic.es/en/projects/hacia-un-centro-de-referencia-en-bienestar-animal-de-especies-acuaticas-en-latinoamerica-y",
+        "title": "CEREBAL – Institut de Ciències del Mar (CSIC)",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://fishethogroup.net/whatwedo/research",
+        "title": "Research projects – FishEthoGroup",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Funding period 2024 to 2026, €30,000 from the Spanish cooperation programme INTERCOONECTA. No information was found on what follows after 2026."
+  },
+  {
+    "id": "dalla-parte-dei-crostacei",
+    "name": "Dalla parte dei crostacei",
+    "aliases": [
+      "On the side of crustaceans"
+    ],
+    "kind": "network",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns",
+      "policy-law"
+    ],
+    "species": [
+      "crustaceans"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [
+      "IT"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Coalition of nine Italian animal protection groups formed in July 2025. It asks for bans on boiling crabs and lobsters alive, keeping them on ice and selling them live to consumers, and for the law to recognise decapods as sentient.",
+    "website": "https://dallapartedeicrostacei.it/",
+    "hq": "Italy",
+    "founded": "2025",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://dallapartedeicrostacei.it/",
+        "title": "Dalla parte dei crostacei",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://ali.ong/aggiornamenti/uniti-in-difesa-dei-crostacei-decapodi/",
+        "title": "Uniti in difesa dei crostacei decapodi – Animal Law Italia",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://enpa.org/nasce-la-coalizione-dalla-parte-dei-crostacei-per-tutelare-granchi-aragoste-e-astici/",
+        "title": "Nasce la coalizione \"Dalla parte dei crostacei\" – ENPA",
+        "accessed": "2026-12-30",
+        "published": "2025-07-16"
+      }
+    ],
+    "notes": "Members: Animal Law Italia, Animal Equality Italia, CIWF Italia, ENPA, Essere Animali, LAV, LEAL, LNDC Animal Protection and OIPA. It builds on a campaign Animal Law Italia began in 2023."
+  },
+  {
+    "id": "shinkei-systems",
+    "name": "Shinkei Systems",
+    "aliases": [
+      "Shinkei"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-technology"
+    ],
+    "species": [
+      "wild-fish"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "US"
+    ],
+    "interventions": [
+      "humane-slaughter"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "US start-up that builds a robot for fishing boats which uses computer vision to kill fish within seconds by the ike jime method, so that they do not suffocate on deck. Boats in Alaska have used it for salmon.",
+    "website": "https://shinkei.systems/",
+    "hq": "United States",
+    "founded": null,
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://shinkei.systems/",
+        "title": "Shinkei Systems",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://www.fastcompany.com/91572023/salmon-robot-fishing-boat-humane-sustainable-shinkei-seremoni-fish-alaska",
+        "title": "Fast Company on Shinkei's salmon robot in Alaska",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://techcrunch.com/2022/07/28/shinkei-systems-ai-guided-fish-harvesting-is-more-humane-and-less-wasteful/",
+        "title": "Shinkei Systems' AI-guided fish harvesting is more humane and less wasteful – TechCrunch",
+        "accessed": "2026-12-30",
+        "published": "2022-07-28"
+      }
+    ],
+    "notes": "A commercial company whose own site stresses food quality; the welfare benefit is described mainly in press coverage."
+  },
+  {
+    "id": "wellfish-tech",
+    "name": "WellFish Tech",
+    "aliases": [
+      "WellFish Diagnostics"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "welfare-technology"
+    ],
+    "species": [
+      "farmed-fish"
+    ],
+    "regions": [
+      "uk",
+      "europe"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "farm-practices",
+      "data-tools",
+      "research"
+    ],
+    "approach": "neutral-infrastructure",
+    "summary": "Scottish company, spun out of the University of the West of Scotland in 2021, that tests blood samples from farmed fish to track their health and welfare. The method was developed as an alternative to killing fish for tissue tests.",
+    "website": "https://wellfishtech.com/",
+    "hq": "United Kingdom",
+    "founded": "2021",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://wellfishtech.com/",
+        "title": "WellFish Tech",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://mccsummit.com/founder-journey-profiles/wellfish-tech",
+        "title": "WellFish Tech – founder profile, MCC Summit",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://find-and-update.company-information.service.gov.uk/company/SC687885",
+        "title": "WELLFISH TECH LTD – Companies House",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Called WellFish Diagnostics Ltd until September 2023."
+  },
+  {
+    "id": "wildfish",
+    "name": "WildFish",
+    "aliases": [
+      "Off the Table",
+      "Salmon & Trout Conservation"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "wild-fish",
+      "farmed-fish"
+    ],
+    "regions": [
+      "uk"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "corporate-campaigns",
+      "litigation",
+      "public-awareness",
+      "legislation-policy"
+    ],
+    "approach": "unclear",
+    "summary": "UK charity for wild fish and their waters. It campaigns to end open-net salmon farming through science, legal action and market pressure; its Off the Table campaign asks restaurants and diners to drop farmed salmon, partly on welfare grounds.",
+    "website": "https://wildfish.org/",
+    "hq": "United Kingdom",
+    "founded": "1903",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://wildfish.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://wildfish.org/about/",
+        "title": "About us – WildFish",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wildfish.org/our-work/salmon-farming/",
+        "title": "Salmon farming – WildFish",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wildfish.org/our-work/salmon-farming/off-the-table/",
+        "title": "Off the Table – WildFish",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://wildfish.org/wp-content/uploads/2022/11/WildFish-Vineys-Farm-development-proposal-objection-letter.pdf",
+        "title": "WildFish letter on the Viney's Farm development proposal",
+        "accessed": "2026-12-30",
+        "published": "2022-10-05"
+      }
+    ],
+    "notes": "A conservation charity: fish welfare is one of several arguments. It was established in 1903, has been a registered charity since 2008 and was formerly called Salmon & Trout Conservation."
+  },
+  {
+    "id": "injaf",
+    "name": "INJAF",
+    "aliases": [
+      "It's Not Just A Fish"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "community-media",
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "companion-animals"
+    ],
+    "regions": [
+      "uk"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "interventions": [
+      "education",
+      "public-awareness"
+    ],
+    "approach": "welfare-reform",
+    "summary": "UK ornamental fish welfare group that raises awareness of problems in fishkeeping. It publishes articles and care guides and encourages keepers to avoid unsuitable products, species and practices.",
+    "website": "https://injaf.org/",
+    "hq": "United Kingdom",
+    "founded": null,
+    "status": "unclear",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://injaf.org/",
+        "title": "INJAF",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://injaf.org/about-us/",
+        "title": "About Us – INJAF",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "No dated activity was found on the pages read, so current activity is unclear."
+  },
+  {
+    "id": "besa-quebec",
+    "name": "BESA (Bien-être et sécurité animale)",
+    "aliases": [
+      "BESA",
+      "B.E.S.A."
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "farmed-animals",
+      "crustaceans",
+      "all-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "CA"
+    ],
+    "interventions": [
+      "public-awareness",
+      "investigations",
+      "education",
+      "diet-change",
+      "legislation-policy"
+    ],
+    "approach": "abolitionist",
+    "summary": "Quebec non-profit that campaigns against the exploitation of animals in food, research, clothing and entertainment and supports animal rights activists. It runs a campaign on the treatment of lobsters, which are sold and boiled alive.",
+    "website": "https://besa.quebec/en",
+    "hq": "Canada",
+    "founded": null,
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://besa.quebec/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://besa.quebec/en/about-us/",
+        "title": "About us – BESA",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://besa.quebec/en/beneath-the-shell-a-sensitive-being-the-lobster",
+        "title": "Beneath the shell, a sensitive being: the lobster – BESA",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "gentleways-for-ourplanet",
+    "name": "GentleWays for OurPlanet",
+    "aliases": [
+      "GentleWays"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "advocacy-campaigns"
+    ],
+    "species": [
+      "crustaceans",
+      "farmed-animals"
+    ],
+    "regions": [
+      "north-america"
+    ],
+    "countries": [
+      "CA"
+    ],
+    "interventions": [
+      "legislation-policy",
+      "corporate-campaigns",
+      "public-awareness",
+      "humane-slaughter"
+    ],
+    "approach": "welfare-reform",
+    "summary": "Canadian environmental group established in 2020. Its crustacean campaign asks Ontario to cover lobsters and crabs in its animal welfare rules and asks shops and restaurants to stun them humanely instead of boiling them alive.",
+    "website": "https://gentlewaysforourplanet.org/",
+    "hq": "Canada",
+    "founded": "2020",
+    "status": "active",
+    "feeds": [
+      {
+        "url": "https://gentlewaysforourplanet.org/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://gentlewaysforourplanet.org/a-gentle-shift-our-campaign-for-the-humane-treatment-of-crustaceans/",
+        "title": "A Gentle Shift: Our Campaign for the Humane Treatment of Crustaceans – GentleWays",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://gentlewaysforourplanet.org/about-gentleways/",
+        "title": "About GentleWays",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Climate and sustainable living are its main work; the crustacean campaign is one strand."
+  },
+  {
+    "id": "ignition-project",
+    "name": "IGNITION",
+    "aliases": [
+      "Improving Green Innovation for the Blue Revolution"
+    ],
+    "kind": "programme",
+    "parent_id": null,
+    "categories": [
+      "welfare-science"
+    ],
+    "species": [
+      "farmed-fish"
+    ],
+    "regions": [
+      "europe"
+    ],
+    "countries": [],
+    "interventions": [
+      "research",
+      "farm-practices"
+    ],
+    "approach": "research",
+    "summary": "EU Horizon Europe research project, November 2022 to October 2026, on the welfare of farmed fish under climate change. Its results include welfare indicators, stress biomarkers and predictive welfare models for aquaculture.",
+    "website": "https://ignition-project.eu/",
+    "hq": null,
+    "founded": "2022",
+    "status": "inactive",
+    "feeds": [
+      {
+        "url": "https://ignition-project.eu/feed/",
+        "type": "rss",
+        "verified": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://aquaculture.ec.europa.eu/knowledge-base/projects/improving-green-innovation-blue-revolution-new-tools-and-opportunities-more",
+        "title": "IGNITION – EU Aquaculture Assistance Mechanism",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://ignition-project.eu/",
+        "title": "IGNITION",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Marked inactive because the listed end date was October 2026; the website and its outputs are still online."
+  },
+  {
+    "id": "fish-fishers-and-finances",
+    "name": "Fish, Fishers and Finances",
+    "aliases": [
+      "Fish, Fishers and Finances: Working with Brazilian Traditional Communities to Improve the Ornamental Fish Trade"
+    ],
+    "kind": "programme",
+    "parent_id": null,
+    "categories": [
+      "welfare-science"
+    ],
+    "species": [
+      "wild-fish",
+      "companion-animals"
+    ],
+    "regions": [
+      "uk",
+      "latin-america",
+      "europe"
+    ],
+    "countries": [
+      "GB",
+      "BR",
+      "NO"
+    ],
+    "interventions": [
+      "research",
+      "farm-practices",
+      "producer-engagement"
+    ],
+    "approach": "research",
+    "summary": "University of Glasgow project, begun in January 2026 for two years, on the welfare of wild-caught ornamental fish from the Brazilian Amazon. It designs low-cost ways to cut stress and deaths in capture and transport while supporting fishers' incomes.",
+    "website": "https://www.gla.ac.uk/colleges/mvls/news/headline_1242703_en.html",
+    "hq": "United Kingdom",
+    "founded": "2026",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.gla.ac.uk/colleges/mvls/news/headline_1242703_en.html",
+        "title": "UofG to lead new project to boost fish welfare, Amazonian livelihoods and rainforest conservation",
+        "accessed": "2026-12-30",
+        "published": "2026-01-29"
+      },
+      {
+        "url": "https://www.jobs.gla.ac.uk/job/technician-5815938",
+        "title": "Technician, Fish, Fishers and Finances – University of Glasgow Jobs",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Funded with £980,000 from UK Research and Innovation."
+  },
+  {
+    "id": "sea-shepherd",
+    "name": "Sea Shepherd",
+    "aliases": [
+      "Sea Shepherd Conservation Society",
+      "Sea Shepherd Global"
+    ],
+    "kind": "organisation",
+    "parent_id": null,
+    "categories": [
+      "direct-action"
+    ],
+    "species": [
+      "wild-animals",
+      "wild-fish"
+    ],
+    "regions": [
+      "global"
+    ],
+    "countries": [],
+    "interventions": [
+      "direct-action",
+      "investigations",
+      "public-awareness"
+    ],
+    "approach": "unclear",
+    "summary": "International marine conservation movement, founded in 1977, that describes its approach as direct action to enforce laws protecting the oceans. It operates its own fleet of ships.",
+    "website": "https://www.seashepherdglobal.org/",
+    "hq": null,
+    "founded": "1977",
+    "status": "active",
+    "feeds": [],
+    "sources": [
+      {
+        "url": "https://www.seashepherdglobal.org/who-we-are/",
+        "title": "Who We Are – Sea Shepherd Global",
+        "accessed": "2026-12-30",
+        "published": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sea_Shepherd_Conservation_Society",
+        "title": "Sea Shepherd Conservation Society – Wikipedia",
+        "accessed": "2026-12-30",
+        "published": null
+      }
+    ],
+    "notes": "Several national and regional bodies use the name; this record covers the movement as a whole."
+  }
+]
